@@ -1,18 +1,18 @@
 {
- "as_of": "2026-11-08",
+ "as_of": "2026-11-29",
  "fiscal_year": "FY26",
- "actuals_sha256": "e6fb1163a18a9bc43a5f2ba932d51735d1bc62018136157fe3c031669e1152b1",
+ "actuals_sha256": "ecdcbd061f0f15bbdc857b16c042f08776dc144d17448ef2c467619a02e4d8b2",
  "envelope": "BUDGETED ANNUAL FUNDS",
  "envelope_totals": {
   "revised_budget": 127338097.88,
-  "actual": 135923378.2,
+  "actual": 135955778.2,
   "original_budget": 123810031.12
  },
  "by_fund": {
   "GENERAL FUND - TOWN": {
    "rollup": {
     "revised_budget": 60614084.0,
-    "actual": 58512657.5,
+    "actual": 58545057.5,
     "original_budget": 59561708.0
    },
    "by_department": [
@@ -25,7 +25,7 @@
     {
      "name": "DEBT SERVICE",
      "revised_budget": 9314141.0,
-     "actual": 9214614.78,
+     "actual": 9247014.78,
      "original_budget": 9314141.0
     },
     {
@@ -225,7 +225,7 @@
     {
      "name": "OTHER EXPENSE",
      "revised_budget": 31124624.8,
-     "actual": 30840942.73,
+     "actual": 30873342.73,
      "original_budget": 31798623.0
     },
     {
@@ -892,14 +892,14 @@
   "DEBT SERVICE": {
    "rollup": {
     "revised_budget": 9314141.0,
-    "actual": 9214614.78,
+    "actual": 9247014.78,
     "original_budget": 9314141.0
    },
    "by_category": [
     {
      "name": "OTHER EXPENSE",
      "revised_budget": 9314141.0,
-     "actual": 9214614.78,
+     "actual": 9247014.78,
      "original_budget": 9314141.0
     }
    ],
@@ -907,7 +907,7 @@
     {
      "name": "EXPENSES",
      "revised_budget": 9314141.0,
-     "actual": 9214614.78,
+     "actual": 9247014.78,
      "original_budget": 9314141.0
     }
    ]
@@ -1912,13 +1912,13 @@
     {
      "name": "EXPENSES",
      "revised_budget": 337981.0,
-     "actual": 317874.88,
+     "actual": 311775.9,
      "original_budget": 337981.0
     },
     {
      "name": "HARBOR CAPITAL OUTLAYS",
      "revised_budget": 200000.0,
-     "actual": 120516.7,
+     "actual": 126615.68,
      "original_budget": 200000.0
     }
    ]
@@ -3400,14 +3400,14 @@
   "OTHER EXPENSE": {
    "rollup": {
     "revised_budget": 34361533.27,
-    "actual": 35908394.36,
+    "actual": 35940794.36,
     "original_budget": 34515101.0
    },
    "by_fund": [
     {
      "name": "GENERAL FUND - TOWN",
      "revised_budget": 31124624.8,
-     "actual": 30840942.73,
+     "actual": 30873342.73,
      "original_budget": 31798623.0
     },
     {
@@ -3451,7 +3451,7 @@
     {
      "name": "DEBT SERVICE",
      "revised_budget": 9314141.0,
-     "actual": 9214614.78,
+     "actual": 9247014.78,
      "original_budget": 9314141.0
     },
     {
@@ -4861,14 +4861,14 @@
   "EXPENSES": {
    "rollup": {
     "revised_budget": 21225346.6,
-    "actual": 30463490.54,
+    "actual": 30489791.56,
     "original_budget": 20424150.0
    },
    "by_fund": [
     {
      "name": "GENERAL FUND - TOWN",
      "revised_budget": 19400687.6,
-     "actual": 18103545.42,
+     "actual": 18135945.42,
      "original_budget": 18599491.0
     },
     {
@@ -4886,7 +4886,7 @@
     {
      "name": "HARBOR ENTERPRISE OPERATING",
      "revised_budget": 337981.0,
-     "actual": 317874.88,
+     "actual": 311775.9,
      "original_budget": 337981.0
     },
     {
@@ -4900,7 +4900,7 @@
     {
      "name": "DEBT SERVICE",
      "revised_budget": 9314141.0,
-     "actual": 9214614.78,
+     "actual": 9247014.78,
      "original_budget": 9314141.0
     },
     {
@@ -4960,7 +4960,7 @@
     {
      "name": "HARBOR",
      "revised_budget": 337981.0,
-     "actual": 317874.88,
+     "actual": 311775.9,
      "original_budget": 337981.0
     },
     {
@@ -5430,14 +5430,14 @@
   "HARBOR CAPITAL OUTLAYS": {
    "rollup": {
     "revised_budget": 200000.0,
-    "actual": 120516.7,
+    "actual": 126615.68,
     "original_budget": 200000.0
    },
    "by_fund": [
     {
      "name": "HARBOR ENTERPRISE OPERATING",
      "revised_budget": 200000.0,
-     "actual": 120516.7,
+     "actual": 126615.68,
      "original_budget": 200000.0
     }
    ],
@@ -5445,7 +5445,7 @@
     {
      "name": "HARBOR",
      "revised_budget": 200000.0,
-     "actual": 120516.7,
+     "actual": 126615.68,
      "original_budget": 200000.0
     }
    ]
@@ -7338,7 +7338,7 @@
    {
     "name": "BOND ISSUANCE COSTS",
     "revised_budget": 0,
-    "actual": -99429.8,
+    "actual": -67029.8,
     "original_budget": 0
    }
   ],
@@ -11524,13 +11524,13 @@
    {
     "name": "R&M BUILDING AND GROUNDS",
     "revised_budget": 206000.0,
-    "actual": 128417.52,
+    "actual": 131647.52,
     "original_budget": 206000.0
    },
    {
     "name": "R&M FLOATS",
     "revised_budget": 95000.0,
-    "actual": 64642.79,
+    "actual": 61412.79,
     "original_budget": 95000.0
    },
    {
@@ -14918,7 +14918,7 @@
    {
     "name": "BOND ISSUANCE COSTS",
     "revised_budget": 0,
-    "actual": -99429.8,
+    "actual": -67029.8,
     "original_budget": 0
    }
   ],
@@ -17538,13 +17538,13 @@
    {
     "name": "R&M BUILDING AND GROUNDS",
     "revised_budget": 206000.0,
-    "actual": 128417.52,
+    "actual": 131647.52,
     "original_budget": 206000.0
    },
    {
     "name": "R&M FLOATS",
     "revised_budget": 95000.0,
-    "actual": 64642.79,
+    "actual": 61412.79,
     "original_budget": 95000.0
    },
    {
