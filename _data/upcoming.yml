@@ -1,0 +1,76 @@
+# Dated upcoming events for _includes/coming-up.html (homepage, /meetings/).
+# date: YYYY-MM-DD (ET), used for sort. until: optional; the item is shown
+# until this date instead of `date` (for ranges and approximate dates).
+# approx: true marks dates not yet final. Every item needs a source.
+# Prefer primary sources; news is used only where the town site has nothing
+# reachable yet. Drop items once past; the include also hides them.
+updated: 2026-12-04
+items:
+  - date: 2026-12-08
+    when_label: Dec 8
+    title: Tax classification hearing and FY27 tax rate
+    body: Select Board
+    detail: The board holds its yearly hearing on whether homes and businesses pay the same rate, then sets the fiscal 2027 tax rate used for the third- and fourth-quarter bills.
+    source_label: Marblehead Independent, Nov 2, 2026
+    source_url: https://www.marbleheadindependent.com/board-to-set-tax-rate-dec-8/
+
+  - date: 2026-12-31
+    when_label: Dec 31
+    title: Town Administrator Thatcher Kezer retires
+    body: Town Administrator
+    detail: His retirement takes effect at the end of the year.
+    source_label: Marblehead Current, Jun 15, 2026
+    source_url: https://marbleheadcurrent.org/2026/06/15/breaking-news-town-administrator-announces-resignation-at-end-of-year
+
+  - date: 2027-01-22
+    when_label: Jan 22, noon
+    title: Citizen petition articles due for Town Meeting
+    body: Select Board
+    detail: Residents filing their own warrant articles for the 2027 Annual Town Meeting must submit them by noon.
+    source_label: Marblehead Independent, Nov 20, 2026
+    source_url: https://www.marbleheadindependent.com/select-board-opens-warrant-for-2027-town-meeting/
+
+  - date: 2027-01-29
+    when_label: Jan 29, noon
+    title: Town board articles due
+    body: Select Board
+    detail: Town boards and commissions must file their warrant articles by noon.
+    source_label: Marblehead Independent, Nov 20, 2026
+    source_url: https://www.marbleheadindependent.com/select-board-opens-warrant-for-2027-town-meeting/
+
+  - date: 2027-02-01
+    until: 2027-03-31
+    approx: true
+    when_label: Feb to Mar
+    title: FY28 budget meetings with departments
+    body: Finance Committee
+    detail: Finance Committee members meet department heads on the fiscal 2028 budget. From the chair's draft schedule.
+    source_label: Marblehead Independent, Nov 3, 2026
+    source_url: https://www.marbleheadindependent.com/teets-steps-up-to-chair-as-first-override-dollars-go-out/
+
+  - date: 2027-03-20
+    until: 2027-03-27
+    approx: true
+    when_label: Mar 20 or 27
+    title: "\"Super Saturday\" FY28 budget hearing"
+    body: Finance Committee
+    detail: A one-day public hearing on the fiscal 2028 budget. The date is still being chosen. From the chair's draft schedule.
+    source_label: Marblehead Independent, Nov 3, 2026
+    source_url: https://www.marbleheadindependent.com/teets-steps-up-to-chair-as-first-override-dollars-go-out/
+
+  - date: 2027-04-05
+    approx: true
+    when_label: Apr 5
+    title: Warrant hearing
+    body: Finance Committee
+    detail: A public hearing on the Town Meeting articles that spend money. From the chair's draft schedule.
+    source_label: Marblehead Independent, Nov 3, 2026
+    source_url: https://www.marbleheadindependent.com/teets-steps-up-to-chair-as-first-override-dollars-go-out/
+
+  - date: 2027-05-03
+    when_label: May 3, 7 p.m.
+    title: Annual Town Meeting
+    body: Town Meeting
+    detail: Registered voters vote on the fiscal 2028 budget and the warrant articles. Location not yet announced. Voters must be registered at least 10 days before.
+    source_label: Marblehead Independent, Nov 20, 2026
+    source_url: https://www.marbleheadindependent.com/select-board-opens-warrant-for-2027-town-meeting/
