@@ -1,0 +1,265 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<!-- Page design and code adapted, with permission, from Brendan Quinn's Westford Ledger (github.com/banquin/westford-ledger), spending.html. -->
+<title>Marblehead's budget, one piece at a time · Marblehead Data</title>
+<meta name="description" content="Marblehead's fiscal 2027 budget, followed from the property tax and state aid to what it pays for. Every figure cites its source.">
+<meta property="og:title" content="Marblehead's budget, one piece at a time">
+<meta property="og:description" content="Fiscal 2027: where the money comes from, where it goes, and what is tied to a purpose before Town Meeting votes.">
+<meta property="og:url" content="https://marbleheaddata.org/budget-basics.html">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/ledger/site.css">
+<link rel="stylesheet" href="/assets/ledger/budget-story.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400..800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400..600;1,8..60,400&display=swap">
+<link rel="stylesheet" href="/assets/ledger/budget-page.css">
+<link rel="stylesheet" href="/assets/ledger/budget-hub.css">
+<style>.nav-search{display:none}</style>
+</head><body data-bstep="1">
+<div id="tip" role="status"></div>
+<header class="top" data-page="spending"></header>
+
+<main id="main">
+<section id="bstory" aria-label="Marblehead's budget, one piece at a time">
+<div class="bs" id="bsgrid">
+  <div class="bs-stagewrap">
+    <div class="bs-head">
+      <div class="crumb" id="bcrumb"></div>
+      <div class="readout"><div class="rv" id="brv">$136.6M</div><div class="rl" id="brl">Fiscal 2027, all funds</div></div>
+    </div>
+    <h2 class="bs-fintitle" id="bs-fintitle">The whole budget, in and out</h2>
+    <button type="button" class="bs-view" id="bsStmtBtn" aria-haspopup="dialog" aria-controls="bstmt">View as statement</button>
+    <div id="bcanvas" role="img" aria-label="A flow diagram of Marblehead's fiscal 2027 budget that builds up as you read: money in on the left, the budget in the middle, spending on the right">
+      <svg id="sk" aria-hidden="true"></svg>
+    </div>
+  </div>
+
+  <div class="bs-steps" id="bsteps">
+    <section class="bs-step" data-scene="whole">
+      <h1>Marblehead's budget, one piece at a time</h1>
+      <h2>This year the town will spend about <span class="num">$136.6 million</span>.</h2>
+      <p>That is fiscal 2027, July 2026 to June 2027: the budget Town Meeting adopted on May 4, the first year of the override voters passed on June 9, debt payments, state charges, the water, sewer and harbor funds, and the articles Town Meeting paid for separately.</p>
+      <p>The town does not publish one all-funds total. This one is our sum of its published pieces, and it will be checked against the state's tax recap after the December 8 tax rate hearing.<sup class="fn" data-src="ob_rev ob_exp atm"></sup></p>
+      <p>First, where the money comes from.</p>
+    </section>
+
+    <section class="bs-step" data-scene="rev-res">
+      <h2>Most of it comes from the property tax on homes.</h2>
+      <p>Homes pay about <span class="num">$79.7M</span> of the property tax inside the state limit, 58% of the budget. In fiscal 2026, 95.6% of Marblehead's levy came from homes.</p>
+      <p>The average single-family home was assessed at <span class="num">$1,291,507</span> in fiscal 2026. At that year's rate of <span class="num">$8.56</span> per $1,000 of value, its bill was about <span class="num">$11,055</span>. The fiscal 2027 rate is set on December 8.<sup class="fn" data-src="ob_rev levy avg rate"></sup></p>
+    </section>
+
+    <section class="bs-step" data-scene="rev-bus">
+      <h2>Businesses add about <span class="num">$3.7M</span>.</h2>
+      <p>Massachusetts towns may tax businesses at a higher rate than homes. Marblehead uses one rate for both, $8.56 per $1,000 in fiscal 2026.<sup class="fn" data-src="levy"></sup></p>
+    </section>
+
+    <section class="bs-step" data-scene="rev-levy">
+      <h2>State law caps how fast the property tax can grow.</h2>
+      <p>Under Proposition 2½, the town may raise last year's limit, <span class="num">$75.7M</span>, plus 2.5%, <span class="num">$1.9M</span>, plus the tax on new construction and improvements, called new growth, <span class="num">$0.26M</span>. That comes to <span class="num">$77.8M</span>.<sup class="fn" data-src="sott"></sup></p>
+      <p>To raise taxes beyond that, voters must pass an override. On June 9, 2026 they passed a <span class="num">$15M</span> operating override, 4,351 to 3,639, phased in over three years, with <span class="num">$4.3M</span> in this first year. They also passed a trash override, 5,402 to 2,622, that pays for curbside collection, <span class="num">$2.2M</span> this year.<sup class="fn" data-src="elec atm"></sup></p>
+      <p>Before 2026, the last override to pass was in 2005. Overrides failed in 2011, 2022 and 2023.<sup class="fn" data-src="ovr"></sup></p>
+    </section>
+
+    <section class="bs-step" data-scene="rev-aid">
+      <h2>The state sends <span class="num">$9.9M</span>.</h2>
+      <p><span class="key" style="background:var(--r3)"></span>Most of it, <span class="num">$7.4M</span>, is Chapter 70 aid, the state's school funding formula.</p>
+      <p>The state requires Marblehead to spend at least a set amount on its schools, so this money is spoken for before the budget is written. In the diagram it peels away from the main budget bar.</p>
+      <p>The other <span class="num">$2.5M</span> is unrestricted general aid, <span class="num">$1.5M</span>, a charter tuition reimbursement, <span class="num">$0.8M</span>, and smaller veterans' and exemption programs.<sup class="fn" data-src="ob_rev"></sup></p>
+    </section>
+
+    <section class="bs-step" data-scene="rev-loc">
+      <h2>Car excise, meals, rooms and permits bring in <span class="num">$7.9M</span>.</h2>
+      <p>The motor vehicle excise is the largest piece, <span class="num">$3.5M</span>. Interest on the town's cash adds <span class="num">$800,000</span>, permits about <span class="num">$1.0M</span>, the rooms tax <span class="num">$400,000</span> and the meals tax <span class="num">$200,000</span>. Beach and facility stickers bring in <span class="num">$607,000</span>.</p>
+      <p>The town budgeted less than it collected in fiscal 2025: excise is <span class="num">$0.6M</span> lower, interest <span class="num">$0.8M</span> and permits <span class="num">$0.4M</span>.<sup class="fn" data-src="ob_rev sott"></sup></p>
+    </section>
+
+    <section class="bs-step" data-scene="rev-ent">
+      <h2>Water, sewer and harbor bring in <span class="num">$17.8M</span>.</h2>
+      <p>Water and sewer bills and harbor fees go into their own funds, which also hold their own reserves. Each fund pays for its own service, so this money is set aside as well.</p>
+      <p>That includes <span class="num">$4.5M</span> of water and sewer reserves that Town Meeting voted for pipe and main work, and <span class="num">$550,000</span> of harbor reserves.<sup class="fn" data-src="atm ob_exp"></sup></p>
+    </section>
+
+    <section class="bs-step" data-scene="rev-sav">
+      <h2>Savings and other town funds add <span class="num">$6.6M</span>.</h2>
+      <p><span class="key" style="background:var(--r6)"></span>Free cash, <span class="num">$5.4M</span>, is money left over at the end of last year. It was certified at <span class="num">$6.1M</span>. Town Meeting used <span class="num">$5M</span> to lower the tax rate, <span class="num">$143,000</span> for the new firefighters' contract and <span class="num">$275,000</span> for vehicles and equipment.</p>
+      <p><span class="key" style="background:color-mix(in oklab, var(--r6) 72%, var(--bg))"></span>Other town funds add <span class="num">$1.2M</span>: <span class="num">$360,000</span> of surplus from the Marblehead Municipal Light Department, transfers from the water, sewer and harbor funds for their share of town costs, and <span class="num">$236,000</span> from the waste fund.</p>
+      <p>Marblehead has no Community Preservation fund. Voters turned down the Community Preservation Act in 2002, 4,216 to 5,186.<sup class="fn" data-src="atm ob_rev cpa"></sup></p>
+    </section>
+
+    <section class="bs-step" data-scene="exc-in">
+      <h2>That adds up to <span class="num">$125.7M</span>. The last <span class="num">$11.0M</span> comes from debt exclusions.</h2>
+      <p>A debt exclusion lets the town raise the property tax above the Proposition 2½ limit to repay the loan for one project, such as a school or a roof. It needs a two-thirds vote at Town Meeting and a majority at the ballot.</p>
+      <p>The extra tax can only pay that loan. When the loan is paid off, the extra tax ends.<sup class="fn" data-src="ob_exp debt"></sup></p>
+    </section>
+
+    <section class="bs-step" data-scene="exc-parts">
+      <h2>Every dollar of Marblehead's debt payments is excluded debt.</h2>
+      <p><span class="key" style="background:var(--r7)"></span>Principal, <span class="num">$7.0M</span>. <span class="key" style="background:color-mix(in oklab, var(--r7) 74%, var(--bg));margin-left:.3em"></span>Interest, <span class="num">$4.0M</span>.</p>
+      <p>Voters approved each loan at the ballot, one project at a time. The bonds the town sold in May 2026 paid for the Abbot Public Library, roads and sidewalks, the Mary Alley Building, the Franklin Street fire station roof and the high school roof and heating units. The town's bonds run through 2056.<sup class="fn" data-src="ob_exp debt atm"></sup></p>
+    </section>
+
+    <section class="bs-step" data-scene="rev-all">
+      <h2>All together: <span class="num">$136.6M</span> in.</h2>
+      <p>69% comes from the property tax, 7% from the state, and the rest from local taxes, fees and savings.</p>
+      <p><span class="key" style="background:var(--whole)"></span>The part of the bar that has not peeled away is the general budget, <span class="num">$99.9M</span>, 73% of the total. Town Meeting decides how to spend it.</p>
+      <p>The other <span class="num">$36.7M</span> arrived already tied to a purpose.<sup class="fn" data-src="ob_rev"></sup></p>
+    </section>
+
+    <section class="bs-step" data-scene="out-whole">
+      <h2>The town spends the same <span class="num">$136.6M</span> it takes in.</h2>
+      <p>Each pool of money now flows on to what it pays for.</p>
+    </section>
+
+    <section class="bs-step" data-scene="out-split">
+      <h2>37% goes straight to the schools.</h2>
+      <p>The schools account for <span class="num">$50.8M</span>: the school department's budget, <span class="num">$47.6M</span>, Marblehead's share of Essex North Shore Agricultural and Technical School, and state charges for Marblehead students at charter and other public schools.</p>
+      <p>That does not count health insurance and pensions for school employees or debt on school buildings. Marblehead budgets those as shared lines for town and schools together, and does not publish the schools' share in dollars.<sup class="fn" data-src="ob_exp"></sup></p>
+    </section>
+
+    <section class="bs-step" data-scene="out-rest">
+      <h2>The other 63%, <span class="num">$85.9M</span>, runs everything else.</h2>
+      <p><span class="key" style="background:var(--t1)"></span>Town departments such as police, fire, public works and the library, <span class="num">$31.3M</span>.</p>
+      <p><span class="key" style="background:var(--r8)"></span>Health insurance, pensions and debt for town and schools together, <span class="num">$35.8M</span>.</p>
+      <p><span class="key" style="background:var(--r5)"></span>Water, sewer and the harbor, paid by their own fees, <span class="num">$13.3M</span>.</p>
+      <p><span class="key" style="background:var(--r6)"></span>One-time work and other items, <span class="num">$5.5M</span>.<sup class="fn" data-src="ob_exp"></sup></p>
+    </section>
+
+    <section class="bs-step" data-scene="sch-parts">
+      <h2>73% of school spending is salaries.</h2>
+      <p><span class="key" style="background:var(--s1)"></span>Salaries for teachers, aides, specialists, administrators and clerical staff, <span class="num">$37.1M</span>.</p>
+      <p><span class="key" style="background:color-mix(in oklab, var(--s1) 89%, var(--bg))"></span>School buildings, <span class="num">$4.0M</span>: custodians, electricity, heat, water and repairs. <span class="key" style="background:color-mix(in oklab, var(--s1) 78%, var(--bg))"></span>Transportation, <span class="num">$1.2M</span>.</p>
+      <p><span class="key" style="background:color-mix(in oklab, var(--s1) 67%, var(--bg))"></span>Tuition for students placed outside the district, <span class="num">$2.3M</span>. <span class="key" style="background:color-mix(in oklab, var(--s1) 56%, var(--bg))"></span>Supplies, software and other costs, <span class="num">$3.0M</span>.</p>
+      <p><span class="key" style="background:color-mix(in oklab, var(--s1) 45%, var(--bg))"></span>Essex Tech, <span class="num">$750,000</span>, and state charges for charter schools and school choice, <span class="num">$2.4M</span>.</p>
+      <p>The groupings are ours, from the line items in the town's budget.<sup class="fn" data-src="ob_exp"></sup></p>
+    </section>
+
+    <section class="bs-step" data-scene="sch-sal">
+      <h2>78% of the school department's budget is salaries.</h2>
+      <p>Pay for teachers, aides, specialists and administrators comes to <span class="num">$37.1M</span> of the department's <span class="num">$47.6M</span>.</p>
+      <p>The other <span class="num">$10.5M</span> covers custodians and utilities, special education tuition and transportation, supplies, software and building upkeep.<sup class="fn" data-src="ob_exp"></sup></p>
+    </section>
+
+    <section class="bs-step" data-scene="sch-fund">
+      <h2>Chapter 70 aid covers about 15% of school costs.</h2>
+      <p><span class="key" style="background:var(--r3)"></span>Chapter 70 aid is <span class="num">$7.4M</span>.</p>
+      <p><span class="key" style="background:var(--whole)"></span>The other <span class="num">$43.4M</span> comes from the general budget: mostly the property tax.</p>
+      <p>Families also pay some costs outside the budget. Bus service for students in kindergarten through grade 6 who live within two miles costs <span class="num">$260</span> a year.<sup class="fn" data-src="ob_rev ob_exp pkt"></sup></p>
+    </section>
+
+    <section class="bs-step" data-scene="sch-pp">
+      <h2>Marblehead spent <span class="num">$21,972</span> per student in fiscal 2024.</h2>
+      <p>That is the state education department's figure across all funds, including benefits paid through the town's budget. Ten years earlier, in fiscal 2014, it was <span class="num">$13,218</span>.<sup class="fn" data-src="dese"></sup></p>
+    </section>
+
+    <section class="bs-step" data-scene="sch-trend">
+      <h2>Enrollment fell 7% in one year.</h2>
+      <p>The district counted <span class="num">2,564</span> students from pre-kindergarten through grade 12 on October 1, 2024, and <span class="num">2,394</span> a year later.<sup class="fn" data-src="pkt"></sup></p>
+    </section>
+
+    <section class="bs-step" data-scene="sch-ood">
+      <h2>Tuition outside the district is <span class="num">$2.3M</span> this year, after a $1.5M prepayment.</h2>
+      <p>When the schools can't meet a student's needs in Marblehead, the law requires them to pay for a placement elsewhere. The School Committee's plan put private day schools at <span class="num">$2.6M</span> and residential schools at <span class="num">$1.6M</span>, before the state's circuit breaker program repays <span class="num">$2.1M</span>.</p>
+      <p>To make room in this year's budget, the schools prepaid <span class="num">$1.5M</span> of fiscal 2027 tuition with fiscal 2026 money and cut their budget by the same amount.<sup class="fn" data-src="pkt atm ob_exp"></sup></p>
+    </section>
+
+    <section class="bs-step" data-scene="twn-back">
+      <h2>Town departments cost <span class="num">$31.3M</span>.</h2>
+      <p>That is the departments' own budgets. Their employees' health insurance and pensions are in the shared lines further down.<sup class="fn" data-src="ob_exp"></sup></p>
+    </section>
+
+    <section class="bs-step" data-scene="twn-groups">
+      <h2>Public safety is 40% of town departments.</h2>
+      <p>Public safety, mostly police and fire, costs <span class="num">$12.6M</span>. Public works is <span class="num">$7.4M</span>, the offices that run the town <span class="num">$5.6M</span>, the library and recreation <span class="num">$2.7M</span>, and health and human services <span class="num">$1.1M</span>. Another <span class="num">$2.0M</span> is the override's new capital fund, the reserve fund and state charges.<sup class="fn" data-src="ob_exp"></sup></p>
+    </section>
+
+    <section class="bs-step" data-scene="twn-saf">
+      <h2>Fire <span class="num">$6.5M</span>, police <span class="num">$5.4M</span>.</h2>
+      <p>The fire department answered 3,552 calls in 2025, 1,461 of them medical. The joint police and fire dispatch center logged 20,249 calls.<sup class="fn" data-src="ar25"></sup></p>
+      <p>The override adds four firefighters, two police officers and a school resource officer.<sup class="fn" data-src="ob_exp tracker"></sup></p>
+    </section>
+
+    <section class="bs-step" data-scene="twn-dpw">
+      <h2>Trash and recycling <span class="num">$4.0M</span>, public works <span class="num">$2.8M</span>.</h2>
+      <p>Curbside collection, <span class="num">$2.2M</span>, is now paid by the trash override instead of a fee. The waste department adds <span class="num">$1.8M</span>. Cemeteries cost <span class="num">$469,000</span>.<sup class="fn" data-src="ob_exp elec"></sup></p>
+    </section>
+
+    <section class="bs-step" data-scene="twn-gov">
+      <h2>Running the town costs <span class="num">$5.6M</span>.</h2>
+      <p>Finance is the largest office, <span class="num">$2.1M</span>. The Select Board's office is <span class="num">$790,000</span>, public buildings <span class="num">$701,000</span> and community development and planning <span class="num">$582,000</span>.<sup class="fn" data-src="ob_exp"></sup></p>
+    </section>
+
+    <section class="bs-step" data-scene="twn-cul">
+      <h2>The library is <span class="num">$1.6M</span>.</h2>
+      <p>The override restored <span class="num">$738,000</span> of the Abbot Public Library's budget. Recreation and parks cost <span class="num">$1.1M</span>, the Council on Aging <span class="num">$524,000</span>, the health department <span class="num">$399,000</span> and veterans' services <span class="num">$155,000</span>.<sup class="fn" data-src="ob_exp"></sup></p>
+    </section>
+
+    <section class="bs-step" data-scene="twn-shared">
+      <h2>Benefits and debt cost <span class="num">$35.8M</span>, for town and schools together.</h2>
+      <p><span class="key" style="background:var(--r8)"></span>Insurance, pensions and other benefits, <span class="num">$24.8M</span>. Group health insurance is <span class="num">$16.8M</span> of that and the retirement assessment <span class="num">$5.8M</span>.</p>
+      <p><span class="key" style="background:color-mix(in oklab, var(--r8) 85%, var(--bg))"></span>Debt payments, <span class="num">$11.0M</span>, all of it excluded debt.</p>
+      <p>The town budgets these as shared lines and does not publish the schools' share in dollars.<sup class="fn" data-src="ob_exp prop"></sup></p>
+    </section>
+
+    <section class="bs-step" data-scene="twn-fee">
+      <h2>Water, sewer and the harbor take no tax money.</h2>
+      <p>Water costs <span class="num">$6.9M</span>, <span class="num">$4.2M</span> of it for water bought from the state water authority (MWRA). Sewer costs <span class="num">$4.8M</span>, <span class="num">$2.3M</span> of it for the South Essex Sewerage District. The harbor costs <span class="num">$1.7M</span>.</p>
+      <p>Each is paid by its own bills and fees and its fund's reserves.<sup class="fn" data-src="prop atm"></sup></p>
+    </section>
+
+    <section class="bs-step" data-scene="twn-once">
+      <h2>About <span class="num">$5.5M</span> is spent once or not yet itemized.</h2>
+      <p>Water and sewer construction from those funds' reserves, <span class="num">$4.5M</span>. Vehicles and equipment, <span class="num">$511,000</span>.</p>
+      <p>The last <span class="num">$441,000</span> is the amount by which the town's revenue budget exceeds the spending we could itemize. It may be smaller articles or the reserve for tax abatements. The state's tax recap, due after December 8, will settle it.<sup class="fn" data-src="atm ob_rev ob_exp"></sup></p>
+    </section>
+
+    <section class="bs-step" data-scene="bill">
+      <h2>The average home's bill was about <span class="num">$11,055</span> in fiscal 2026.</h2>
+      <p>That was a home assessed at <span class="num">$1,291,507</span>, at <span class="num">$8.56</span> per $1,000. The property tax pays for most of the general budget and all of the debt payments.</p>
+      <p>The fiscal 2027 rate, the first with the override in it, is set at the Select Board's classification hearing on December 8.<sup class="fn" data-src="avg rate"></sup></p>
+    </section>
+    <section class="bs-step bs-end" data-scene="end" aria-label="The whole budget, in and out"></section>
+  </div>
+</div>
+<dialog class="bs-stmt" id="bstmt" aria-labelledby="bstmtH">
+  <div class="st-head"><h2 id="bstmtH">The whole budget, as a statement</h2><button type="button" class="st-x" aria-label="Close">&times;</button></div>
+      <p class="st-note">Fiscal 2027, in millions of dollars. Shares are of each side's total.</p>
+      <div class="st2" id="tbl">
+        <div class="st-in"><table id="tblIn"><thead><tr><th>Money in</th><th class="n">$ millions</th><th class="n p">Share</th></tr></thead><tbody></tbody></table></div>
+        <div class="st-out"><table id="tblOut"><thead><tr><th>Money out</th><th class="n">$ millions</th><th class="n p">Share</th></tr></thead><tbody></tbody></table></div>
+        <div class="st-bal"><span class="lb">Total money in</span><b id="stTin"></b><span class="ln"><em>State law requires every town budget to balance.</em></span><b id="stTout"></b><span class="lb">Total money out</span></div>
+      </div>
+    </dialog>
+<div class="bs-tip" id="btip" role="tooltip"></div>
+</section>
+
+<section class="pg" id="sources" aria-labelledby="srH"><div class="wrap">
+  <h2 class="pgh" id="srH">Sources</h2>
+  <p class="pgsub">Each source is listed once. The numbers through the page point here.</p>
+  <ol class="srcs" id="srcList"></ol>
+  <div class="prose src-notes">
+    <p><b>Our own arithmetic.</b> The $136.6M total is our sum: the town's fiscal 2027 revenue budget for the general fund, plus free cash and other funds voted at Town Meeting, plus the water, sewer and harbor funds. The split of the property tax between homes and businesses uses the fiscal 2026 residential share (95.55%) until the fiscal 2027 figures are set. The school spending groups (salaries, buildings, transportation, tuition, other) are our grouping of the line items in the town's Open Budget. Debt is shown as all excluded because Marblehead's debt payments equal its debt exclusion. Figures from the May 4, 2026 Town Meeting come from an AI transcript of the recording and are cross-checked against the Open Budget where it has them.</p>
+    <p><b>Design.</b> This page's design and code are adapted, with his permission, from Brendan Quinn's <a href="https://github.com/banquin/westford-ledger">Westford Ledger</a>.</p>
+  </div>
+</div></section>
+</main>
+<footer class="foot" data-foot></footer>
+
+<script src="/assets/ledger/data.js"></script>
+<script src="/assets/ledger/glass.js"></script>
+<script src="/assets/ledger/site.js"></script>
+<script src="/assets/ledger/budget-model.js"></script>
+<script>
+// The statement view: the same model as the diagram, as two tables.
+(() => {
+  const B = window.LEDGER_BUDGET, $ = id => document.getElementById(id), m1 = v => (v / 1e6).toFixed(1);
+  const IN = [[1, 'Property tax inside the limit', B.LEVY], [2, 'Homes (estimated share)', B.LEVY * B.RES], [2, 'Businesses (estimated share)', B.LEVY * (1 - B.RES)],
+    [1, 'Debt exclusions', B.DEBT], ...B.REV.filter(r => !['res', 'bus', 'exc'].includes(r.id)).map(r => [1, r.t, r.v])];
+  const OUT = [[1, 'Schools', B.SCH_T], ...B.SCH.map(s => [2, s.t, s.v]), [1, 'Town departments', B.TWN_T], ...B.GROUPS.map(g => [2, g.t, g.v]),
+    ...B.REST.filter(r => r.id !== 'twn').map(r => [1, r.t, r.v])];
+  const body = (rows, tot) => rows.map((r, i) => { const nx = rows[i + 1], end = r[0] > 1 && (!nx || nx[0] === 1) ? ' end' : '';
+    return `<tr class="l${r[0]}${end}"><td>${r[1]}</td><td class="n">${m1(r[2])}</td><td class="n p">${(r[2] / tot * 100).toFixed(1)}%</td></tr>`; }).join('');
+  $('tblIn').tBodies[0].innerHTML = body(IN, B.TOTAL); $('tblOut').tBodies[0].innerHTML = body(OUT, B.TOTAL);
+  $('stTin').textContent = '$' + m1(B.TOTAL) + 'M'; $('stTout').textContent = '$' + m1(B.SCH_T + B.REST_T) + 'M';
+})();
+</script>
+<script src="/assets/ledger/footnotes.js"></script>
+<script src="/assets/ledger/budget-story.js"></script>
+</body></html>

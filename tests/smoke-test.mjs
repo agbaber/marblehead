@@ -36,14 +36,14 @@ async function testHomepageLoads(page) {
   }
 
   const tiles = await page.$$('.home-tile');
-  tiles.length === 18
-    ? ok('18 tiles on homepage (incl. departments, roads and projects)')
-    : fail('Homepage tiles', `expected 18 .home-tile, got ${tiles.length}`);
+  tiles.length === 19
+    ? ok('19 tiles on homepage (incl. departments, roads, projects and budget basics)')
+    : fail('Homepage tiles', `expected 19 .home-tile, got ${tiles.length}`);
 
   const sectionTiles = await page.$$('.home-tiles[data-home-row="sections"] .home-tile');
-  sectionTiles.length === 8
-    ? ok('8 section tiles')
-    : fail('Section tiles', `expected 8, got ${sectionTiles.length}`);
+  sectionTiles.length === 9
+    ? ok('9 section tiles')
+    : fail('Section tiles', `expected 9, got ${sectionTiles.length}`);
 
   const comingUp = await page.$$('.coming-up-list li');
   comingUp.length >= 1
@@ -57,6 +57,25 @@ async function testHomepageLoads(page) {
 
   const divider = await page.$('.home-divider');
   divider ? ok('Notable-pieces divider present') : fail('Divider', '.home-divider missing');
+}
+
+async function testBudgetBasicsPageLoads(page) {
+  console.log('\n--- Budget basics (scrollytelling) ---');
+  const errs = [];
+  const onErr = e => errs.push(e.message);
+  page.on('pageerror', onErr);
+  const resp = await page.goto(`${SITE}/budget-basics.html`, { waitUntil: 'networkidle' });
+  resp && resp.ok() ? ok('/budget-basics.html loads') : fail('/budget-basics.html', `status ${resp && resp.status()}`);
+  const steps = await page.$$('#bstory .bs-step');
+  steps.length >= 25 ? ok(`${steps.length} story steps`) : fail('Story steps', `expected >= 25, got ${steps.length}`);
+  const nodes = await page.$$eval('#sk rect.nd', els => els.length);
+  nodes > 20 ? ok(`Sankey drew ${nodes} nodes`) : fail('Sankey', `only ${nodes} nodes`);
+  const [tin, tout] = await page.$$eval('#stTin, #stTout', els => els.map(e => e.textContent));
+  tin && tin === tout ? ok(`Statement balances (${tin} in = ${tout} out)`) : fail('Statement balance', `${tin} vs ${tout}`);
+  const srcs = await page.$$eval('#srcList li', els => els.length);
+  srcs >= 10 ? ok(`${srcs} sources listed`) : fail('Sources', `only ${srcs}`);
+  page.off('pageerror', onErr);
+  errs.length === 0 ? ok('No page errors') : fail('Page errors', errs.join(' | '));
 }
 
 async function testProjectsPageLoads(page) {
@@ -838,6 +857,7 @@ async function testTopicMeetingCounts(page) {
     await testNavLinks(page1);
     await testCheckbookPageLoads(page1);
     await testProjectsPageLoads(page1);
+    await testBudgetBasicsPageLoads(page1);
     await testCheckbookFY26PageLoads(page1);
     await testGeneralGovernmentPeerChart(page1);
     await testSchoolAgeVsEnrollment(page1);
