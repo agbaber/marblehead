@@ -7,7 +7,12 @@ on:
 
 jobs:
   smoke:
-    runs-on: ubuntu-latest
+    # Pinned: ubuntu-latest became ubuntu-26.04 around Nov 17 2026, and
+    # Playwright 1.59 refuses to install Chromium there ("does not support
+    # chromium on ubuntu26.04-x64"). Every PR failed smoke, so no refresh
+    # PR merged and the checkbook froze at Nov 12 for three weeks. Move to
+    # 26.04 only together with a Playwright bump that supports it.
+    runs-on: ubuntu-24.04
     # Normal run is ~2 min. 20 leaves room for a slow Playwright CDN
     # download on a cache miss without the 10-minute cliff that
     # cancelled the smoke check on PRs #1150 and #1287.
@@ -44,7 +49,7 @@ jobs:
       # every run, and the Azure apt mirror stalling inside it is what
       # pushed PR #1150 (Aug 18) and PR #1287 (Oct 9) past the job
       # timeout and wedged the checkbook refresh for 10+ days each.
-      # ubuntu-latest already ships Chromium's shared libraries.
+      # ubuntu-24.04 already ships Chromium's shared libraries.
       - run: npx playwright install chromium
 
       - name: Start local server
