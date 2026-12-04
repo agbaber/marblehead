@@ -43,8 +43,12 @@ const EXC = [
 
 // Money out
 const SCHOOL_DEPT = 47620287, ESSEX = 749920, CHARTER = 2305546, CHOICE = 90034;
+const BEN = 24817164;      // Other General Government: health insurance, pensions, Medicare, OPEB, stabilization, other insurance
+const BEN_SCH = 12500000;  // the Finance Committee's allocation of those costs to school employees and retirees (Apr 6, 2026)
+const BEN_TWN = BEN - BEN_SCH; // derived: the rest, town employees and retirees and other shared costs
 const SCH = [
   {id:'mps', t:'Marblehead Public Schools', v:SCHOOL_DEPT},
+  {id:'sben', t:'Benefits for school employees and retirees', v:BEN_SCH},
   {id:'est', t:'Essex North Shore Tech', v:ESSEX},
   {id:'chg', t:'Charter and choice charges', v:CHARTER + CHOICE}
 ];
@@ -56,7 +60,8 @@ const GROUPS = [
   {id:'g_gov', t:'Running the town', v:5595846},
   {id:'g_cul', t:'Library and recreation', v:2693719},
   {id:'g_hhs', t:'Health and human services', v:1077740},
-  {id:'g_rsv', t:'Capital and reserve', v:1000000 + 373000 + STATE_OTHER, note:'New override capital funding $1.0M, the Finance Committee reserve fund $373K, and state charges such as the MBTA assessment.'}
+  {id:'g_rsv', t:'Capital and reserve', v:1000000 + 373000 + STATE_OTHER, note:'New override capital funding $1.0M, the Finance Committee reserve fund $373K, and state charges such as the MBTA assessment.'},
+  {id:'g_ben', t:'Town benefits', v:BEN_TWN, note:'Health insurance, pensions, Medicare and other shared costs not allocated to the schools. Includes $250K for stabilization and $97K for retiree health (OPEB) from the override.'}
 ];
 const TWN_T = GROUPS.reduce((a, d) => a + d.v, 0);
 const SVC = {
@@ -65,15 +70,15 @@ const SVC = {
   g_gov:[['fin','Finance',2125453],['bldgs','Public buildings',701225],['sb','Select Board',790176],['cdp','Community development and planning',581657],['asr','Assessors',388003],['clerk','Town Clerk, elections',400202],['hr','Human resources',314480],['legal','Town Counsel',278000],['brd','Other boards',16650]],
   g_cul:[['lib','Abbot Public Library',1595790,'Includes $738K restored by the override.'],['rec','Recreation and parks',1088429],['mem','Memorial and Veterans Day',9500]],
   g_hhs:[['coa','Council on Aging',523548],['boh','Health',399320],['vet','Veterans’ services',154872]],
-  g_rsv:[['cap','Capital funding (override)',1000000],['rfund','Reserve fund',373000],['st','State and regional charges',STATE_OTHER]]
+  g_rsv:[['cap','Capital funding (override)',1000000],['rfund','Reserve fund',373000],['st','State and regional charges',STATE_OTHER]],
+  g_ben:[]
 };
-const BEN = 24817164;   // Other General Government: health insurance, pensions, Medicare, OPEB, stabilization, other insurance
 const ENT_W = 6865301, ENT_S = 4799291, ENT_H = 1669500;
 const ART9 = 510682;
-const UNMATCHED = TOTAL - SCH_T - TWN_T - BEN - DEBT - ENT_OP - ENT_CAP - ART9; // derived: revenue budget less itemized spending
+const UNMATCHED = TOTAL - SCH_T - TWN_T - DEBT - ENT_OP - ENT_CAP - ART9; // derived: revenue budget less itemized spending
 const REST = [
   {id:'twn', t:'Town services', v:TWN_T},
-  {id:'shr', t:'Benefits and debt', v:BEN + DEBT},
+  {id:'shr', t:'Debt payments', v:DEBT},
   {id:'fee', t:'Water, sewer and harbor', v:ENT_OP},
   {id:'once', t:'One-time and other', v:ENT_CAP + ART9 + UNMATCHED}
 ];
@@ -102,20 +107,21 @@ function buildModel(){
     {id:'p_fee', col:1, t:'Water, sewer and harbor', c:'--r5', note:'Their fees and reserves stay with those services.'},
     {id:'p_one', col:1, t:'One-time money', c:'--r6', note:'Free cash and the waste revolving fund, spent by a separate Town Meeting vote on vehicles and equipment.'},
     {id:'p_exc', col:1, t:'Debt exclusions', c:'--r7', note:'Voted at the ballot for specific loans. They come off the bill when the loans are paid.'},
-    {id:'o_sch', col:2, t:'Schools', c:'--s1', note:'The school department, Essex Tech, and state charges for Marblehead students at charter and other public schools. School employees’ insurance and pensions are in Benefits and debt.'},
-    {id:'o_twn', col:2, t:'Town services', c:'--t1', note:'Department budgets. Town employees’ insurance and pensions are in Benefits and debt.'},
-    {id:'o_cpa', col:2, t:'Benefits and debt', c:'--r8', note:'Health insurance, pensions and debt for town and school together. The town budgets them as shared lines.'},
+    {id:'o_sch', col:2, t:'Schools', c:'--s1', note:'The school department, school employees’ and retirees’ insurance and pensions, Essex Tech, and state charges for Marblehead students at charter and other public schools.'},
+    {id:'o_twn', col:2, t:'Town services', c:'--t1', note:'Department budgets plus town employees’ and retirees’ insurance and pensions.'},
+    {id:'o_cpa', col:2, t:'Debt payments', c:'--r8', note:'Excluded debt for town and school projects together. The town does not publish the split.'},
     {id:'o_fee', col:2, t:'Water, sewer and harbor', c:'--r5'},
     {id:'o_once', col:2, t:'One-time and other', c:'--r6'},
     {id:'d_sstaff', col:3, t:'School salaries', up:'o_sch', v:S_STAFF, note:'Teachers, aides, specialists, administrators and clerical staff. Custodians and bus drivers are counted with buildings and buses.'},
+    {id:'d_sben', col:3, t:'School benefits', up:'o_sch', v:BEN_SCH, note:'Health insurance, pensions and other benefits for school employees and retirees: the Finance Committee’s April 2026 allocation of the town’s shared benefit lines.'},
     {id:'d_sfac', col:3, t:'School buildings', up:'o_sch', v:S_FAC, note:'Custodians, electricity, heat, water and building repairs.'},
     {id:'d_sbus', col:3, t:'Transportation', up:'o_sch', v:S_BUS, note:'Special education, athletic, foster and homeless transportation. Most regular busing is paid by family fees outside this budget.'},
     {id:'d_soth', col:3, t:'Out-of-district tuition', up:'o_sch', v:S_TUIT, note:'Collaboratives, private and residential schools, after $1.5M was prepaid from fiscal 2026 money.'},
     {id:'d_nvt', col:3, t:'Other school costs', up:'o_sch', v:S_OTH, note:'Supplies, software, Medicare, legal, contracted services and athletics.'},
     {id:'d_schg', col:3, t:'Tech, charter, choice', up:'o_sch', v:ESSEX + CHARTER + CHOICE, note:'Essex North Shore Agricultural and Technical School $750K; state charges for charter schools $2.3M and school choice $90K.'},
     ...GROUPS.map(d => ({id:'d_' + d.id, col:3, t:d.t, note:d.note || SVC[d.id].map(s => s[1]).join(', ') + '.', up:'o_twn', v:d.v})),
-    {id:'d_cpad', col:3, t:'Insurance, pensions', up:'o_cpa', v:BEN, note:'Group health insurance $16.8M, the county retirement assessment $5.8M, Medicare, workers’ compensation and other insurance, plus override money for OPEB and stabilization.'},
-    {id:'d_cpap', col:3, t:'Debt payments', up:'o_cpa', v:DEBT, note:'Every dollar is excluded debt approved by voters.'},
+    {id:'d_cpad', col:3, t:'Principal', up:'o_cpa', v:7010000, note:'Paying down what was borrowed. Every dollar is excluded debt approved by voters.'},
+    {id:'d_cpap', col:3, t:'Interest', up:'o_cpa', v:3961016},
     {id:'d_water', col:3, t:'Water', up:'o_fee', v:ENT_W, note:'Includes $4.2M for the state water authority (MWRA).'},
     {id:'d_storm', col:3, t:'Sewer', up:'o_fee', v:ENT_S, note:'Includes $2.3M for the South Essex Sewerage District.'},
     {id:'d_amb', col:3, t:'Harbor', up:'o_fee', v:ENT_H},
@@ -135,7 +141,7 @@ function buildModel(){
     {s:'i_free', t:'p_gen', v:FREE_OP, note:'$5M of free cash reduces the tax rate; $143K pays the new fire contract.'},
     {s:'i_c70', t:'p_c70', v:CH70}, {s:'i_ent', t:'p_fee', v:ENT_OP + ENT_CAP}, {s:'i_free', t:'p_one', v:FREE_ART}, {s:'i_othf', t:'p_one', v:OTHF_ONE},
     {s:'i_exc', t:'p_exc', v:DEBT},
-    {s:'p_gen', t:'o_sch', v:SCH_T - CH70}, {s:'p_gen', t:'o_twn', v:TWN_T}, {s:'p_gen', t:'o_cpa', v:BEN},
+    {s:'p_gen', t:'o_sch', v:SCH_T - CH70}, {s:'p_gen', t:'o_twn', v:TWN_T},
     {s:'p_gen', t:'o_once', v:UNMATCHED},
     {s:'p_fee', t:'o_fee', v:ENT_OP}, {s:'p_fee', t:'o_once', v:ENT_CAP, note:'Water and sewer construction from retained earnings (Article 13).'},
     {s:'p_c70', t:'o_sch', v:CH70}, {s:'p_one', t:'o_once', v:ART9},
@@ -146,5 +152,5 @@ function buildModel(){
   N.forEach(n => { const i = L.filter(l => l.t === n.id).reduce((a, l) => a + l.v, 0), o = L.filter(l => l.s === n.id).reduce((a, l) => a + l.v, 0); n.v = Math.max(i, o); });
   return {N, L, M:Mp};
 }
-window.LEDGER_BUDGET = {fm, fd, pct, mix, col, buildModel, TOTAL, LEVY, RES, REV, L_BASE, L_INC, L_GROW, OVR, TRASH, EXC, SCH, SCH_T, GROUPS, TWN_T, SVC, REST, REST_T, BEN, DEBT, CH70, UNMATCHED};
+window.LEDGER_BUDGET = {fm, fd, pct, mix, col, buildModel, TOTAL, LEVY, RES, REV, L_BASE, L_INC, L_GROW, OVR, TRASH, EXC, SCH, SCH_T, GROUPS, TWN_T, SVC, REST, REST_T, BEN, BEN_SCH, BEN_TWN, DEBT, CH70, UNMATCHED};
 })();

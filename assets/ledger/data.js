@@ -18,6 +18,7 @@ const S = {
   pkt: {t:'Marblehead Public Schools, FY27 budget packet, School Committee, Feb 5, 2026', u:'/data/schools/sc-meetings-fy26/agenda-and-materials-2-5-2026-fy27-budget-packet.txt'},
   ar25: {t:'Town of Marblehead, 2025 Annual Town Report (Fire Department; Joint Dispatch Communications Center)', u:'/data/town_docs/annual_reports/Annual-Report-2025.txt'},
   tracker: {t:'Marblehead Data, Override tracker', u:'/override-tracker.html'},
+  fincom: {t:'Finance Committee, April 6, 2026: about $12.5M of other general government costs relate to school employees and retirees (AI transcript of the MHTV recording, 1:42:45)', u:'/meetings/finance-committee-2026-04-06/'},
   rate: {t:'Marblehead Independent, "Board to set tax rate Dec. 8," Nov 2, 2026', u:'https://www.marbleheadindependent.com/board-to-set-tax-rate-dec-8/'}
 };
 return {S};

@@ -36,10 +36,10 @@ const stage = (() => {
   const pools = N.filter(n => n.col === 1);
   const SN = {i_c70:'State school aid', i_res:'Tax on homes', i_bus:'Tax on businesses', i_aid:'Other state aid', i_loc:'Excise, permits', i_ent:'Water, sewer, harbor', i_free:'Free cash', i_othf:'Other funds', i_exc:'Debt exclusions',
     p_c70:'School aid', p_gen:'General budget', p_fee:'Water, sewer, harbor', p_one:'One-time money', p_exc:'Debt exclusions',
-    o_sch:'Schools', o_twn:'Town services', o_fee:'Water, sewer, harbor', o_once:'One-time, other', o_cpa:'Benefits, debt',
-    d_sstaff:'Salaries', d_sfac:'Buildings', d_sbus:'Transportation', d_soth:'Tuition', d_nvt:'Other costs', d_schg:'Tech, charter',
-    d_g_saf:'Public safety', d_g_dpw:'Public works', d_g_gov:'Running the town', d_g_cul:'Library, recreation', d_g_hhs:'Health, human svcs', d_g_rsv:'Capital, reserve',
-    d_cap:'Water, sewer work', d_arts:'Vehicles', d_unm:'Not itemized', d_cpad:'Insurance, pensions', d_cpap:'Debt', d_water:'Water', d_storm:'Sewer', d_amb:'Harbor'};
+    o_sch:'Schools', o_twn:'Town services', o_fee:'Water, sewer, harbor', o_once:'One-time, other', o_cpa:'Debt',
+    d_sstaff:'Salaries', d_sben:'Benefits', d_sfac:'Buildings', d_sbus:'Transportation', d_soth:'Tuition', d_nvt:'Other costs', d_schg:'Tech, charter',
+    d_g_saf:'Public safety', d_g_dpw:'Public works', d_g_gov:'Running the town', d_g_cul:'Library, recreation', d_g_hhs:'Health, human svcs', d_g_rsv:'Capital, reserve', d_g_ben:'Benefits',
+    d_cap:'Water, sewer work', d_arts:'Vehicles', d_unm:'Not itemized', d_cpad:'Principal', d_cpap:'Interest', d_water:'Water', d_storm:'Sewer', d_amb:'Harbor'};
 
   // asides that open for a step and fold back: the levy limit, the three sets of excluded loans, the services inside each town group
   const add = n => { N.push(n); M[n.id] = n; return n; };
@@ -47,14 +47,14 @@ const stage = (() => {
   add({id:'lv_inc', col:6, t:'Plus 2.5%', v:L_INC, c:'--r4', only:['rev-levy'], aside:true, lag:700, up2:true});
   add({id:'lv_grow', col:6, t:'New growth', v:L_GROW, c:'--r5', only:['rev-levy'], aside:true, lag:1400, up2:true});
   EXC.forEach((x, j) => { const n = add({id:'x_' + x.id, col:5, t:x.t, v:x.v, note:x.note, c:mix('--r7', 100 - j * 26), up:'p_exc', only:['exc-parts'], aside:true}); L.push({s:'p_exc', t:n.id, v:x.v, c:n.c, aside:true}); });
-  const GSTEP = {g_saf:'twn-saf', g_dpw:'twn-dpw', g_gov:'twn-gov', g_cul:'twn-cul', g_hhs:'twn-cul', g_rsv:'twn-cul'};
+  const GSTEP = {g_saf:'twn-saf', g_dpw:'twn-dpw', g_gov:'twn-gov', g_cul:'twn-cul', g_hhs:'twn-cul', g_rsv:'twn-cul', g_ben:'twn-cul'};
   GROUPS.forEach(g => SVC[g.id].forEach(([id, t, v, note]) => { const p = M['d_' + g.id]; const n = add({id:'s_' + id, col:4, t, v, note, c:p.c, up:p.id, only:[GSTEP[g.id]], aside:true}); L.push({s:p.id, t:n.id, v, c:p.c, aside:true}); }));
   const svc = gids => gids.flatMap(g => ['d_' + g, ...SVC[g].map(s => 's_' + s[0])]);
   const vis = (n, i) => n.only ? n.only.includes(order[i]) : i >= n.at;
 
   // what each step shows: which view, which pieces are lit, and the readout. On a phone the stage is short, so a step about one part
   // of a view names it in `cam`: the view is enlarged `z` times and centered on those pieces.
-  const SCHD = ['d_sstaff', 'd_sfac', 'd_sbus', 'd_soth', 'd_nvt', 'd_schg'];
+  const SCHD = ['d_sstaff', 'd_sben', 'd_sfac', 'd_sbus', 'd_soth', 'd_nvt', 'd_schg'];
   const STEP = {
     'whole':     {view:'whole', crumb:['Budget'], rv:TOTAL, rl:'fiscal 2027, all funds'},
     'rev-res':   {view:'in', crumb:IN, rl:'counted so far, of ' + fm(TOTAL)},
@@ -82,7 +82,7 @@ const stage = (() => {
     'twn-dpw':   {view:'twns', crumb:[...OUT, 'Town services', 'Public works'], rv:M.d_g_dpw.v, rl:'of ' + fm(TWN_T) + ' in town services', focus:['o_twn', ...svc(['g_dpw'])], cam:{ids:svc(['g_dpw']), z:1.6}},
     'twn-gov':   {view:'twns', crumb:[...OUT, 'Town services', 'Running the town'], rv:M.d_g_gov.v, rl:'of ' + fm(TWN_T) + ' in town services', focus:['o_twn', ...svc(['g_gov'])], cam:{ids:svc(['g_gov']), z:1.6}},
     'twn-cul':   {view:'twns', crumb:[...OUT, 'Town services', 'Library and human services'], rv:M.d_g_cul.v + M.d_g_hhs.v + M.d_g_rsv.v, rl:'of ' + fm(TWN_T) + ' in town services', focus:['o_twn', ...svc(['g_cul', 'g_hhs', 'g_rsv'])], cam:{ids:svc(['g_cul', 'g_hhs', 'g_rsv']), z:1.6}},
-    'twn-shared':{view:'fee', crumb:[...OUT, 'Benefits and debt'], rv:M.o_cpa.v, rl:'benefits and debt', focus:['p_gen', 'p_exc', 'o_cpa', 'd_cpad', 'd_cpap'], cam:{ids:['o_cpa', 'd_cpad', 'd_cpap'], z:1.35}},
+    'twn-shared':{view:'fee', crumb:[...OUT, 'Debt'], rv:M.o_cpa.v, rl:'debt payments', focus:['p_gen', 'p_exc', 'o_cpa', 'd_cpad', 'd_cpap'], cam:{ids:['o_cpa', 'd_cpad', 'd_cpap'], z:1.35}},
     'twn-fee':   {view:'fee', crumb:[...OUT, 'Water, sewer and harbor'], rv:M.o_fee.v, rl:'paid by their own fees', focus:['p_fee', 'o_fee', 'd_water', 'd_storm', 'd_amb'], cam:{ids:['o_fee', 'd_water', 'd_storm', 'd_amb'], z:1.35}},
     'twn-once':  {view:'fee', crumb:[...OUT, 'One-time and other'], rv:M.o_once.v, rl:'one-time and other', focus:['p_fee', 'p_one', 'p_gen', 'o_once', 'd_cap', 'd_arts', 'd_unm'], cam:{ids:['o_once', 'd_cap', 'd_arts', 'd_unm'], z:1.35}},
     'bill':      {view:'all', crumb:['Average home', '$1,291,507'], rv:11055, dollars:true, rl:'average single-family bill, fiscal 2026', focus:['i_res', 'p_gen', 'o_sch', 'o_twn', 'o_fee', ...SCHD, ...GROUPS.map(g => 'd_' + g.id)]},
