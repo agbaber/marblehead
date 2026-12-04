@@ -50,20 +50,14 @@ It does **not** track permits, despite permits being on the original list.
 ## 2. License: what reuse is allowed
 
 **The repo has no license.** There is no LICENSE file and GitHub reports
-none. Under default copyright that means all rights reserved: we can read
-it and be inspired by it, but we may not copy its code, CSS, JavaScript or
-written copy into our repo.
+none, so default copyright applies (all rights reserved).
 
-What is free to use regardless: ideas, page structure, feature concepts
-(stage-tracked projects, a dated "coming up" list, three source labels),
-and the facts themselves, which aren't copyrightable.
+**Update 2026-12-04: Brendan told Andrew he's OK with Andrew using it.**
+That permission is personal and verbal, not a license on the repo. Plan:
 
-Recommendation: build from scratch in our own stack, inspired by the
-Ledger, and credit Brendan by name with a link on the new page(s) and on
-`about.html`. Separately, Andrew could ask Brendan whether he'd add an
-open license (MIT for code would match ours). If he does, nothing in this
-plan changes; we'd still build in our own Jekyll stack, but we could borrow
-specific components (the timeline view, for example) with attribution.
+- Build in our own Jekyll stack (his is vanilla JS with JS data files, ours is `_data/*.yml` + Liquid), so little code transfers directly anyway. Borrow his ideas freely: the six project stages, table layout, the dated "coming up" list, source labels.
+- Credit Brendan by name with a link on each new page and on `about.html`.
+- For a paper trail, ask Brendan to add an open license (MIT would match ours) or to confirm in writing, before we lift any of his code verbatim.
 
 ## 3. Westford source to Marblehead equivalent
 

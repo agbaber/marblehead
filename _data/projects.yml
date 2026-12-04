@@ -1,0 +1,260 @@
+# Town projects tracker, rendered by projects.html.
+# stage: 1 Proposed, 2 Studying, 3 Designing, 4 Funded, 5 Under way, 6 Done.
+# start/end: 'YYYY-MM' or 'YYYY', earliest/latest sourced step. end_expected: true = planned, not finished.
+# sources: primary first (warrant, FinCom report, Town Report, minutes, election results).
+#   "AI transcript" sources are MHTV recordings transcribed by AI; label them so.
+# Format inspired by Brendan Quinn's Westford Ledger (github.com/banquin/westford-ledger), used with his OK.
+updated: 2026-12-04
+items:
+  - id: high-school-roof-hvac
+    name: High School roof and rooftop heating and cooling
+    category: Schools
+    stage: 5
+    start: May 2022
+    cost: About $14 million total; the general contract alone was bid at $8.97 million
+    cost_short: About $14M
+    funding: Borrowing approved by voters as a debt exclusion (a temporary tax increase to repay it), $5.4 million in 2022 and $8,610,602 in 2025
+    last_vote: June 10, 2025 ballot, Question 2 (yes 4,436, no 1,579), after May 2025 Town Meeting Article 34
+    summary: The high school roof and the heating and cooling units on it are being replaced. About 70% of the contract value is the equipment. Homer Contracting won the general contract and had begun work by May 2026.
+    next: null
+    site_page: /school-building-maintenance.html
+    site_page_label: School buildings
+    sources:
+      - label: Finance Committee report to the May 5, 2025 Annual Town Meeting, Article 34 (archived as 2026_FinCom_Report.pdf)
+        url: https://github.com/agbaber/marblehead/releases/download/source-archive-v1/2026_FinCom_Report.pdf
+      - label: 2025 Annual Town Report, Town Meeting and June 10 election results
+        url: /data/town_docs/annual_reports/Annual-Report-2025.txt
+      - label: School Committee, Nov 20, 2025 (AI transcript of MHTV recording)
+        url: /meetings/school-committee-2025-11-20/
+      - label: Annual Town Meeting, May 4, 2026, Article 2 reports (AI transcript of MHTV recording)
+        url: /meetings/town-meeting-2026-05-04/
+
+  - id: mary-alley-building
+    name: Mary A. Alley Building heating, roof, windows and elevators
+    category: Buildings
+    stage: 5
+    start: May 2022
+    cost: About $6.2 million total
+    cost_short: About $6.2M
+    funding: Debt exclusion borrowing, $0.5 million voted in 2022 and $5.75 million in 2025
+    last_vote: June 10, 2025 ballot, Question 1 (yes 4,088, no 1,857), after May 2025 Town Meeting Article 33
+    summary: A phased renovation of the Mary A. Alley town office building, with offices staying open during the work. Construction started September 14, 2026.
+    next: null
+    site_page: /town-debt.html
+    site_page_label: Town debt
+    sources:
+      - label: Finance Committee report to the May 5, 2025 Annual Town Meeting, Article 33
+        url: https://github.com/agbaber/marblehead/releases/download/source-archive-v1/2026_FinCom_Report.pdf
+      - label: 2025 Annual Town Report, Town Meeting and June 10 election results
+        url: /data/town_docs/annual_reports/Annual-Report-2025.txt
+      - label: Select Board, Sep 9, 2026 (AI transcript of MHTV recording)
+        url: /meetings/select-board-2026-09-09/
+
+  - id: roads-article-11
+    name: Road and sidewalk program (2022 Article 11)
+    category: Roads and water
+    stage: 5
+    start: May 2022
+    cost: $12,475,000 authorized; $4.17 million spent and $1.82 million committed as of September 2026
+    cost_short: $12.5M
+    funding: Debt exclusion borrowing, alongside state Chapter 90 road aid
+    last_vote: May 2022 Town Meeting, Article 11, and the June 21, 2022 ballot
+    summary: A five-year program of full street rebuilds, sidewalks, curb ramps and repaving, scheduled after utility work on each street. Public Works reported $6.48 million left to spend in September 2026.
+    next: A Pleasant Street corridor redesign, estimated at about $3.5 million, is the top priority.
+    next_short: Pleasant Street redesign
+    site_page: /roads.html
+    site_page_label: How the town pays for roads
+    sources:
+      - label: 2022 Annual Town Report, Article 11
+        url: /data/town_docs/annual_reports/Annual-Report-2022.txt
+      - label: Select Board, Sep 23, 2026, Public Works update (AI transcript of MHTV recording)
+        url: /meetings/select-board-2026-09-23/
+
+  - id: override-2026-implementation
+    name: 2026 operating override, phase-in
+    category: Plans and programs
+    stage: 5
+    start: April 2026
+    cost: $15 million a year once fully phased in ($6.5 million town, $8.5 million schools)
+    cost_short: $15M a year
+    funding: A Proposition 2&frac12; general override, a permanent increase in the tax levy approved by voters
+    last_vote: June 9, 2026 ballot, Question 3 (yes 4,351, no 3,639)
+    summary: Voters approved the largest of three override tiers. It phases in over three years. Hiring has started, including police officers toward the chief's recommended force of 33.
+    next: Quarterly joint financial reviews by the Select Board, School Committee and Finance Committee.
+    next_short: Quarterly reviews
+    site_page: /override-tracker.html
+    site_page_label: Override tracker
+    sources:
+      - label: June 9, 2026 town election, official results
+        url: /data/town_docs/elections/2026-06-09-town-election-official-results.txt
+      - label: Override presentation, April 15, 2026
+        url: /data/2026-04-15_Override_Presentation_FINAL.txt
+      - label: Select Board, Oct 14, 2026 (AI transcript of MHTV recording)
+        url: /meetings/select-board-2026-10-14/
+
+  - id: mbta-3a-zoning
+    name: Multifamily zoning required by the state's MBTA Communities law
+    category: Zoning and housing
+    stage: 5
+    start: May 2024
+    cost: Not applicable
+    cost_short: "&ndash;"
+    funding: Not applicable
+    last_vote: May 4, 2026 Annual Town Meeting, Article 4
+    summary: State law requires towns near <abbr class="g" title="Massachusetts Bay Transportation Authority">MBTA</abbr> transit to zone for multifamily housing. Town Meeting rejected a plan in 2024 (377&ndash;410). A 2025 plan passed Town Meeting (951&ndash;759) and was repealed by referendum (3,297 yes, 3,642 no). A revised plan using the Tedesco and Broughton Road areas passed in May 2026, with capacity for 900 units against the 897 the state requires.
+    next: The state's review of whether the new zoning complies.
+    next_short: State review
+    site_page: null
+    sources:
+      - label: 2024 Annual Town Report, Town Meeting results
+        url: /data/town_docs/annual_reports/Annual-Report-2024.txt
+      - label: 2025 Annual Town Report, Town Meeting and referendum results
+        url: /data/town_docs/annual_reports/Annual-Report-2025.txt
+      - label: Annual Town Meeting, May 4, 2026, Article 4 (AI transcript of MHTV recording)
+        url: /meetings/town-meeting-2026-05-04/
+
+  - id: coffin-school-reuse
+    name: Coffin School reuse
+    category: Buildings
+    stage: 2
+    start: May 2025
+    cost: Not reported
+    cost_short: Not reported
+    funding: Not reported; Town Meeting authorized the Select Board to sell it
+    last_vote: May 2025 Town Meeting, Article 31 (229&ndash;86)
+    summary: Town Meeting moved the closed school from the School Committee to the Select Board, with authority to sell it. The town requested proposals on September 2, 2026; responses were due October 19.
+    next: An evaluation committee scores the proposals and recommends finalists to the Select Board.
+    next_short: Proposals being scored
+    site_page: /school-building-maintenance.html
+    site_page_label: School buildings
+    sources:
+      - label: 2025 Annual Town Report, Town Meeting results
+        url: /data/town_docs/annual_reports/Annual-Report-2025.txt
+      - label: Select Board, Sep 9, 2026 (AI transcript of MHTV recording)
+        url: /meetings/select-board-2026-09-09/
+      - label: Select Board, Oct 14, 2026 (AI transcript of MHTV recording)
+        url: /meetings/select-board-2026-10-14/
+
+  - id: stormwater-utility
+    name: Stormwater fee and enterprise fund
+    category: Roads and water
+    stage: 2
+    start: May 2025
+    cost: $135,000 for the first phase of the fee study
+    cost_short: $135K study
+    funding: Drainage would move from the tax levy to a user fee paid by property owners
+    last_vote: May 2025 Town Meeting, Article 36 (266&ndash;118)
+    summary: Town Meeting created a separate stormwater fund so drainage work could be paid for by a fee instead of property taxes. The Select Board hired Woodward &amp; Curran in December 2025 to design the fee.
+    next: The Finance Committee expected the change to take effect by fiscal 2028.
+    next_short: Fee by FY28
+    site_page: null
+    sources:
+      - label: 2025 Annual Town Report, Town Meeting results
+        url: /data/town_docs/annual_reports/Annual-Report-2025.txt
+      - label: Finance Committee report to the May 5, 2025 Annual Town Meeting, Article 36
+        url: https://github.com/agbaber/marblehead/releases/download/source-archive-v1/2026_FinCom_Report.pdf
+      - label: Select Board minutes, Dec 10, 2025
+        url: /data/minutes/select_board/2025-12-10.txt
+
+  - id: crocker-park-dock
+    name: Crocker Park dock
+    category: Waterfront
+    stage: 2
+    start: July 2026
+    cost: Not reported
+    cost_short: Not reported
+    funding: Not reported
+    last_vote: null
+    summary: A July 2026 storm damaged the dock and it was taken out of the water. The town administrator told the Select Board it was damaged beyond repair and that the harbor crew's winter construction work would replace it.
+    next: Off-season rebuild; no date announced.
+    next_short: Winter rebuild
+    site_page: /waterfront-procurement.html
+    site_page_label: Waterfront purchasing
+    sources:
+      - label: Select Board, Jul 22, 2026 (AI transcript of MHTV recording)
+        url: /meetings/select-board-2026-07-22/
+
+  - id: glover-hvac
+    name: Glover School heating and cooling
+    category: Schools
+    stage: 6
+    start: null
+    end: September 2025
+    end_expected: false
+    cost: Not reported
+    cost_short: Not reported
+    funding: Not reported
+    last_vote: null
+    summary: District staff told the School Committee in September 2025 that the installation was finished and covers about 20% of the building. Heating and cooling failures at Brown and Glover were reported in March 2026.
+    next: null
+    site_page: /school-building-maintenance.html
+    site_page_label: School buildings
+    sources:
+      - label: School Committee, Sep 19, 2025 (AI transcript of MHTV recording)
+        url: /meetings/school-committee-2025-09-19/
+      - label: School Committee, Apr 9, 2026 (AI transcript of MHTV recording)
+        url: /meetings/school-committee-2026-04-09/
+
+  - id: abbot-library-renovation
+    name: Abbot Public Library renovation
+    category: Buildings
+    stage: 6
+    start: May 2021
+    end: July 2024
+    end_expected: false
+    cost: $8.5 million in town borrowing, plus Abbot Public Library Foundation donations
+    cost_short: $8.5M town
+    funding: Debt exclusion borrowing and private donations
+    last_vote: June 22, 2021 ballot, after May 2021 Town Meeting Article 35 (396&ndash;30)
+    summary: The library at 235 Pleasant Street was renovated and reopened on July 10, 2024.
+    next: null
+    site_page: /library.html
+    site_page_label: The library
+    sources:
+      - label: 2021 Annual Town Report, Article 35
+        url: /data/town_docs/annual_reports/Annual-Report-2021.txt
+      - label: 2024 Annual Town Report
+        url: /data/town_docs/annual_reports/Annual-Report-2024.txt
+
+  - id: brown-elementary
+    name: Brown Elementary School (new building)
+    category: Schools
+    stage: 6
+    start: June 2016
+    end: October 2021
+    end_expected: false
+    cost: $54,844,767 borrowing authorized; $1,619,627 of it went unused and was cancelled
+    cost_short: $54.8M authorized
+    funding: Debt exclusion borrowing plus state school-building aid
+    last_vote: May 2026 Town Meeting, Article 30 (cancel the unused borrowing)
+    summary: The Lucretia and Joseph Brown Elementary School opened in October 2021. In 2026 Town Meeting cancelled the $1.62 million of borrowing that was never needed.
+    next: null
+    site_page: /school-building-maintenance.html
+    site_page_label: School buildings
+    sources:
+      - label: May 4, 2026 Annual Town Meeting warrant, Article 30
+        url: https://github.com/agbaber/marblehead/releases/download/source-archive-v1/2026_Annual_Town_Meeting_Warrant.pdf
+      - label: 2021 Annual Town Report
+        url: /data/town_docs/annual_reports/Annual-Report-2021.txt
+
+  - id: fort-sewall-restoration
+    name: Fort Sewall restoration
+    category: Waterfront
+    stage: 6
+    start: May 2019
+    end: June 2021
+    end_expected: false
+    cost: $750,000 in town borrowing; about $1.5 million total with donations and grants
+    cost_short: About $1.5M
+    funding: Debt exclusion borrowing, private donations and state grants
+    last_vote: June 18, 2019 ballot, after May 2019 Town Meeting Article 50
+    summary: The harbor fort was restored, including paths, stairs, masonry and accessibility work, and reopened to the public in June 2021.
+    next: null
+    site_page: null
+    sources:
+      - label: 2019 Annual Town Report, Article 50 and June 18 election
+        url: /data/town_docs/annual_reports/Annual-Report-2019.txt
+      - label: 2021 Annual Town Report
+        url: /data/town_docs/annual_reports/Annual-Report-2021.txt
+      - label: 2022 Annual Town Report
+        url: /data/town_docs/annual_reports/Annual-Report-2022.txt

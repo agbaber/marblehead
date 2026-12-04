@@ -36,14 +36,19 @@ async function testHomepageLoads(page) {
   }
 
   const tiles = await page.$$('.home-tile');
-  tiles.length === 17
-    ? ok('17 tiles on homepage (incl. departments and roads)')
-    : fail('Homepage tiles', `expected 17 .home-tile, got ${tiles.length}`);
+  tiles.length === 18
+    ? ok('18 tiles on homepage (incl. departments, roads and projects)')
+    : fail('Homepage tiles', `expected 18 .home-tile, got ${tiles.length}`);
 
   const sectionTiles = await page.$$('.home-tiles[data-home-row="sections"] .home-tile');
-  sectionTiles.length === 7
-    ? ok('7 section tiles')
-    : fail('Section tiles', `expected 7, got ${sectionTiles.length}`);
+  sectionTiles.length === 8
+    ? ok('8 section tiles')
+    : fail('Section tiles', `expected 8, got ${sectionTiles.length}`);
+
+  const comingUp = await page.$$('.coming-up-list li');
+  comingUp.length >= 1
+    ? ok(`Homepage "Coming up" list renders (${comingUp.length} items)`)
+    : fail('Coming up', 'no .coming-up-list li on homepage (all dates past? refresh _data/upcoming.yml)');
 
   const notableTiles = await page.$$('.home-tiles[data-home-row="notable"] .home-tile');
   notableTiles.length === 10
@@ -52,6 +57,24 @@ async function testHomepageLoads(page) {
 
   const divider = await page.$('.home-divider');
   divider ? ok('Notable-pieces divider present') : fail('Divider', '.home-divider missing');
+}
+
+async function testProjectsPageLoads(page) {
+  console.log('\n--- Projects tracker ---');
+  const resp = await page.goto(`${SITE}/projects.html`, { waitUntil: 'domcontentloaded' });
+  resp && resp.ok() ? ok('/projects.html loads') : fail('/projects.html', `status ${resp && resp.status()}`);
+  const cards = await page.$$('.pj-card');
+  cards.length >= 10 ? ok(`${cards.length} project cards`) : fail('Project cards', `expected >= 10, got ${cards.length}`);
+  const uncited = await page.$$eval('.pj-card', els => els.filter(e => !e.querySelector('sup.cite')).map(e => e.id));
+  uncited.length === 0 ? ok('Every project cites a source') : fail('Project sources', `no citation: ${uncited.join(', ')}`);
+  const chip = await page.$('.pj-chip[data-stage="6"]');
+  if (chip) {
+    await chip.click();
+    const visible = await page.$$eval('.pj-card', els => els.filter(e => !e.hidden).map(e => e.dataset.stage));
+    visible.length > 0 && visible.every(s => s === '6')
+      ? ok('Stage filter shows only Done projects')
+      : fail('Stage filter', `visible stages: ${visible.join(',')}`);
+  } else fail('Stage filter', 'no Done chip');
 }
 
 async function testCheckbookPageLoads(page) {
@@ -814,6 +837,7 @@ async function testTopicMeetingCounts(page) {
     await testHomepageLoads(page1);
     await testNavLinks(page1);
     await testCheckbookPageLoads(page1);
+    await testProjectsPageLoads(page1);
     await testCheckbookFY26PageLoads(page1);
     await testGeneralGovernmentPeerChart(page1);
     await testSchoolAgeVsEnrollment(page1);
