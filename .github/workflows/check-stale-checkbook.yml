@@ -1,0 +1,77 @@
+# Watchdog: open a tracking issue when the live checkbook goes stale.
+#
+# Guard against the Nov 17 - Dec 4 2026 failure: the Town portal kept
+# posting, the daily refresh kept fetching, but every refresh PR failed
+# the required smoke check (ubuntu-latest moved to 26.04, which Playwright
+# 1.59 does not support) and the site sat at "through Nov 12" for three
+# weeks. Red refresh runs alone were not enough of a signal.
+#
+# Thresholds and reasoning live in scripts/ci/checkbook_staleness.mjs.
+# GitHub emails the repo owner when the issue opens; it closes itself
+# once the data is current again.
+name: Check stale checkbook
+
+on:
+  schedule:
+    # 14:00 UTC daily, after the 10:30 UTC refresh has had time to merge.
+    - cron: '0 14 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  check:
+    runs-on: ubuntu-24.04
+    env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      ISSUE_TITLE: '⚠️ Checkbook data is stale (watchdog)'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Check checkbook freshness
+        id: check
+        run: node scripts/ci/checkbook_staleness.mjs
+
+      - name: Open or update the tracking issue
+        if: steps.check.outputs.stale == 'true'
+        env:
+          REASONS: ${{ steps.check.outputs.reasons }}
+          AS_OF: ${{ steps.check.outputs.as_of }}
+        run: |
+          set -euo pipefail
+          runs="$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/workflows/checkbook-refresh.yml"
+          body="$(printf '%s\n\n%s\n\n%s\n\n%s\n\n%s\n' \
+            "The live checkbook (https://marbleheaddata.org/checkbook.html) shows data through **$AS_OF**." \
+            "$REASONS" \
+            "Recent refresh runs: $runs" \
+            'Open refresh PRs: `gh pr list --search "head:bot/checkbook-refresh"`' \
+            '<sub>Auto-managed by check-stale-checkbook.yml; closes itself when the data is current.</sub>')"
+          num="$(gh issue list --state open --search "in:title $ISSUE_TITLE" \
+                 --json number,title -q ".[] | select(.title==\"$ISSUE_TITLE\") | .number" | head -1)"
+          if [ -n "$num" ]; then
+            echo "Updating issue #$num"
+            gh issue edit "$num" --body "$body"
+          else
+            echo "Opening new tracking issue"
+            gh issue create --title "$ISSUE_TITLE" --body "$body"
+          fi
+
+      - name: Close the tracking issue when clear
+        if: steps.check.outputs.stale != 'true'
+        run: |
+          set -euo pipefail
+          num="$(gh issue list --state open --search "in:title $ISSUE_TITLE" \
+                 --json number,title -q ".[] | select(.title==\"$ISSUE_TITLE\") | .number" | head -1)"
+          if [ -n "$num" ]; then
+            gh issue close "$num" --comment "Checkbook data is current again (through ${{ steps.check.outputs.as_of }}). ✅"
+          else
+            echo "Checkbook is fresh and no issue is open. Nothing to do."
+          fi

@@ -16,7 +16,7 @@ import {
   resolveBranchName,
   json,
 } from './verify.js';
-import { extractJWT, verifyJWT } from './jwt.js';
+import { extractJWT, verifyJWT, requireJwtSecret } from './jwt.js';
 
 const VALID_TARGET_TYPES = ['idea', 'warrant', 'poll'];
 // Writable states. 'none' removes the row; reads never see it.
@@ -25,7 +25,7 @@ const MAX_DISPLAY_NAME = 80;
 
 export async function handleEngagement(request, env, url) {
   if (url.pathname !== '/api/engagement') return null;
-  const secret = env.JWT_SECRET || 'dev-secret-not-for-production';
+  const secret = requireJwtSecret(env);
 
   if (request.method === 'GET') return handleGetEngagement(request, env, url, secret);
   if (request.method === 'POST') return handlePostEngagement(request, env, secret);

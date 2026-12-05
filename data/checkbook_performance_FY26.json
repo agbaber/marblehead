@@ -168,6 +168,13 @@
         "pct": 94.23
       },
       {
+        "name": "DEBT SERVICE",
+        "revised": 9314141.0,
+        "actual": 9247014.78,
+        "delta": -67126.22,
+        "pct": 99.28
+      },
+      {
         "name": "POLICE",
         "revised": 5303437.09,
         "actual": 5223683.94,
@@ -194,13 +201,6 @@
         "actual": 614225.17,
         "delta": -89017.83,
         "pct": 87.34
-      },
-      {
-        "name": "DEBT SERVICE",
-        "revised": 9314141.0,
-        "actual": 9214614.78,
-        "delta": -99526.22,
-        "pct": 98.93
       },
       {
         "name": "FIRE",
@@ -354,9 +354,9 @@
       {
         "name": "DEBT SERVICE",
         "revised": 9314141.0,
-        "actual": 9214614.78,
-        "delta": -99526.22,
-        "pct": 98.93
+        "actual": 9247014.78,
+        "delta": -67126.22,
+        "pct": 99.28
       },
       {
         "name": "VILLAGE SCHOOL",
@@ -667,8 +667,8 @@
     },
     {
       "month": "2025-09",
-      "amount": 5796723.89,
-      "count": 1386
+      "amount": 5829702.11,
+      "count": 1483
     },
     {
       "month": "2025-10",
@@ -1955,6 +1955,11 @@
             "count": 1
           },
           {
+            "name": "ONE TIME PAY",
+            "amount": 3842.1,
+            "count": 17
+          },
+          {
             "name": "STACIE NARDIZZI",
             "amount": 3360.0,
             "count": 13
@@ -1973,11 +1978,6 @@
             "name": "RAINWATER CORP",
             "amount": 1661.5,
             "count": 46
-          },
-          {
-            "name": "LISA HOOPER",
-            "amount": 1295.3,
-            "count": 2
           }
         ],
         "monthly": [
@@ -1993,8 +1993,8 @@
           },
           {
             "month": "2025-09",
-            "amount": 4234.0,
-            "count": 19
+            "amount": 8076.1,
+            "count": 36
           },
           {
             "month": "2025-10",
@@ -2491,6 +2491,11 @@
             "count": 1
           },
           {
+            "name": "ONE TIME PAY",
+            "amount": 240.21,
+            "count": 1
+          },
+          {
             "name": "NILSSON-SIDAN ASSOCIATES",
             "amount": 207.82,
             "count": 1
@@ -2514,11 +2519,6 @@
             "name": "VERIZON INC",
             "amount": 109.16,
             "count": 12
-          },
-          {
-            "name": "AMERICAN ASSOCIATION FOR STATE AND LOCAL HISTORY",
-            "amount": 98.0,
-            "count": 1
           }
         ],
         "monthly": [
@@ -2534,8 +2534,8 @@
           },
           {
             "month": "2025-09",
-            "amount": 223.51,
-            "count": 4
+            "amount": 463.72,
+            "count": 5
           },
           {
             "month": "2025-10",
@@ -2928,8 +2928,8 @@
           },
           {
             "month": "2025-09",
-            "amount": 725786.64,
-            "count": 363
+            "amount": 729743.75,
+            "count": 381
           },
           {
             "month": "2025-10",
@@ -3054,8 +3054,8 @@
           },
           {
             "month": "2025-09",
-            "amount": 80781.27,
-            "count": 6
+            "amount": 88580.86,
+            "count": 9
           },
           {
             "month": "2025-10",
@@ -3143,8 +3143,8 @@
           },
           {
             "name": "ONE TIME PAY",
-            "amount": 279038.45,
-            "count": 419
+            "amount": 292021.43,
+            "count": 456
           },
           {
             "name": "TOWN OF MARBLEHEAD",
@@ -3175,8 +3175,8 @@
           },
           {
             "month": "2025-09",
-            "amount": 2323038.75,
-            "count": 591
+            "amount": 2336021.73,
+            "count": 628
           },
           {
             "month": "2025-10",
@@ -3645,12 +3645,22 @@
       "HARRY PARKER STEELE COA FUND": {
         "top_vendors": [
           {
+            "name": "ONE TIME PAY",
+            "amount": 2266.1,
+            "count": 3
+          },
+          {
             "name": "SHARON DOLIBER",
             "amount": 79.9,
             "count": 1
           }
         ],
         "monthly": [
+          {
+            "month": "2025-09",
+            "amount": 2266.1,
+            "count": 3
+          },
           {
             "month": "2026-05",
             "amount": 79.9,
@@ -5026,6 +5036,22 @@
           }
         ]
       },
+      "PARK PICKLEBALL DONATION": {
+        "top_vendors": [
+          {
+            "name": "ONE TIME PAY",
+            "amount": 30.0,
+            "count": 1
+          }
+        ],
+        "monthly": [
+          {
+            "month": "2025-09",
+            "amount": 30.0,
+            "count": 1
+          }
+        ]
+      },
       "PARK REVOLVING FUND": {
         "top_vendors": [
           {
@@ -5035,8 +5061,8 @@
           },
           {
             "name": "ONE TIME PAY",
-            "amount": 41163.0,
-            "count": 210
+            "amount": 41400.25,
+            "count": 217
           },
           {
             "name": "CAPTUREPOINT",
@@ -5102,8 +5128,8 @@
           },
           {
             "month": "2025-09",
-            "amount": 33085.46,
-            "count": 41
+            "amount": 33322.71,
+            "count": 48
           },
           {
             "month": "2025-10",
@@ -5578,14 +5604,14 @@
             "count": 1
           },
           {
+            "name": "ONE TIME PAY",
+            "amount": 1138.1,
+            "count": 6
+          },
+          {
             "name": "LANGUAGE TESTING INT'L INC",
             "amount": 700.0,
             "count": 2
-          },
-          {
-            "name": "ONE TIME PAY",
-            "amount": 359.99,
-            "count": 1
           },
           {
             "name": "BOSTON DOCUMENT SYSTEMS, INC",
@@ -5609,6 +5635,11 @@
           }
         ],
         "monthly": [
+          {
+            "month": "2025-09",
+            "amount": 778.11,
+            "count": 5
+          },
           {
             "month": "2025-10",
             "amount": 2794.85,
@@ -6298,8 +6329,8 @@
           },
           {
             "name": "ONE TIME PAY",
-            "amount": 14429.78,
-            "count": 9
+            "amount": 14446.77,
+            "count": 10
           },
           {
             "name": "CARTWHEEL HEALTH SERVICES P C",
@@ -6315,8 +6346,8 @@
           },
           {
             "month": "2025-09",
-            "amount": 17324.2,
-            "count": 12
+            "amount": 17341.19,
+            "count": 13
           },
           {
             "month": "2025-10",
@@ -7131,8 +7162,8 @@
           },
           {
             "month": "2025-09",
-            "amount": 368214.14,
-            "count": 52
+            "amount": 369041.92,
+            "count": 56
           },
           {
             "month": "2025-10",
