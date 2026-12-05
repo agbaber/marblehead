@@ -6,8 +6,7 @@ import { server } from '@passwordless-id/webauthn';
 import {
   signJWT, verifyJWT, extractJWT,
   createChallenge, verifyChallenge,
-  generateRecoveryKey, hashRecoveryKey,
-} from './jwt.js';
+  generateRecoveryKey, hashRecoveryKey, requireJwtSecret } from './jwt.js';
 
 const VALID_ANSWERS = ['a', 'b', 'c', 'u'];
 const VALID_STANCES = ['agree', 'disagree', 'alert'];
@@ -65,7 +64,7 @@ const BRANCH_NAMES = [
  */
 export async function handleVerify(request, env, url) {
   const webauthnOrigin = getWebAuthnOrigin(request, env);
-  const secret = env.JWT_SECRET || 'dev-secret-not-for-production';
+  const secret = requireJwtSecret(env);
 
   // ── Registration ──────────────────────────────────────────────
 

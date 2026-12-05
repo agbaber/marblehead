@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import { signJWT, verifyJWT, extractJWT } from '../worker/src/jwt.js';
+import { signJWT, verifyJWT, extractJWT, requireJwtSecret } from '../worker/src/jwt.js';
 
 const SECRET = 'test-secret';
 
@@ -62,5 +62,26 @@ describe('extractJWT', () => {
   it('returns null when neither header nor cookie carries a token', () => {
     const req = new Request('https://x/');
     expect(extractJWT(req)).toBeNull();
+  });
+});
+
+describe('requireJwtSecret', () => {
+  it('returns the configured secret', () => {
+    expect(requireJwtSecret({ JWT_SECRET: 'a-real-secret' })).toBe('a-real-secret');
+  });
+
+  it('throws when the secret is missing, rather than signing with a fallback', () => {
+    // The old behaviour was `env.JWT_SECRET || 'dev-secret-not-for-production'`, which
+    // meant a deploy missing its secret kept authenticating people against a constant
+    // that is public in this repo's history.
+    expect(() => requireJwtSecret({})).toThrow(/JWT_SECRET is not set/);
+    expect(() => requireJwtSecret({ JWT_SECRET: '' })).toThrow(/JWT_SECRET is not set/);
+    expect(() => requireJwtSecret(undefined)).toThrow(/JWT_SECRET is not set/);
+  });
+
+  it('refuses secrets that have been published in git history', () => {
+    for (const published of ['dev-secret-not-for-production', 'staging-secret-not-for-production']) {
+      expect(() => requireJwtSecret({ JWT_SECRET: published })).toThrow(/published in git history/);
+    }
   });
 });
