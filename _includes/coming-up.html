@@ -1,0 +1,35 @@
+{%- comment -%}
+  Dated upcoming events from _data/upcoming.yml.
+  Params: limit (default 6). Past events are dropped at build time
+  (site.time) and again in the browser, so a stale build never shows
+  a date that has already passed.
+{%- endcomment -%}
+{%- assign cu_limit = include.limit | default: 6 -%}
+{%- assign cu_today = site.time | date: "%Y-%m-%d" -%}
+{%- assign cu_items = site.data.upcoming.items | sort: "date" -%}
+<section class="coming-up" aria-labelledby="coming-up-h">
+  <h2 id="coming-up-h" class="coming-up-h">Coming up in town government</h2>
+  <ol class="coming-up-list">
+  {%- assign cu_n = 0 -%}
+  {%- for e in cu_items -%}
+    {%- assign d = e.until | default: e.date | date: "%Y-%m-%d" -%}
+    {%- if d >= cu_today and cu_n < cu_limit -%}
+    {%- assign cu_n = cu_n | plus: 1 %}
+    <li data-date="{{ d }}">
+      <span class="cu-when">{{ e.when_label }}{% if e.approx %}<span class="cu-approx"> (expected)</span>{% endif %}</span>
+      <span class="cu-what"><strong>{{ e.title }}</strong> <span class="cu-body">{{ e.body }}</span>{% if e.detail %}<span class="cu-detail">{{ e.detail }}</span>{% endif %}
+        <a class="cu-src" href="{{ e.source_url }}"{% assign cu_first = e.source_url | slice: 0 %}{% if cu_first != '/' %} target="_blank" rel="noopener"{% endif %}>Source: {{ e.source_label }}</a></span>
+    </li>
+    {%- endif -%}
+  {%- endfor %}
+  </ol>
+  <p class="cu-foot">Dates change; confirm with the source before you go. <a href="/projects.html">Town projects &rarr;</a></p>
+</section>
+<script>
+(function () {
+  var t = new Date(), today = t.getFullYear() + '-' + String(t.getMonth() + 1).padStart(2, '0') + '-' + String(t.getDate()).padStart(2, '0');
+  document.querySelectorAll('.coming-up-list li[data-date]').forEach(function (li) {
+    if (li.getAttribute('data-date') < today) li.remove();
+  });
+})();
+</script>
