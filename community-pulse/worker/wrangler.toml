@@ -2,6 +2,12 @@ name = "marblehead-community-pulse"
 main = "src/index.js"
 compatibility_date = "2026-04-01"
 
+# Logs. This is a per-version setting, so enabling it in the dashboard or over the API
+# does not survive the next deploy -- it has to live here. meeting-digest already had it;
+# this Worker lost it on the 2026-12-05 deploy and had to be switched back on by hand.
+[observability]
+enabled = true
+
 [[d1_databases]]
 binding = "DB"
 database_name = "community-pulse"
@@ -21,6 +27,9 @@ port = 8787
 # URL: https://marblehead-community-pulse-staging.<account>.workers.dev
 [env.staging]
 name = "marblehead-community-pulse-staging"
+
+[env.staging.observability]
+enabled = true
 # No public hostname. Staging served the whole app on
 # marblehead-community-pulse-staging.agbaber.workers.dev until 2026-12-05: an
 # unmaintained copy of an invite-only app, with its own passkey/Facebook auth path and a
