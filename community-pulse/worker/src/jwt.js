@@ -16,6 +16,32 @@ function base64urlDecode(str) {
   return Uint8Array.from(bin, c => c.charCodeAt(0));
 }
 
+// Secrets that have appeared in this repo's git history, so anyone can read them.
+// Signing with one is indistinguishable from signing with no secret at all.
+const PUBLISHED_SECRETS = new Set(['dev-secret-not-for-production', 'staging-secret-not-for-production']);
+
+/**
+ * The signing secret, or a thrown error.
+ *
+ * Call sites used to fall back to the literal 'dev-secret-not-for-production' when
+ * JWT_SECRET was unset. That constant is public in this repository, and session tokens
+ * carry no iss/aud claim, so a deploy missing its secret would silently issue and accept
+ * sessions that anyone could mint -- in production, with no visible symptom. Refusing to
+ * run is the safer failure: it surfaces as a 500 in the Worker logs rather than as an
+ * authentication bypass nobody notices.
+ *
+ * @param {{ JWT_SECRET?: string }} env
+ * @returns {string}
+ */
+export function requireJwtSecret(env) {
+  const secret = env?.JWT_SECRET;
+  if (!secret) throw new Error('JWT_SECRET is not set: refusing to sign or verify sessions');
+  if (PUBLISHED_SECRETS.has(secret)) {
+    throw new Error('JWT_SECRET is a value published in git history: refusing to use it');
+  }
+  return secret;
+}
+
 async function importKey(secret) {
   const enc = new TextEncoder().encode(secret);
   return crypto.subtle.importKey('raw', enc, ALGORITHM, false, ['sign', 'verify']);

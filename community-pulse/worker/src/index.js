@@ -15,6 +15,7 @@ import { handleClaimAddress } from './claim.js';
 import { handleProfileGet, handleProfilePost, handleClaimRelease, handleMePre } from './profile.js';
 import { handleVouchRequest, handleVouchStatus, handleVouchRespond } from './vouch.js';
 import { handleApiV1 } from './api_v1.js';
+import { requireJwtSecret } from './jwt.js';
 
 const RATE_LIMIT_WINDOW_MS = 60 * 60 * 1000; // 1 hour
 const RATE_LIMIT_MAX = 5; // per section per window per ip
@@ -59,10 +60,10 @@ export async function handleRequest(request, env) {
     return handleVouchRequest(request, env);
   }
   if (url.pathname === '/api/verify/vouch-status' && request.method === 'GET') {
-    return handleVouchStatus(request, env, env.JWT_SECRET || 'dev-secret-not-for-production');
+    return handleVouchStatus(request, env, requireJwtSecret(env));
   }
   if (url.pathname === '/api/verify/vouch-respond' && request.method === 'POST') {
-    return handleVouchRespond(request, env, env.JWT_SECRET || 'dev-secret-not-for-production');
+    return handleVouchRespond(request, env, requireJwtSecret(env));
   }
 
   // Neighbor verification network endpoints.
