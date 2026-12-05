@@ -24,18 +24,19 @@ port = 8787
 
 # ── Staging environment ──────────────────────────────────
 # Deploy: npx wrangler deploy --env staging
-# URL: https://marblehead-community-pulse-staging.<account>.workers.dev
+# No URL: staging has no public hostname (workers_dev = false below).
 [env.staging]
 name = "marblehead-community-pulse-staging"
 
-[env.staging.observability]
-enabled = true
 # No public hostname. Staging served the whole app on
 # marblehead-community-pulse-staging.agbaber.workers.dev until 2026-12-05: an
 # unmaintained copy of an invite-only app, with its own passkey/Facebook auth path and a
 # D1 of real-shaped resident rows, reachable by anyone who guessed the name. Disabled via
 # the API then pinned here, because a deploy would otherwise turn it back on.
 workers_dev = false
+
+[env.staging.observability]
+enabled = true
 
 [[env.staging.d1_databases]]
 binding = "DB"
