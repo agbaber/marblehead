@@ -42,6 +42,9 @@ crons = ["0 11 * * MON", "30 11 * * MON", "0 12 * * MON", "30 12 * * MON"]
 
 [env.staging]
 name = "marblehead-meeting-digest-staging"
+# See community-pulse: staging keeps no public hostname, pinned so a deploy cannot
+# silently restore one.
+workers_dev = false
 
 [[env.staging.d1_databases]]
 binding = "DB"
