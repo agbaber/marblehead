@@ -1,11 +1,11 @@
 {
-  "as_of": "2026-12-04",
+  "as_of": "2026-12-05",
   "fiscal_year": "FY27",
   "checkbook_period_end": "2026-12-01",
   "source": "data/operating_budget_FY27.csv (Town of Marblehead Open Budget portal, /api/operating_budget.csv)",
   "generated_by": "scripts/build_budget_actual.py",
   "totals": {
-    "all_funds_revised_budget": 138067429.74,
+    "all_funds_revised_budget": 138079764.88,
     "all_funds_actual": 77192744.18,
     "budgeted_annual": {
       "revised_budget": 127204296.0,
@@ -13,7 +13,7 @@
       "original_budget": 130510456.0
     },
     "other_funds": {
-      "revised_budget": 10863133.74,
+      "revised_budget": 10875468.88,
       "actual": 13300183.94,
       "original_budget": 2400000.0
     }
@@ -31,7 +31,7 @@
       "revised_budget": 47620287.0,
       "actual": 14251890.24,
       "original_budget": 47620287.0,
-      "encumbrance": 30605195.99
+      "encumbrance": 30605192.71
     },
     {
       "name": "WATER ENTERPRISE OPERATING",
@@ -117,7 +117,7 @@
       "revised_budget": 5764127.68,
       "actual": 1671763.02,
       "original_budget": 5712762.68,
-      "encumbrance": 3871156.81
+      "encumbrance": 3871153.53
     },
     {
       "name": "POLICE",
@@ -441,7 +441,7 @@
       "revised_budget": 2461324.0,
       "actual": 969897.77,
       "original_budget": 2458724.0,
-      "encumbrance": 465457.81
+      "encumbrance": 465454.53
     },
     {
       "name": "CAPITAL",
@@ -478,7 +478,7 @@
       "revised_budget": 47615287.0,
       "actual": 14251890.24,
       "original_budget": 47615287.0,
-      "encumbrance": 30603374.49
+      "encumbrance": 30603371.21
     },
     {
       "name": "SALARIES",
@@ -1271,7 +1271,7 @@
       "revised_budget": 619218.0,
       "actual": 325772.47,
       "original_budget": 616618.0,
-      "encumbrance": 45482.97
+      "encumbrance": 45479.69
     },
     {
       "name": "OTHER PROF & TECHNICAL",
