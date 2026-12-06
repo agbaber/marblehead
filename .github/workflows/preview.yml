@@ -36,7 +36,9 @@ concurrency:
 
 jobs:
   preview:
-    if: github.event_name == 'pull_request'
+    # Dependabot PRs get no repo secrets (CF_TOKEN is empty), so the deploy
+    # can only fail there; a dependency bump has no visual change to preview.
+    if: github.event_name == 'pull_request' && github.actor != 'dependabot[bot]'
     runs-on: ubuntu-latest
     timeout-minutes: 10
     # Needed so the "post preview URL" step can comment on the PR.
