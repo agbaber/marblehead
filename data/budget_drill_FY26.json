@@ -1,18 +1,18 @@
 {
- "as_of": "2026-11-08",
+ "as_of": "2026-12-06",
  "fiscal_year": "FY26",
- "actuals_sha256": "e6fb1163a18a9bc43a5f2ba932d51735d1bc62018136157fe3c031669e1152b1",
+ "actuals_sha256": "607b873aa4ec8cb5e04d60f694530ef52061d7e8499c187857736dc6d3c2db49",
  "envelope": "BUDGETED ANNUAL FUNDS",
  "envelope_totals": {
   "revised_budget": 127338097.88,
-  "actual": 135923378.2,
+  "actual": 135981345.66,
   "original_budget": 123810031.12
  },
  "by_fund": {
   "GENERAL FUND - TOWN": {
    "rollup": {
     "revised_budget": 60614084.0,
-    "actual": 58512657.5,
+    "actual": 58558040.48,
     "original_budget": 59561708.0
    },
    "by_department": [
@@ -25,7 +25,7 @@
     {
      "name": "DEBT SERVICE",
      "revised_budget": 9314141.0,
-     "actual": 9214614.78,
+     "actual": 9247014.78,
      "original_budget": 9314141.0
     },
     {
@@ -37,13 +37,13 @@
     {
      "name": "POLICE",
      "revised_budget": 5152170.0,
-     "actual": 5081014.73,
+     "actual": 5081487.25,
      "original_budget": 4984687.0
     },
     {
      "name": "WASTE COLLECTION",
      "revised_budget": 2959902.0,
-     "actual": 2838706.98,
+     "actual": 2839667.46,
      "original_budget": 2943402.0
     },
     {
@@ -61,7 +61,7 @@
     {
      "name": "FINANCE",
      "revised_budget": 1845746.0,
-     "actual": 1757119.94,
+     "actual": 1764394.16,
      "original_budget": 1688913.0
     },
     {
@@ -79,7 +79,7 @@
     {
      "name": "PARKS & RECREATION",
      "revised_budget": 1056607.0,
-     "actual": 998321.64,
+     "actual": 998667.62,
      "original_budget": 1037027.0
     },
     {
@@ -103,25 +103,25 @@
     {
      "name": "CEMETERY",
      "revised_budget": 500243.0,
-     "actual": 479163.0,
+     "actual": 479844.83,
      "original_budget": 495043.0
     },
     {
      "name": "COMMUNITY DEVELOP AND PLANNING",
      "revised_budget": 435831.0,
-     "actual": 400227.31,
+     "actual": 402420.31,
      "original_budget": 494402.0
     },
     {
      "name": "COUNCIL ON AGING",
      "revised_budget": 426160.0,
-     "actual": 418974.11,
+     "actual": 420641.54,
      "original_budget": 423460.0
     },
     {
      "name": "ASSESSORS",
      "revised_budget": 370821.0,
-     "actual": 356182.11,
+     "actual": 356902.56,
      "original_budget": 394221.0
     },
     {
@@ -133,7 +133,7 @@
     {
      "name": "HEALTH",
      "revised_budget": 335541.0,
-     "actual": 315127.37,
+     "actual": 315857.37,
      "original_budget": 326041.0
     },
     {
@@ -151,13 +151,13 @@
     {
      "name": "VETERANS SERVICES",
      "revised_budget": 149830.0,
-     "actual": 116547.73,
+     "actual": 116762.12,
      "original_budget": 148525.0
     },
     {
      "name": "TOWN COUNSEL",
      "revised_budget": 115000.0,
-     "actual": 117069.73,
+     "actual": 114876.73,
      "original_budget": 115000.0
     },
     {
@@ -199,7 +199,7 @@
     {
      "name": "ANIMAL INSPECTOR",
      "revised_budget": 2400.0,
-     "actual": 2484.32,
+     "actual": 2400.0,
      "original_budget": 2400.0
     },
     {
@@ -225,7 +225,7 @@
     {
      "name": "OTHER EXPENSE",
      "revised_budget": 31124624.8,
-     "actual": 30840942.73,
+     "actual": 30876407.76,
      "original_budget": 31798623.0
     },
     {
@@ -237,7 +237,7 @@
     {
      "name": "CONTRACTED SERVICES",
      "revised_budget": 5152427.8,
-     "actual": 4757473.58,
+     "actual": 4763266.29,
      "original_budget": 4814460.0
     },
     {
@@ -255,13 +255,13 @@
     {
      "name": "SUPPLIES AND MATL",
      "revised_budget": 1123966.27,
-     "actual": 943448.7,
+     "actual": 945979.42,
      "original_budget": 913370.0
     },
     {
      "name": "CAPITAL",
      "revised_budget": 41927.0,
-     "actual": 17084.68,
+     "actual": 18679.2,
      "original_budget": 41927.0
     },
     {
@@ -275,20 +275,20 @@
   "GENERAL FUND - SCHOOL": {
    "rollup": {
     "revised_budget": 49120287.0,
-    "actual": 48018769.27,
+    "actual": 48022726.38,
     "original_budget": 49120287.0
    },
    "by_department": [
     {
      "name": "DISTRICTWIDE",
      "revised_budget": 14574494.16,
-     "actual": 14907221.66,
+     "actual": 14910920.14,
      "original_budget": 17832596.0
     },
     {
      "name": "HIGH SCHOOL",
      "revised_budget": 11158028.0,
-     "actual": 10752170.36,
+     "actual": 10752428.99,
      "original_budget": 9105277.0
     },
     {
@@ -332,7 +332,7 @@
     {
      "name": "CONTRACTED SERVICES",
      "revised_budget": 7940853.0,
-     "actual": 8690829.3,
+     "actual": 8690938.24,
      "original_budget": 7948732.0
     },
     {
@@ -350,13 +350,13 @@
     {
      "name": "OTHER EXPENSE",
      "revised_budget": 1335568.47,
-     "actual": 1095508.02,
+     "actual": 1098238.81,
      "original_budget": 815138.0
     },
     {
      "name": "SUPPLIES AND MATL",
      "revised_budget": 1219582.53,
-     "actual": 1083599.08,
+     "actual": 1084716.46,
      "original_budget": 934244.0
     },
     {
@@ -370,14 +370,14 @@
   "WATER ENTERPRISE OPERATING": {
    "rollup": {
     "revised_budget": 6475995.0,
-    "actual": 5813332.1,
+    "actual": 5814159.88,
     "original_budget": 6463957.0
    },
    "by_department": [
     {
      "name": "WATER",
      "revised_budget": 6475995.0,
-     "actual": 5813332.1,
+     "actual": 5814159.88,
      "original_budget": 6463957.0
     }
    ],
@@ -403,7 +403,7 @@
     {
      "name": "CONTRACTED SERVICES",
      "revised_budget": 239600.0,
-     "actual": 132963.0,
+     "actual": 133790.78,
      "original_budget": 239600.0
     },
     {
@@ -488,7 +488,7 @@
   "GENERAL FUND - TAX ARTICLES": {
    "rollup": {
     "revised_budget": 4305002.88,
-    "actual": 2447017.35,
+    "actual": 2454816.94,
     "original_budget": 1854936.12
    },
    "by_department": [
@@ -507,7 +507,7 @@
     {
      "name": "PUBLIC BUILDINGS",
      "revised_budget": 555285.65,
-     "actual": 218855.54,
+     "actual": 226655.13,
      "original_budget": 485285.65
     },
     {
@@ -575,7 +575,7 @@
     {
      "name": "CONTRACTED SERVICES",
      "revised_budget": 1370532.77,
-     "actual": 793226.46,
+     "actual": 801026.05,
      "original_budget": 743209.77
     }
    ]
@@ -774,14 +774,14 @@
   "DISTRICTWIDE": {
    "rollup": {
     "revised_budget": 14574494.16,
-    "actual": 14907221.66,
+    "actual": 14910920.14,
     "original_budget": 17832596.0
    },
    "by_category": [
     {
      "name": "CONTRACTED SERVICES",
      "revised_budget": 7735892.0,
-     "actual": 8530651.19,
+     "actual": 8530660.08,
      "original_budget": 9309954.0
     },
     {
@@ -799,13 +799,13 @@
     {
      "name": "OTHER EXPENSE",
      "revised_budget": 1210834.75,
-     "actual": 1008483.51,
+     "actual": 1011214.3,
      "original_budget": 700182.0
     },
     {
      "name": "SUPPLIES AND MATL",
      "revised_budget": 699769.25,
-     "actual": 673595.96,
+     "actual": 674554.76,
      "original_budget": 395068.0
     },
     {
@@ -825,7 +825,7 @@
     {
      "name": "UNDEFINED",
      "revised_budget": 14574494.16,
-     "actual": 14907221.66,
+     "actual": 14910920.14,
      "original_budget": 17832596.0
     }
    ]
@@ -833,7 +833,7 @@
   "HIGH SCHOOL": {
    "rollup": {
     "revised_budget": 11158028.0,
-    "actual": 10752170.36,
+    "actual": 10752428.99,
     "original_budget": 9105277.0
    },
    "by_category": [
@@ -858,13 +858,13 @@
     {
      "name": "SUPPLIES AND MATL",
      "revised_budget": 228443.0,
-     "actual": 193146.75,
+     "actual": 193305.33,
      "original_budget": 224265.0
     },
     {
      "name": "CONTRACTED SERVICES",
      "revised_budget": 181577.0,
-     "actual": 150906.14,
+     "actual": 151006.19,
      "original_budget": -1382999.0
     },
     {
@@ -884,7 +884,7 @@
     {
      "name": "UNDEFINED",
      "revised_budget": 11158028.0,
-     "actual": 10752170.36,
+     "actual": 10752428.99,
      "original_budget": 9105277.0
     }
    ]
@@ -892,14 +892,14 @@
   "DEBT SERVICE": {
    "rollup": {
     "revised_budget": 9314141.0,
-    "actual": 9214614.78,
+    "actual": 9247014.78,
     "original_budget": 9314141.0
    },
    "by_category": [
     {
      "name": "OTHER EXPENSE",
      "revised_budget": 9314141.0,
-     "actual": 9214614.78,
+     "actual": 9247014.78,
      "original_budget": 9314141.0
     }
    ],
@@ -907,7 +907,7 @@
     {
      "name": "EXPENSES",
      "revised_budget": 9314141.0,
-     "actual": 9214614.78,
+     "actual": 9247014.78,
      "original_budget": 9314141.0
     }
    ]
@@ -974,7 +974,7 @@
   "WATER": {
    "rollup": {
     "revised_budget": 6475995.0,
-    "actual": 5813332.1,
+    "actual": 5814159.88,
     "original_budget": 6463957.0
    },
    "by_category": [
@@ -999,7 +999,7 @@
     {
      "name": "CONTRACTED SERVICES",
      "revised_budget": 239600.0,
-     "actual": 132963.0,
+     "actual": 133790.78,
      "original_budget": 239600.0
     },
     {
@@ -1037,7 +1037,7 @@
     {
      "name": "EXPENSES",
      "revised_budget": 781393.0,
-     "actual": 478667.65,
+     "actual": 479495.43,
      "original_budget": 781393.0
     },
     {
@@ -1311,14 +1311,14 @@
   "POLICE": {
    "rollup": {
     "revised_budget": 5303437.09,
-    "actual": 5223683.94,
+    "actual": 5224156.46,
     "original_budget": 4988272.09
    },
    "by_category": [
     {
      "name": "PROFESSIONAL SALARY",
      "revised_budget": 4888382.0,
-     "actual": 4844000.16,
+     "actual": 4844084.48,
      "original_budget": 4728160.0
     },
     {
@@ -1342,7 +1342,7 @@
     {
      "name": "OTHER EXPENSE",
      "revised_budget": 49202.25,
-     "actual": 44340.02,
+     "actual": 44728.22,
      "original_budget": 50676.0
     }
    ],
@@ -1350,13 +1350,13 @@
     {
      "name": "SALARIES",
      "revised_budget": 4918382.0,
-     "actual": 4874000.16,
+     "actual": 4874084.48,
      "original_budget": 4763160.0
     },
     {
      "name": "EXPENSES",
      "revised_budget": 233788.0,
-     "actual": 207014.57,
+     "actual": 207402.77,
      "original_budget": 221527.0
     },
     {
@@ -1596,14 +1596,14 @@
   "WASTE COLLECTION": {
    "rollup": {
     "revised_budget": 3085898.09,
-    "actual": 2952521.95,
+    "actual": 2953482.43,
     "original_budget": 2943402.09
    },
    "by_category": [
     {
      "name": "CONTRACTED SERVICES",
      "revised_budget": 2298584.97,
-     "actual": 2208733.56,
+     "actual": 2208744.04,
      "original_budget": 2327354.0
     },
     {
@@ -1621,7 +1621,7 @@
     {
      "name": "SUPPLIES AND MATL",
      "revised_budget": 98863.08,
-     "actual": 97692.3,
+     "actual": 98642.3,
      "original_budget": 71150.0
     },
     {
@@ -1635,7 +1635,7 @@
     {
      "name": "EXPENSES",
      "revised_budget": 2284004.0,
-     "actual": 2214511.93,
+     "actual": 2215472.41,
      "original_budget": 2284004.0
     },
     {
@@ -1702,14 +1702,14 @@
   "FINANCE": {
    "rollup": {
     "revised_budget": 2099530.93,
-    "actual": 1853494.94,
+    "actual": 1860769.16,
     "original_budget": 1942697.93
    },
    "by_category": [
     {
      "name": "CONTRACTED SERVICES",
      "revised_budget": 918600.0,
-     "actual": 921774.96,
+     "actual": 926129.66,
      "original_budget": 768600.0
     },
     {
@@ -1721,13 +1721,13 @@
     {
      "name": "CAPITAL",
      "revised_budget": 295711.93,
-     "actual": 102559.68,
+     "actual": 104154.2,
      "original_budget": 295711.93
     },
     {
      "name": "OTHER EXPENSE",
      "revised_budget": 22500.0,
-     "actual": 13698.67,
+     "actual": 15023.67,
      "original_budget": 22500.0
     },
     {
@@ -1741,7 +1741,7 @@
     {
      "name": "EXPENSES",
      "revised_budget": 997127.0,
-     "actual": 950359.09,
+     "actual": 957633.31,
      "original_budget": 847127.0
     },
     {
@@ -1912,13 +1912,13 @@
     {
      "name": "EXPENSES",
      "revised_budget": 337981.0,
-     "actual": 317874.88,
+     "actual": 311775.9,
      "original_budget": 337981.0
     },
     {
      "name": "HARBOR CAPITAL OUTLAYS",
      "revised_budget": 200000.0,
-     "actual": 120516.7,
+     "actual": 126615.68,
      "original_budget": 200000.0
     }
    ]
@@ -1997,7 +1997,7 @@
   "PARKS & RECREATION": {
    "rollup": {
     "revised_budget": 1149141.26,
-    "actual": 1082879.45,
+    "actual": 1083225.43,
     "original_budget": 1045002.26
    },
    "by_category": [
@@ -2010,7 +2010,7 @@
     {
      "name": "CONTRACTED SERVICES",
      "revised_budget": 209729.09,
-     "actual": 183973.9,
+     "actual": 184319.88,
      "original_budget": 190831.0
     },
     {
@@ -2042,7 +2042,7 @@
     {
      "name": "EXPENSES",
      "revised_budget": 236750.0,
-     "actual": 213333.61,
+     "actual": 213679.59,
      "original_budget": 236750.0
     },
     {
@@ -2086,14 +2086,14 @@
   "PUBLIC BUILDINGS": {
    "rollup": {
     "revised_budget": 918311.65,
-    "actual": 532511.0,
+    "actual": 540310.59,
     "original_budget": 772111.65
    },
    "by_category": [
     {
      "name": "CONTRACTED SERVICES",
      "revised_budget": 660466.01,
-     "actual": 327435.31,
+     "actual": 335234.9,
      "original_budget": 589263.76
     },
     {
@@ -2137,7 +2137,7 @@
     {
      "name": "ART 11 2022 CAPITAL IMPROV",
      "revised_budget": 143625.0,
-     "actual": 65025.0,
+     "actual": 65286.0,
      "original_budget": 143625.0
     },
     {
@@ -2149,7 +2149,7 @@
     {
      "name": "Art 10 2021 BUILDING IMPROV",
      "revised_budget": 116816.46,
-     "actual": 387.82,
+     "actual": 7926.41,
      "original_budget": 116816.46
     },
     {
@@ -2246,7 +2246,7 @@
   "CEMETERY": {
    "rollup": {
     "revised_budget": 703243.0,
-    "actual": 614225.17,
+    "actual": 614907.0,
     "original_budget": 518043.0
    },
    "by_category": [
@@ -2265,7 +2265,7 @@
     {
      "name": "CONTRACTED SERVICES",
      "revised_budget": 37077.7,
-     "actual": 22268.45,
+     "actual": 22950.28,
      "original_budget": 38289.0
     },
     {
@@ -2297,7 +2297,7 @@
     {
      "name": "EXPENSES",
      "revised_budget": 35373.0,
-     "actual": 26400.69,
+     "actual": 27082.52,
      "original_budget": 35373.0
     },
     {
@@ -2405,7 +2405,7 @@
   "COMMUNITY DEVELOP AND PLANNING": {
    "rollup": {
     "revised_budget": 435831.0,
-    "actual": 400227.31,
+    "actual": 402420.31,
     "original_budget": 494402.0
    },
    "by_category": [
@@ -2418,7 +2418,7 @@
     {
      "name": "CONTRACTED SERVICES",
      "revised_budget": 31206.0,
-     "actual": 9097.32,
+     "actual": 11290.32,
      "original_budget": 31206.0
     },
     {
@@ -2438,7 +2438,7 @@
     {
      "name": "EXPENSES",
      "revised_budget": 37706.0,
-     "actual": 11335.44,
+     "actual": 13528.44,
      "original_budget": 37706.0
     }
    ]
@@ -2481,7 +2481,7 @@
   "COUNCIL ON AGING": {
    "rollup": {
     "revised_budget": 426160.0,
-    "actual": 418974.11,
+    "actual": 420641.54,
     "original_budget": 423460.0
    },
    "by_category": [
@@ -2494,19 +2494,19 @@
     {
      "name": "CONTRACTED SERVICES",
      "revised_budget": 10759.0,
-     "actual": 8777.42,
+     "actual": 9089.42,
      "original_budget": 10759.0
     },
     {
      "name": "OTHER EXPENSE",
      "revised_budget": 10000.0,
-     "actual": 9645.67,
+     "actual": 10277.05,
      "original_budget": 10000.0
     },
     {
      "name": "SUPPLIES AND MATL",
      "revised_budget": 5500.0,
-     "actual": 2890.77,
+     "actual": 3614.82,
      "original_budget": 5500.0
     }
    ],
@@ -2520,7 +2520,7 @@
     {
      "name": "EXPENSES",
      "revised_budget": 26259.0,
-     "actual": 21313.86,
+     "actual": 22981.29,
      "original_budget": 26259.0
     }
    ]
@@ -2528,7 +2528,7 @@
   "ASSESSORS": {
    "rollup": {
     "revised_budget": 370821.0,
-    "actual": 356182.11,
+    "actual": 356902.56,
     "original_budget": 394221.0
    },
    "by_category": [
@@ -2547,7 +2547,7 @@
     {
      "name": "OTHER EXPENSE",
      "revised_budget": 14138.0,
-     "actual": 6577.48,
+     "actual": 7297.93,
      "original_budget": 10250.0
     },
     {
@@ -2567,7 +2567,7 @@
     {
      "name": "EXPENSES",
      "revised_budget": 110525.0,
-     "actual": 97037.15,
+     "actual": 97757.6,
      "original_budget": 135525.0
     }
    ]
@@ -2575,7 +2575,7 @@
   "HEALTH": {
    "rollup": {
     "revised_budget": 335641.0,
-    "actual": 315127.37,
+    "actual": 315857.37,
     "original_budget": 326141.0
    },
    "by_category": [
@@ -2594,7 +2594,7 @@
     {
      "name": "SUPPLIES AND MATL",
      "revised_budget": 6878.0,
-     "actual": 5474.48,
+     "actual": 6204.48,
      "original_budget": 6650.0
     },
     {
@@ -2620,7 +2620,7 @@
     {
      "name": "EXPENSES",
      "revised_budget": 87481.0,
-     "actual": 79101.79,
+     "actual": 79831.79,
      "original_budget": 87481.0
     },
     {
@@ -2734,7 +2734,7 @@
   "VETERANS SERVICES": {
    "rollup": {
     "revised_budget": 149830.0,
-    "actual": 116547.73,
+    "actual": 116762.12,
     "original_budget": 148525.0
    },
    "by_category": [
@@ -2753,13 +2753,13 @@
     {
      "name": "SUPPLIES AND MATL",
      "revised_budget": 3005.0,
-     "actual": 498.81,
+     "actual": 625.48,
      "original_budget": 1700.0
     },
     {
      "name": "CONTRACTED SERVICES",
      "revised_budget": 850.0,
-     "actual": 520.5,
+     "actual": 608.22,
      "original_budget": 850.0
     }
    ],
@@ -2779,7 +2779,7 @@
     {
      "name": "EXPENSES",
      "revised_budget": 6105.0,
-     "actual": 2508.88,
+     "actual": 2723.27,
      "original_budget": 4800.0
     }
    ]
@@ -2787,14 +2787,14 @@
   "TOWN COUNSEL": {
    "rollup": {
     "revised_budget": 115000.0,
-    "actual": 117069.73,
+    "actual": 114876.73,
     "original_budget": 115000.0
    },
    "by_category": [
     {
      "name": "CONTRACTED SERVICES",
      "revised_budget": 113000.0,
-     "actual": 115069.73,
+     "actual": 112876.73,
      "original_budget": 113000.0
     },
     {
@@ -2808,7 +2808,7 @@
     {
      "name": "EXPENSES",
      "revised_budget": 113000.0,
-     "actual": 115069.73,
+     "actual": 112876.73,
      "original_budget": 113000.0
     },
     {
@@ -3002,14 +3002,14 @@
   "ANIMAL INSPECTOR": {
    "rollup": {
     "revised_budget": 2400.0,
-    "actual": 2484.32,
+    "actual": 2400.0,
     "original_budget": 2400.0
    },
    "by_category": [
     {
      "name": "PROFESSIONAL SALARY",
      "revised_budget": 2400.0,
-     "actual": 2484.32,
+     "actual": 2400.0,
      "original_budget": 2400.0
     }
    ],
@@ -3017,7 +3017,7 @@
     {
      "name": "SALARIES",
      "revised_budget": 2400.0,
-     "actual": 2484.32,
+     "actual": 2400.0,
      "original_budget": 2400.0
     }
    ]
@@ -3218,7 +3218,7 @@
     {
      "name": "POLICE",
      "revised_budget": 4888382.0,
-     "actual": 4844000.16,
+     "actual": 4844084.48,
      "original_budget": 4728160.0
     },
     {
@@ -3380,7 +3380,7 @@
     {
      "name": "ANIMAL INSPECTOR",
      "revised_budget": 2400.0,
-     "actual": 2484.32,
+     "actual": 2400.0,
      "original_budget": 2400.0
     },
     {
@@ -3400,20 +3400,20 @@
   "OTHER EXPENSE": {
    "rollup": {
     "revised_budget": 34361533.27,
-    "actual": 35908394.36,
+    "actual": 35946590.18,
     "original_budget": 34515101.0
    },
    "by_fund": [
     {
      "name": "GENERAL FUND - TOWN",
      "revised_budget": 31124624.8,
-     "actual": 30840942.73,
+     "actual": 30876407.76,
      "original_budget": 31798623.0
     },
     {
      "name": "GENERAL FUND - SCHOOL",
      "revised_budget": 1335568.47,
-     "actual": 1095508.02,
+     "actual": 1098238.81,
      "original_budget": 815138.0
     },
     {
@@ -3451,13 +3451,13 @@
     {
      "name": "DEBT SERVICE",
      "revised_budget": 9314141.0,
-     "actual": 9214614.78,
+     "actual": 9247014.78,
      "original_budget": 9314141.0
     },
     {
      "name": "DISTRICTWIDE",
      "revised_budget": 1210834.75,
-     "actual": 1008483.51,
+     "actual": 1011214.3,
      "original_budget": 700182.0
     },
     {
@@ -3505,7 +3505,7 @@
     {
      "name": "POLICE",
      "revised_budget": 49202.25,
-     "actual": 44340.02,
+     "actual": 44728.22,
      "original_budget": 50676.0
     },
     {
@@ -3529,7 +3529,7 @@
     {
      "name": "FINANCE",
      "revised_budget": 22500.0,
-     "actual": 13698.67,
+     "actual": 15023.67,
      "original_budget": 22500.0
     },
     {
@@ -3547,7 +3547,7 @@
     {
      "name": "ASSESSORS",
      "revised_budget": 14138.0,
-     "actual": 6577.48,
+     "actual": 7297.93,
      "original_budget": 10250.0
     },
     {
@@ -3565,7 +3565,7 @@
     {
      "name": "COUNCIL ON AGING",
      "revised_budget": 10000.0,
-     "actual": 9645.67,
+     "actual": 10277.05,
      "original_budget": 10000.0
     },
     {
@@ -3657,26 +3657,26 @@
   "CONTRACTED SERVICES": {
    "rollup": {
     "revised_budget": 15356605.57,
-    "actual": 23664813.54,
+    "actual": 23679342.56,
     "original_budget": 14399193.77
    },
    "by_fund": [
     {
      "name": "GENERAL FUND - SCHOOL",
      "revised_budget": 7940853.0,
-     "actual": 8690829.3,
+     "actual": 8690938.24,
      "original_budget": 7948732.0
     },
     {
      "name": "GENERAL FUND - TOWN",
      "revised_budget": 5152427.8,
-     "actual": 4757473.58,
+     "actual": 4763266.29,
      "original_budget": 4814460.0
     },
     {
      "name": "GENERAL FUND - TAX ARTICLES",
      "revised_budget": 1370532.77,
-     "actual": 793226.46,
+     "actual": 801026.05,
      "original_budget": 743209.77
     },
     {
@@ -3694,7 +3694,7 @@
     {
      "name": "WATER ENTERPRISE OPERATING",
      "revised_budget": 239600.0,
-     "actual": 132963.0,
+     "actual": 133790.78,
      "original_budget": 239600.0
     },
     {
@@ -3708,25 +3708,25 @@
     {
      "name": "DISTRICTWIDE",
      "revised_budget": 7735892.0,
-     "actual": 8530651.19,
+     "actual": 8530660.08,
      "original_budget": 9309954.0
     },
     {
      "name": "WASTE COLLECTION",
      "revised_budget": 2298584.97,
-     "actual": 2208733.56,
+     "actual": 2208744.04,
      "original_budget": 2327354.0
     },
     {
      "name": "FINANCE",
      "revised_budget": 918600.0,
-     "actual": 921774.96,
+     "actual": 926129.66,
      "original_budget": 768600.0
     },
     {
      "name": "PUBLIC BUILDINGS",
      "revised_budget": 660466.01,
-     "actual": 327435.31,
+     "actual": 335234.9,
      "original_budget": 589263.76
     },
     {
@@ -3756,7 +3756,7 @@
     {
      "name": "WATER",
      "revised_budget": 239600.0,
-     "actual": 132963.0,
+     "actual": 133790.78,
      "original_budget": 239600.0
     },
     {
@@ -3768,13 +3768,13 @@
     {
      "name": "PARKS & RECREATION",
      "revised_budget": 209729.09,
-     "actual": 183973.9,
+     "actual": 184319.88,
      "original_budget": 190831.0
     },
     {
      "name": "HIGH SCHOOL",
      "revised_budget": 181577.0,
-     "actual": 150906.14,
+     "actual": 151006.19,
      "original_budget": -1382999.0
     },
     {
@@ -3798,7 +3798,7 @@
     {
      "name": "TOWN COUNSEL",
      "revised_budget": 113000.0,
-     "actual": 115069.73,
+     "actual": 112876.73,
      "original_budget": 113000.0
     },
     {
@@ -3840,13 +3840,13 @@
     {
      "name": "CEMETERY",
      "revised_budget": 37077.7,
-     "actual": 22268.45,
+     "actual": 22950.28,
      "original_budget": 38289.0
     },
     {
      "name": "COMMUNITY DEVELOP AND PLANNING",
      "revised_budget": 31206.0,
-     "actual": 9097.32,
+     "actual": 11290.32,
      "original_budget": 31206.0
     },
     {
@@ -3870,7 +3870,7 @@
     {
      "name": "COUNCIL ON AGING",
      "revised_budget": 10759.0,
-     "actual": 8777.42,
+     "actual": 9089.42,
      "original_budget": 10759.0
     },
     {
@@ -3906,7 +3906,7 @@
     {
      "name": "VETERANS SERVICES",
      "revised_budget": 850.0,
-     "actual": 520.5,
+     "actual": 608.22,
      "original_budget": 850.0
     },
     {
@@ -4050,7 +4050,7 @@
   "CAPITAL": {
    "rollup": {
     "revised_budget": 3311275.11,
-    "actual": 2125321.49,
+    "actual": 2126916.01,
     "original_budget": 1477347.35
    },
    "by_fund": [
@@ -4081,7 +4081,7 @@
     {
      "name": "GENERAL FUND - TOWN",
      "revised_budget": 41927.0,
-     "actual": 17084.68,
+     "actual": 18679.2,
      "original_budget": 41927.0
     },
     {
@@ -4113,7 +4113,7 @@
     {
      "name": "FINANCE",
      "revised_budget": 295711.93,
-     "actual": 102559.68,
+     "actual": 104154.2,
      "original_budget": 295711.93
     },
     {
@@ -4199,20 +4199,20 @@
   "SUPPLIES AND MATL": {
    "rollup": {
     "revised_budget": 2642948.8,
-    "actual": 2419824.31,
+    "actual": 2423472.41,
     "original_budget": 2147014.0
    },
    "by_fund": [
     {
      "name": "GENERAL FUND - SCHOOL",
      "revised_budget": 1219582.53,
-     "actual": 1083599.08,
+     "actual": 1084716.46,
      "original_budget": 934244.0
     },
     {
      "name": "GENERAL FUND - TOWN",
      "revised_budget": 1123966.27,
-     "actual": 943448.7,
+     "actual": 945979.42,
      "original_budget": 913370.0
     },
     {
@@ -4244,7 +4244,7 @@
     {
      "name": "DISTRICTWIDE",
      "revised_budget": 699769.25,
-     "actual": 673595.96,
+     "actual": 674554.76,
      "original_budget": 395068.0
     },
     {
@@ -4256,7 +4256,7 @@
     {
      "name": "HIGH SCHOOL",
      "revised_budget": 228443.0,
-     "actual": 193146.75,
+     "actual": 193305.33,
      "original_budget": 224265.0
     },
     {
@@ -4292,7 +4292,7 @@
     {
      "name": "WASTE COLLECTION",
      "revised_budget": 98863.08,
-     "actual": 97692.3,
+     "actual": 98642.3,
      "original_budget": 71150.0
     },
     {
@@ -4376,7 +4376,7 @@
     {
      "name": "HEALTH",
      "revised_budget": 6878.0,
-     "actual": 5474.48,
+     "actual": 6204.48,
      "original_budget": 6650.0
     },
     {
@@ -4394,7 +4394,7 @@
     {
      "name": "COUNCIL ON AGING",
      "revised_budget": 5500.0,
-     "actual": 2890.77,
+     "actual": 3614.82,
      "original_budget": 5500.0
     },
     {
@@ -4418,7 +4418,7 @@
     {
      "name": "VETERANS SERVICES",
      "revised_budget": 3005.0,
-     "actual": 498.81,
+     "actual": 625.48,
      "original_budget": 1700.0
     },
     {
@@ -4605,14 +4605,14 @@
   "UNDEFINED": {
    "rollup": {
     "revised_budget": 49120287.0,
-    "actual": 48018769.27,
+    "actual": 48022726.38,
     "original_budget": 49120287.0
    },
    "by_fund": [
     {
      "name": "GENERAL FUND - SCHOOL",
      "revised_budget": 49120287.0,
-     "actual": 48018769.27,
+     "actual": 48022726.38,
      "original_budget": 49120287.0
     }
    ],
@@ -4620,13 +4620,13 @@
     {
      "name": "DISTRICTWIDE",
      "revised_budget": 14574494.16,
-     "actual": 14907221.66,
+     "actual": 14910920.14,
      "original_budget": 17832596.0
     },
     {
      "name": "HIGH SCHOOL",
      "revised_budget": 11158028.0,
-     "actual": 10752170.36,
+     "actual": 10752428.99,
      "original_budget": 9105277.0
     },
     {
@@ -4709,7 +4709,7 @@
     {
      "name": "POLICE",
      "revised_budget": 4918382.0,
-     "actual": 4874000.16,
+     "actual": 4874084.48,
      "original_budget": 4763160.0
     },
     {
@@ -4841,7 +4841,7 @@
     {
      "name": "ANIMAL INSPECTOR",
      "revised_budget": 2400.0,
-     "actual": 2484.32,
+     "actual": 2400.0,
      "original_budget": 2400.0
     },
     {
@@ -4861,20 +4861,20 @@
   "EXPENSES": {
    "rollup": {
     "revised_budget": 21225346.6,
-    "actual": 30463490.54,
+    "actual": 30503602.32,
     "original_budget": 20424150.0
    },
    "by_fund": [
     {
      "name": "GENERAL FUND - TOWN",
      "revised_budget": 19400687.6,
-     "actual": 18103545.42,
+     "actual": 18148928.4,
      "original_budget": 18599491.0
     },
     {
      "name": "WATER ENTERPRISE OPERATING",
      "revised_budget": 781393.0,
-     "actual": 478667.65,
+     "actual": 479495.43,
      "original_budget": 781393.0
     },
     {
@@ -4886,7 +4886,7 @@
     {
      "name": "HARBOR ENTERPRISE OPERATING",
      "revised_budget": 337981.0,
-     "actual": 317874.88,
+     "actual": 311775.9,
      "original_budget": 337981.0
     },
     {
@@ -4900,7 +4900,7 @@
     {
      "name": "DEBT SERVICE",
      "revised_budget": 9314141.0,
-     "actual": 9214614.78,
+     "actual": 9247014.78,
      "original_budget": 9314141.0
     },
     {
@@ -4912,7 +4912,7 @@
     {
      "name": "WASTE COLLECTION",
      "revised_budget": 2284004.0,
-     "actual": 2214511.93,
+     "actual": 2215472.41,
      "original_budget": 2284004.0
     },
     {
@@ -4924,13 +4924,13 @@
     {
      "name": "FINANCE",
      "revised_budget": 997127.0,
-     "actual": 950359.09,
+     "actual": 957633.31,
      "original_budget": 847127.0
     },
     {
      "name": "WATER",
      "revised_budget": 781393.0,
-     "actual": 478667.65,
+     "actual": 479495.43,
      "original_budget": 781393.0
     },
     {
@@ -4960,7 +4960,7 @@
     {
      "name": "HARBOR",
      "revised_budget": 337981.0,
-     "actual": 317874.88,
+     "actual": 311775.9,
      "original_budget": 337981.0
     },
     {
@@ -4972,13 +4972,13 @@
     {
      "name": "PARKS & RECREATION",
      "revised_budget": 236750.0,
-     "actual": 213333.61,
+     "actual": 213679.59,
      "original_budget": 236750.0
     },
     {
      "name": "POLICE",
      "revised_budget": 233788.0,
-     "actual": 207014.57,
+     "actual": 207402.77,
      "original_budget": 221527.0
     },
     {
@@ -4996,13 +4996,13 @@
     {
      "name": "TOWN COUNSEL",
      "revised_budget": 113000.0,
-     "actual": 115069.73,
+     "actual": 112876.73,
      "original_budget": 113000.0
     },
     {
      "name": "ASSESSORS",
      "revised_budget": 110525.0,
-     "actual": 97037.15,
+     "actual": 97757.6,
      "original_budget": 135525.0
     },
     {
@@ -5020,7 +5020,7 @@
     {
      "name": "HEALTH",
      "revised_budget": 87481.0,
-     "actual": 79101.79,
+     "actual": 79831.79,
      "original_budget": 87481.0
     },
     {
@@ -5038,13 +5038,13 @@
     {
      "name": "COMMUNITY DEVELOP AND PLANNING",
      "revised_budget": 37706.0,
-     "actual": 11335.44,
+     "actual": 13528.44,
      "original_budget": 37706.0
     },
     {
      "name": "CEMETERY",
      "revised_budget": 35373.0,
-     "actual": 26400.69,
+     "actual": 27082.52,
      "original_budget": 35373.0
     },
     {
@@ -5056,7 +5056,7 @@
     {
      "name": "COUNCIL ON AGING",
      "revised_budget": 26259.0,
-     "actual": 21313.86,
+     "actual": 22981.29,
      "original_budget": 26259.0
     },
     {
@@ -5086,7 +5086,7 @@
     {
      "name": "VETERANS SERVICES",
      "revised_budget": 6105.0,
-     "actual": 2508.88,
+     "actual": 2723.27,
      "original_budget": 4800.0
     },
     {
@@ -5430,14 +5430,14 @@
   "HARBOR CAPITAL OUTLAYS": {
    "rollup": {
     "revised_budget": 200000.0,
-    "actual": 120516.7,
+    "actual": 126615.68,
     "original_budget": 200000.0
    },
    "by_fund": [
     {
      "name": "HARBOR ENTERPRISE OPERATING",
      "revised_budget": 200000.0,
-     "actual": 120516.7,
+     "actual": 126615.68,
      "original_budget": 200000.0
     }
    ],
@@ -5445,7 +5445,7 @@
     {
      "name": "HARBOR",
      "revised_budget": 200000.0,
-     "actual": 120516.7,
+     "actual": 126615.68,
      "original_budget": 200000.0
     }
    ]
@@ -5522,14 +5522,14 @@
   "ART 11 2022 CAPITAL IMPROV": {
    "rollup": {
     "revised_budget": 143625.0,
-    "actual": 65025.0,
+    "actual": 65286.0,
     "original_budget": 143625.0
    },
    "by_fund": [
     {
      "name": "GENERAL FUND - TAX ARTICLES",
      "revised_budget": 143625.0,
-     "actual": 65025.0,
+     "actual": 65286.0,
      "original_budget": 143625.0
     }
    ],
@@ -5537,7 +5537,7 @@
     {
      "name": "PUBLIC BUILDINGS",
      "revised_budget": 143625.0,
-     "actual": 65025.0,
+     "actual": 65286.0,
      "original_budget": 143625.0
     }
    ]
@@ -5591,14 +5591,14 @@
   "Art 10 2021 BUILDING IMPROV": {
    "rollup": {
     "revised_budget": 116816.46,
-    "actual": 387.82,
+    "actual": 7926.41,
     "original_budget": 116816.46
    },
    "by_fund": [
     {
      "name": "GENERAL FUND - TAX ARTICLES",
      "revised_budget": 116816.46,
-     "actual": 387.82,
+     "actual": 7926.41,
      "original_budget": 116816.46
     }
    ],
@@ -5606,7 +5606,7 @@
     {
      "name": "PUBLIC BUILDINGS",
      "revised_budget": 116816.46,
-     "actual": 387.82,
+     "actual": 7926.41,
      "original_budget": 116816.46
     }
    ]
@@ -6736,7 +6736,7 @@
    {
     "name": "EDUCATIONAL SOFTWARE",
     "revised_budget": 227969.75,
-    "actual": 256735.82,
+    "actual": 256236.82,
     "original_budget": 267691.0
    },
    {
@@ -6772,7 +6772,7 @@
    {
     "name": "IN-STATE TRAVEL",
     "revised_budget": 21600.0,
-    "actual": 9208.64,
+    "actual": 12438.43,
     "original_budget": 31850.0
    },
    {
@@ -6846,7 +6846,7 @@
    {
     "name": "OTHER PROF & TECHNICAL",
     "revised_budget": 167838.0,
-    "actual": 395592.05,
+    "actual": 395600.94,
     "original_budget": 18000.0
    },
    {
@@ -7014,19 +7014,19 @@
    {
     "name": "BLDG & EQUIP R&M SUPPLIES",
     "revised_budget": 165262.0,
-    "actual": 117577.54,
+    "actual": 117733.36,
     "original_budget": 180262.0
    },
    {
     "name": "CUSTODIAL SUPPLIES",
     "revised_budget": 142256.0,
-    "actual": 154160.05,
+    "actual": 154177.68,
     "original_budget": 142256.0
    },
    {
     "name": "TECHNOLOGY EQUIPMENT",
     "revised_budget": 31000.0,
-    "actual": 29387.75,
+    "actual": 30046.1,
     "original_budget": 31000.0
    },
    {
@@ -7050,7 +7050,7 @@
    {
     "name": "OFFICE SUPPLIES",
     "revised_budget": 10720.0,
-    "actual": 10365.26,
+    "actual": 10492.26,
     "original_budget": 0
    },
    {
@@ -7154,7 +7154,7 @@
    {
     "name": "PROFESSIONAL & TECHNICAL",
     "revised_budget": 43554.0,
-    "actual": 41502.18,
+    "actual": 41602.23,
     "original_budget": 43554.0
    },
    {
@@ -7256,7 +7256,7 @@
    {
     "name": "EDUCATIONAL SUPPLIES",
     "revised_budget": 165463.11,
-    "actual": 146465.49,
+    "actual": 146590.65,
     "original_budget": 166483.0
    },
    {
@@ -7268,7 +7268,7 @@
    {
     "name": "OFFICE SUPPLIES",
     "revised_budget": 18766.94,
-    "actual": 16041.73,
+    "actual": 16075.15,
     "original_budget": 15012.0
    },
    {
@@ -7338,7 +7338,7 @@
    {
     "name": "BOND ISSUANCE COSTS",
     "revised_budget": 0,
-    "actual": -99429.8,
+    "actual": -67029.8,
     "original_budget": 0
    }
   ],
@@ -7814,13 +7814,13 @@
    {
     "name": "POSTAGE",
     "revised_budget": 10500.0,
-    "actual": 11418.61,
+    "actual": 11918.61,
     "original_budget": 10500.0
    },
    {
     "name": "R&M BUILDING AND GROUNDS",
     "revised_budget": 5000.0,
-    "actual": 2183.19,
+    "actual": 2510.97,
     "original_budget": 5000.0
    },
    {
@@ -9396,7 +9396,7 @@
    {
     "name": "TEMP OFFICER",
     "revised_budget": 25625.44,
-    "actual": 25710.84,
+    "actual": 25795.16,
     "original_budget": 24429.0
    },
    {
@@ -9548,7 +9548,7 @@
    {
     "name": "OUT-OF-STATE TRAVEL",
     "revised_budget": 500.0,
-    "actual": 329.85,
+    "actual": 718.05,
     "original_budget": 500.0
    },
    {
@@ -10688,7 +10688,7 @@
    {
     "name": "POSTAGE",
     "revised_budget": 500.0,
-    "actual": 0,
+    "actual": 10.48,
     "original_budget": 500.0
    },
    {
@@ -10752,7 +10752,7 @@
    {
     "name": "MISC OFFICE SUPPLIES",
     "revised_budget": 3041.48,
-    "actual": 3226.31,
+    "actual": 4176.31,
     "original_budget": 2000.0
    },
    {
@@ -10914,7 +10914,7 @@
    {
     "name": "IN-STATE TRAVEL",
     "revised_budget": 16000.0,
-    "actual": 4914.67,
+    "actual": 5709.67,
     "original_budget": 16000.0
    },
    {
@@ -10926,7 +10926,7 @@
    {
     "name": "DUES",
     "revised_budget": 1500.0,
-    "actual": 1172.0,
+    "actual": 1702.0,
     "original_budget": 1500.0
    }
   ],
@@ -10934,7 +10934,7 @@
    {
     "name": "INFORMATION TECHNOLOGY",
     "revised_budget": 455271.0,
-    "actual": 419756.52,
+    "actual": 424111.22,
     "original_budget": 400271.0
    },
    {
@@ -11032,7 +11032,7 @@
    {
     "name": "COMPUTER EQUIPMENT",
     "revised_budget": 41927.0,
-    "actual": 6184.68,
+    "actual": 7779.2,
     "original_budget": 41927.0
    },
    {
@@ -11524,13 +11524,13 @@
    {
     "name": "R&M BUILDING AND GROUNDS",
     "revised_budget": 206000.0,
-    "actual": 128417.52,
+    "actual": 131647.52,
     "original_budget": 206000.0
    },
    {
     "name": "R&M FLOATS",
     "revised_budget": 95000.0,
-    "actual": 64642.79,
+    "actual": 61412.79,
     "original_budget": 95000.0
    },
    {
@@ -11932,7 +11932,7 @@
    {
     "name": "R&M BUILDING AND GROUNDS",
     "revised_budget": 21693.42,
-    "actual": 11574.98,
+    "actual": 11686.96,
     "original_budget": 22331.0
    },
    {
@@ -12010,7 +12010,7 @@
    {
     "name": "POSTAGE",
     "revised_budget": 0,
-    "actual": 0,
+    "actual": 234.0,
     "original_budget": 200.0
    }
   ],
@@ -12140,7 +12140,7 @@
    {
     "name": "REPAIRS & MAINTENANCE",
     "revised_budget": 445517.76,
-    "actual": 140699.54,
+    "actual": 148499.13,
     "original_budget": 445517.76
    },
    {
@@ -12626,7 +12626,7 @@
    {
     "name": "R&M OTHER EQUIPMENT",
     "revised_budget": 68.13,
-    "actual": 68.13,
+    "actual": 749.96,
     "original_budget": 1100.0
    },
    {
@@ -13130,7 +13130,7 @@
    {
     "name": "LEGAL NOTICES",
     "revised_budget": 1000.0,
-    "actual": 64.5,
+    "actual": 2257.5,
     "original_budget": 1000.0
    },
    {
@@ -13248,7 +13248,7 @@
    {
     "name": "OTHER MISC EXPENSE",
     "revised_budget": 10000.0,
-    "actual": 9645.67,
+    "actual": 10277.05,
     "original_budget": 10000.0
    }
   ],
@@ -13294,13 +13294,19 @@
     "revised_budget": 200.0,
     "actual": 0,
     "original_budget": 200.0
+   },
+   {
+    "name": "POSTAGE",
+    "revised_budget": 0,
+    "actual": 312.0,
+    "original_budget": 0
    }
   ],
   "COUNCIL ON AGING||SUPPLIES AND MATL": [
    {
     "name": "MISC OFFICE SUPPLIES",
     "revised_budget": 5500.0,
-    "actual": 2890.77,
+    "actual": 3614.82,
     "original_budget": 5500.0
    }
   ],
@@ -13346,7 +13352,7 @@
    {
     "name": "IN-STATE TRAVEL",
     "revised_budget": 8300.0,
-    "actual": 4198.48,
+    "actual": 4918.93,
     "original_budget": 8300.0
    },
    {
@@ -13588,7 +13594,7 @@
    {
     "name": "MISC MEDICAL & SURGICAL",
     "revised_budget": 4028.0,
-    "actual": 4030.99,
+    "actual": 4760.99,
     "original_budget": 3800.0
    },
    {
@@ -13844,7 +13850,7 @@
    {
     "name": "POSTAGE",
     "revised_budget": 350.0,
-    "actual": 16.64,
+    "actual": 104.36,
     "original_budget": 350.0
    }
   ],
@@ -13858,7 +13864,7 @@
    {
     "name": "MISC OFFICE SUPPLIES",
     "revised_budget": 200.0,
-    "actual": 110.61,
+    "actual": 237.28,
     "original_budget": 200.0
    }
   ],
@@ -13874,7 +13880,7 @@
    {
     "name": "LEGAL SERVICES",
     "revised_budget": 113000.0,
-    "actual": 115069.73,
+    "actual": 112876.73,
     "original_budget": 113000.0
    }
   ],
@@ -14104,7 +14110,7 @@
    {
     "name": "DEPARTMENT HEAD",
     "revised_budget": 2400.0,
-    "actual": 2484.32,
+    "actual": 2400.0,
     "original_budget": 2400.0
    }
   ],
@@ -14508,7 +14514,7 @@
    {
     "name": "TEMP OFFICER",
     "revised_budget": 25625.44,
-    "actual": 25710.84,
+    "actual": 25795.16,
     "original_budget": 24429.0
    },
    {
@@ -14786,7 +14792,7 @@
    {
     "name": "OTHER MISC EXPENSE",
     "revised_budget": 106134.36,
-    "actual": 106017.95,
+    "actual": 106649.33,
     "original_budget": 26152.0
    },
    {
@@ -14810,13 +14816,13 @@
    {
     "name": "IN-STATE TRAVEL",
     "revised_budget": 42546.23,
-    "actual": 20383.38,
+    "actual": 21898.83,
     "original_budget": 41484.0
    },
    {
     "name": "DUES",
     "revised_budget": 36901.27,
-    "actual": 27362.27,
+    "actual": 27892.27,
     "original_budget": 31842.0
    },
    {
@@ -14894,7 +14900,7 @@
    {
     "name": "OUT-OF-STATE TRAVEL",
     "revised_budget": 500.0,
-    "actual": 329.85,
+    "actual": 718.05,
     "original_budget": 500.0
    },
    {
@@ -14918,7 +14924,7 @@
    {
     "name": "BOND ISSUANCE COSTS",
     "revised_budget": 0,
-    "actual": -99429.8,
+    "actual": -67029.8,
     "original_budget": 0
    }
   ],
@@ -14944,7 +14950,7 @@
    {
     "name": "INFORMATION TECHNOLOGY",
     "revised_budget": 502417.14,
-    "actual": 451637.55,
+    "actual": 455992.25,
     "original_budget": 457705.0
    },
    {
@@ -14986,19 +14992,19 @@
    {
     "name": "R&M BUILDING AND GROUNDS",
     "revised_budget": 176929.3,
-    "actual": 147246.62,
+    "actual": 147358.6,
     "original_budget": 106916.0
    },
    {
     "name": "LEGAL SERVICES",
     "revised_budget": 157432.48,
-    "actual": 155302.46,
+    "actual": 153109.46,
     "original_budget": 133500.0
    },
    {
     "name": "R&M OTHER EQUIPMENT",
     "revised_budget": 103877.34,
-    "actual": 95831.65,
+    "actual": 96513.48,
     "original_budget": 110773.0
    },
    {
@@ -15010,7 +15016,7 @@
    {
     "name": "POSTAGE",
     "revised_budget": 64125.6,
-    "actual": 64311.17,
+    "actual": 64955.37,
     "original_budget": 66033.0
    },
    {
@@ -15100,7 +15106,7 @@
    {
     "name": "LEGAL NOTICES",
     "revised_budget": 7459.7,
-    "actual": 4194.66,
+    "actual": 6387.66,
     "original_budget": 6350.0
    },
    {
@@ -15326,7 +15332,7 @@
    {
     "name": "COMPUTER EQUIPMENT",
     "revised_budget": 41927.0,
-    "actual": 6184.68,
+    "actual": 7779.2,
     "original_budget": 41927.0
    },
    {
@@ -15376,7 +15382,7 @@
    {
     "name": "MISC OFFICE SUPPLIES",
     "revised_budget": 48962.07,
-    "actual": 30958.35,
+    "actual": 32759.07,
     "original_budget": 44800.0
    },
    {
@@ -15418,7 +15424,7 @@
    {
     "name": "MISC MEDICAL & SURGICAL",
     "revised_budget": 18141.21,
-    "actual": 17826.85,
+    "actual": 18556.85,
     "original_budget": 23865.0
    },
    {
@@ -15738,7 +15744,7 @@
    {
     "name": "EDUCATIONAL SOFTWARE",
     "revised_budget": 306778.75,
-    "actual": 316591.03,
+    "actual": 316092.03,
     "original_budget": 347656.0
    },
    {
@@ -15768,7 +15774,7 @@
    {
     "name": "IN-STATE TRAVEL",
     "revised_budget": 28283.0,
-    "actual": 10305.9,
+    "actual": 13535.69,
     "original_budget": 41083.0
    },
    {
@@ -15866,7 +15872,7 @@
    {
     "name": "OTHER PROF & TECHNICAL",
     "revised_budget": 167838.0,
-    "actual": 395592.05,
+    "actual": 395600.94,
     "original_budget": 18000.0
    },
    {
@@ -15896,7 +15902,7 @@
    {
     "name": "PROFESSIONAL & TECHNICAL",
     "revised_budget": 50521.0,
-    "actual": 49177.25,
+    "actual": 49277.3,
     "original_budget": 67340.0
    },
    {
@@ -16082,19 +16088,19 @@
    {
     "name": "EDUCATIONAL SUPPLIES",
     "revised_budget": 684445.36,
-    "actual": 618472.68,
+    "actual": 618597.84,
     "original_budget": 400234.0
    },
    {
     "name": "BLDG & EQUIP R&M SUPPLIES",
     "revised_budget": 165262.0,
-    "actual": 117577.54,
+    "actual": 117733.36,
     "original_budget": 180262.0
    },
    {
     "name": "CUSTODIAL SUPPLIES",
     "revised_budget": 142256.0,
-    "actual": 154160.05,
+    "actual": 154177.68,
     "original_budget": 142256.0
    },
    {
@@ -16106,13 +16112,13 @@
    {
     "name": "TECHNOLOGY EQUIPMENT",
     "revised_budget": 38140.0,
-    "actual": 32567.75,
+    "actual": 33226.1,
     "original_budget": 38140.0
    },
    {
     "name": "OFFICE SUPPLIES",
     "revised_budget": 35897.22,
-    "actual": 31185.61,
+    "actual": 31346.03,
     "original_budget": 22250.0
    },
    {
@@ -16534,13 +16540,13 @@
    {
     "name": "POSTAGE",
     "revised_budget": 10500.0,
-    "actual": 11418.61,
+    "actual": 11918.61,
     "original_budget": 10500.0
    },
    {
     "name": "R&M BUILDING AND GROUNDS",
     "revised_budget": 5000.0,
-    "actual": 2183.19,
+    "actual": 2510.97,
     "original_budget": 5000.0
    },
    {
@@ -17326,7 +17332,7 @@
    {
     "name": "REPAIRS & MAINTENANCE",
     "revised_budget": 445517.76,
-    "actual": 140699.54,
+    "actual": 148499.13,
     "original_budget": 445517.76
    },
    {
@@ -17538,13 +17544,13 @@
    {
     "name": "R&M BUILDING AND GROUNDS",
     "revised_budget": 206000.0,
-    "actual": 128417.52,
+    "actual": 131647.52,
     "original_budget": 206000.0
    },
    {
     "name": "R&M FLOATS",
     "revised_budget": 95000.0,
-    "actual": 64642.79,
+    "actual": 61412.79,
     "original_budget": 95000.0
    },
    {
