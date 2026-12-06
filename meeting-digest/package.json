@@ -2,6 +2,7 @@
   "name": "meeting-digest",
   "version": "0.1.0",
   "private": true,
+  "type": "module",
   "description": "Weekly board-meeting digest subscriptions for marbleheaddata.org",
   "scripts": {
     "test": "vitest run",
@@ -11,7 +12,7 @@
   },
   "devDependencies": {
     "vitest": "^5.1.2",
-    "@cloudflare/vitest-pool-workers": "^0.23.0",
+    "@cloudflare/vitest-plugin": "^1.10.3",
     "wrangler": "^4.170.0"
   }
 }
