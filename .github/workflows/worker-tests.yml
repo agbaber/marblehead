@@ -1,0 +1,43 @@
+name: Worker Tests
+
+# Vitest suites for the two Cloudflare Workers. Nothing ran them on PRs, so
+# #1415 (a Dependabot bump) merged with meeting-digest unable to even
+# `npm ci`, and community-pulse carried 13 failing tests for months
+# (fixed in #1426 / #1427).
+#
+# No path filter on purpose: a filtered workflow never reports on PRs that
+# don't touch its paths, so it could not be made a required check. Both
+# suites together take about a minute.
+
+on:
+  pull_request:
+    branches: [main]
+  merge_group:
+
+jobs:
+  vitest:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        worker: [meeting-digest, community-pulse]
+    name: vitest (${{ matrix.worker }})
+    defaults:
+      run:
+        working-directory: ${{ matrix.worker }}
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-node@v7
+        with:
+          # 24 for npm 11: community-pulse's lockfile (vitest 3 next to
+          # wrangler's optional vitest ^4.1 || ^5 peer) fails `npm ci` under
+          # npm 10.
+          node-version: 24
+          cache: npm
+          cache-dependency-path: ${{ matrix.worker }}/package-lock.json
+
+      - run: npm ci
+
+      - run: npx vitest run
