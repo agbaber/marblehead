@@ -3,7 +3,8 @@ import { env } from 'cloudflare:test';
 import { handleRequest } from '../worker/src/index.js';
 import { signJWT } from '../worker/src/jwt.js';
 
-const SECRET = env.JWT_SECRET || 'dev-secret-not-for-production';
+// Supplied by the miniflare bindings in vitest.config.js.
+const SECRET = env.JWT_SECRET;
 
 // Seed two residents; return a signed JWT for the first.
 async function seedResident(hash, branchRoot, displayName = null) {

@@ -20,7 +20,13 @@ export default defineWorkersConfig({
           poolOptions: {
             workers: {
               singleWorker: true,
-              wrangler: { configPath: './worker/wrangler.toml' }
+              wrangler: { configPath: './worker/wrangler.toml' },
+              // JWT_SECRET is a Worker secret in prod/staging, and since #1391
+              // the Worker refuses to run without one (or with a value that is
+              // public in git history). Test-only value, never deployed.
+              miniflare: {
+                bindings: { JWT_SECRET: 'vitest-only-' + 'jwt-secret' }
+              }
             }
           }
         }
