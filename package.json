@@ -27,6 +27,6 @@
   "devDependencies": {
     "pagefind": "^1.4.0",
     "serve": "^14.2.8",
-    "wait-on": "^7.0.0"
+    "wait-on": "^9.5.1"
   }
 }
