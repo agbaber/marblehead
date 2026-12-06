@@ -3,7 +3,7 @@ source "https://rubygems.org"
 # Pin to the same versions GitHub Pages uses in production so local
 # Jekyll output matches what visitors see.
 # https://pages.github.com/versions/
-gem "jekyll", "3.10.0"
+gem "jekyll", "4.4.1"
 gem "kramdown-parser-gfm"
 
 # webrick is no longer bundled with Ruby >= 3.0; jekyll serve needs it.
