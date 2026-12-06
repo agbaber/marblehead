@@ -30,10 +30,11 @@ Then:
   (`tests/smoke-test.mjs`), tears down. 118 pass / 0 fail expected
   (count grows as pages are added; 0 fail is the invariant).
 
-The Gemfile pins `jekyll 3.10.0` and `kramdown-parser-gfm` to match
-GitHub Pages prod, so local output equals what visitors see. Both CI
-workflows (`smoke-tests.yml`, `preview.yml`) use the same Gemfile via
-`bundle exec jekyll build`.
+The Gemfile pins `jekyll 4.4.1`. Prod (`pages.yml`), smoke
+(`smoke-tests.yml`) and preview (`preview.yml`) all build from the same
+Gemfile via `bundle exec jekyll build`, so local output equals what
+visitors see. The classic GitHub Pages builder (and its 3.10 gem set)
+is not used.
 
 For changes you want a second pair of eyes on (or to view from
 another device), keep using the Cloudflare PR preview URL &ndash; local
