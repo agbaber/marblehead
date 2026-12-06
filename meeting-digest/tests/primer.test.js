@@ -1,6 +1,6 @@
 import { describe, it, expect, beforeEach } from 'vitest';
 import { parsePrimer, fetchPrimers } from '../worker/src/lib/primer.js';
-import { fetchMock } from 'cloudflare:test';
+import { fetchMock } from './helpers/fetch-mock.js';
 
 describe('parsePrimer', () => {
   it('parses a valid primer markdown into a primer object', () => {

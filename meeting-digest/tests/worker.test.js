@@ -1,5 +1,6 @@
 import { describe, it, expect, beforeEach } from 'vitest';
-import { env, fetchMock, SELF, applyD1Migrations } from 'cloudflare:test';
+import { env, SELF, applyD1Migrations } from 'cloudflare:test';
+import { fetchMock } from './helpers/fetch-mock.js';
 import { runScheduled } from '../worker/src/scheduled.js';
 import * as renderModule from '../worker/src/lib/render.js';
 import * as adminStatsModule from '../worker/src/lib/admin-stats.js';
