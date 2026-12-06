@@ -1,0 +1,49 @@
+name: Dependabot auto-merge (patch only)
+
+# Merges Dependabot *patch* updates once required CI passes. Minor and major
+# updates are never touched; they wait for a human.
+#
+# Inert until main has branch protection (or a ruleset) with at least one
+# required status check, and "Allow auto-merge" is on in repo settings.
+# Without required checks `gh pr merge --auto` would merge immediately,
+# untested, so the guard step below refuses to act.
+#
+# Plan: agbaber/chief docs/security-maintenance.md, section 5.
+
+on: pull_request
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  automerge:
+    if: github.event.pull_request.user.login == 'dependabot[bot]'
+    runs-on: ubuntu-latest
+    steps:
+      - id: meta
+        uses: dependabot/fetch-metadata@25dd0e34f4fe68f24cc83900b1fe3fe149efef98 # v3.1.0
+
+      - id: guard
+        name: Require branch protection with required checks
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BASE: ${{ github.event.pull_request.base.ref }}
+        run: |
+          classic=$(gh api "repos/$GITHUB_REPOSITORY/branches/$BASE" \
+            --jq '((.protection.required_status_checks.contexts // []) + (.protection.required_status_checks.checks // [])) | length' 2>/dev/null || echo 0)
+          rules=$(gh api "repos/$GITHUB_REPOSITORY/rules/branches/$BASE" \
+            --jq '[.[] | select(.type == "required_status_checks")] | length' 2>/dev/null || echo 0)
+          if [ "${classic:-0}" -gt 0 ] || [ "${rules:-0}" -gt 0 ]; then
+            echo "ok=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "::notice::No required status checks on $BASE; not enabling auto-merge."
+            echo "ok=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Enable auto-merge for patch updates
+        if: steps.meta.outputs.update-type == 'version-update:semver-patch' && steps.guard.outputs.ok == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR_URL: ${{ github.event.pull_request.html_url }}
+        run: gh pr merge --auto --squash "$PR_URL"
