@@ -1,6 +1,7 @@
-import { defineWorkersConfig } from '@cloudflare/vitest-pool-workers/config';
+import { cloudflareTest } from '@cloudflare/vitest-plugin';
+import { defineConfig } from 'vitest/config';
 
-export default defineWorkersConfig({
+export default defineConfig({
   test: {
     projects: [
       {
@@ -17,19 +18,17 @@ export default defineWorkersConfig({
         test: {
           name: 'worker',
           include: ['tests/worker.test.js', 'tests/engagement.test.js', 'tests/api-v1.test.js'],
-          poolOptions: {
-            workers: {
-              singleWorker: true,
-              wrangler: { configPath: './worker/wrangler.toml' },
-              // JWT_SECRET is a Worker secret in prod/staging, and since #1391
-              // the Worker refuses to run without one (or with a value that is
-              // public in git history). Test-only value, never deployed.
-              miniflare: {
-                bindings: { JWT_SECRET: 'vitest-only-' + 'jwt-secret' }
-              }
-            }
-          }
-        }
+          fileParallelism: false
+        },
+        // JWT_SECRET is a Worker secret in prod/staging, and since #1391
+        // the Worker refuses to run without one (or with a value that is
+        // public in git history). Test-only value, never deployed.
+        plugins: [
+          cloudflareTest({
+            wrangler: { configPath: './worker/wrangler.toml' },
+            miniflare: { bindings: { JWT_SECRET: 'vitest-only-' + 'jwt-secret' } }
+          })
+        ]
       }
     ]
   }
