@@ -12,6 +12,6 @@
   "devDependencies": {
     "vitest": "^5.1.2",
     "@cloudflare/vitest-pool-workers": "^0.23.0",
-    "wrangler": "^4.100.0"
+    "wrangler": "^4.170.0"
   }
 }
