@@ -38,10 +38,10 @@ jobs:
     # job is ~1 min of fetches plus up to 15 min waiting for the merge.
     timeout-minutes: 45
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           token: ${{ secrets.INGEST_PAT }}
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
           python-version: '3.11'
 
