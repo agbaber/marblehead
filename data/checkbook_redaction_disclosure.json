@@ -12,8 +12,8 @@
   {
    "name": "WORKERS COMPENSATION FUND",
    "reason": "Pays for medical care of named town employees with workers-compensation claims. Same identifiability concern as 111F.",
-   "row_count": 197,
-   "total_amount": 153565.98,
+   "row_count": 202,
+   "total_amount": 159503.79,
    "distinct_vendors": 32
   }
  ],

@@ -3,10 +3,10 @@
   "snapshot": {
     "date": "2026-12-09",
     "fiscal_year": "FY27",
-    "row_count": 6916,
-    "total_paid": 54152501.32,
+    "row_count": 6926,
+    "total_paid": 54418354.85,
     "interfund_total": 502825.14,
-    "external_paid": 53649676.18,
+    "external_paid": 53915529.71,
     "first_payment": "2026-07-01",
     "last_payment": "2026-12-09",
     "source_file": "checkbook_FY27_2026-12-09.csv"
@@ -16,7 +16,7 @@
       "key": "ballot",
       "label": "Voted by you, at the ballot",
       "amount": 5779739.5,
-      "share": 0.1067,
+      "share": 0.1062,
       "fund_count": 4,
       "top_funds": [
         {
@@ -44,14 +44,14 @@
     {
       "key": "town_meeting",
       "label": "Ratified at Town Meeting",
-      "amount": 30440226.51,
-      "share": 0.5621,
+      "amount": 30706080.04,
+      "share": 0.5643,
       "fund_count": 3,
       "top_funds": [
         {
           "name": "GENERAL FUND - TOWN",
-          "amount": 27017039.89,
-          "row_count": 2943
+          "amount": 27282893.42,
+          "row_count": 2953
         },
         {
           "name": "GENERAL FUND - SCHOOL",
@@ -69,7 +69,7 @@
       "key": "ratepayer",
       "label": "Paid by ratepayers, not your tax bill",
       "amount": 15475183.01,
-      "share": 0.2858,
+      "share": 0.2844,
       "fund_count": 8,
       "top_funds": [
         {
@@ -118,7 +118,7 @@
       "key": "state_fed",
       "label": "State & federal restricted grants",
       "amount": 1311556.8,
-      "share": 0.0242,
+      "share": 0.0241,
       "fund_count": 20,
       "top_funds": [
         {
@@ -167,7 +167,7 @@
       "key": "revolving",
       "label": "Revolving funds (paid by users of the service)",
       "amount": 513856.8,
-      "share": 0.0095,
+      "share": 0.0094,
       "fund_count": 5,
       "top_funds": [
         {
@@ -201,7 +201,7 @@
       "key": "other",
       "label": "Trusts, donations, and small fundraising funds",
       "amount": 631938.7,
-      "share": 0.0117,
+      "share": 0.0116,
       "fund_count": 43,
       "top_funds": [
         {
@@ -248,20 +248,20 @@
     }
   ],
   "gf_town_carveout": {
-    "total": 27017039.89,
-    "fixed_total": 23756529.87,
-    "fixed_share": 0.8793,
-    "admin_contracts_total": 987442.95,
-    "admin_contracts_share": 0.0365,
+    "total": 27282893.42,
+    "fixed_total": 23757141.87,
+    "fixed_share": 0.8708,
+    "admin_contracts_total": 1252684.48,
+    "admin_contracts_share": 0.0459,
     "other_recurring_total": 2273067.07,
-    "other_recurring_share": 0.0841,
+    "other_recurring_share": 0.0833,
     "segments": [
       {
         "key": "gic_insurance",
         "label": "GIC + insurance",
-        "amount": 7977835.5,
-        "share": 0.2953,
-        "row_count": 661,
+        "amount": 7978447.5,
+        "share": 0.2924,
+        "row_count": 662,
         "top_vendors": [
           {
             "name": "COMMONWEALTH OF MA",
@@ -281,7 +281,7 @@
           },
           {
             "name": "VOYA HOLDINGS INC",
-            "amount": 3837.5
+            "amount": 4449.5
           },
           {
             "name": "MARGUERITE WALKER",
@@ -301,7 +301,7 @@
         "key": "debt_us_bank",
         "label": "Bond debt service (U.S. Bank)",
         "amount": 8254475.24,
-        "share": 0.3055,
+        "share": 0.3026,
         "row_count": 31,
         "top_vendors": [
           {
@@ -314,7 +314,7 @@
         "key": "pension",
         "label": "Pension assessment (PERAC)",
         "amount": 5843360.0,
-        "share": 0.2163,
+        "share": 0.2142,
         "row_count": 1,
         "top_vendors": [
           {
@@ -327,7 +327,7 @@
         "key": "cherry_sheet",
         "label": "State assessments (Cherry Sheet)",
         "amount": 1680859.13,
-        "share": 0.0622,
+        "share": 0.0616,
         "row_count": 42,
         "top_vendors": [
           {
@@ -339,13 +339,13 @@
       {
         "key": "admin_contracts",
         "label": "Town Administrator multi-year contracts",
-        "amount": 987442.95,
-        "share": 0.0365,
-        "row_count": 73,
+        "amount": 1252684.48,
+        "share": 0.0459,
+        "row_count": 82,
         "top_vendors": [
           {
             "name": "REPUBLIC SERVICES INC",
-            "amount": 279860.42
+            "amount": 539017.28
           },
           {
             "name": "TYLER TECHNOLOGIES INC",
@@ -357,7 +357,7 @@
           },
           {
             "name": "VOYA HOLDINGS INC",
-            "amount": 177891.92
+            "amount": 183976.59
           },
           {
             "name": "MEAD TALERMAN & COSTA LLC",
@@ -377,7 +377,7 @@
         "key": "other_recurring",
         "label": "Other recurring (refunds, commodities, transfers)",
         "amount": 2273067.07,
-        "share": 0.0841,
+        "share": 0.0833,
         "row_count": 2135,
         "top_vendors": [
           {
