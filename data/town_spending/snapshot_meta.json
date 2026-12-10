@@ -1,9 +1,9 @@
 {
-  "snapshot_date": "2026-12-04",
+  "snapshot_date": "2026-12-10",
   "fiscal_year": 2027,
   "department_row_count": 9,
   "vendor_row_count": 1688,
-  "department_total_usd": 54394663.06,
-  "vendor_total_usd": 54394663.06,
+  "department_total_usd": 54666454.4,
+  "vendor_total_usd": 54666454.4,
   "source_url": "https://townofmarblehead-ma-oe.spending.socrata.com/"
 }
