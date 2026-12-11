@@ -226,9 +226,9 @@
       {
         "name": "WASTE COLLECTION",
         "revised": 1846337.0,
-        "actual": 677628.68,
-        "delta": -1168708.32,
-        "pct": 36.7
+        "actual": 701775.36,
+        "delta": -1144561.64,
+        "pct": 38.01
       },
       {
         "name": "HARBOR",
@@ -247,9 +247,9 @@
       {
         "name": "CURBSIDE COLLECTION",
         "revised": 2186516.0,
-        "actual": 185766.98,
-        "delta": -2000749.02,
-        "pct": 8.5
+        "actual": 420777.16,
+        "delta": -1765738.84,
+        "pct": 19.24
       },
       {
         "name": "PUBLIC WORKS",
@@ -324,32 +324,32 @@
       {
         "name": "DISTRICTWIDE",
         "revised": 12884420.6,
-        "actual": 4143451.67,
-        "delta": -8740968.93,
-        "pct": 32.16
+        "actual": 4128912.67,
+        "delta": -8755507.93,
+        "pct": 32.05
       },
       {
         "name": "OTHER GOVERNMENTAL",
         "revised": 24072393.0,
-        "actual": 14145706.19,
-        "delta": -9926686.81,
-        "pct": 58.76
+        "actual": 14146318.19,
+        "delta": -9926074.81,
+        "pct": 58.77
       }
     ],
     "all_departments": [
       {
         "name": "OTHER GOVERNMENTAL",
         "revised": 24072393.0,
-        "actual": 14145706.19,
-        "delta": -9926686.81,
-        "pct": 58.76
+        "actual": 14146318.19,
+        "delta": -9926074.81,
+        "pct": 58.77
       },
       {
         "name": "DISTRICTWIDE",
         "revised": 12884420.6,
-        "actual": 4143451.67,
-        "delta": -8740968.93,
-        "pct": 32.16
+        "actual": 4128912.67,
+        "delta": -8755507.93,
+        "pct": 32.05
       },
       {
         "name": "HIGH SCHOOL",
@@ -438,9 +438,9 @@
       {
         "name": "CURBSIDE COLLECTION",
         "revised": 2186516.0,
-        "actual": 185766.98,
-        "delta": -2000749.02,
-        "pct": 8.5
+        "actual": 420777.16,
+        "delta": -1765738.84,
+        "pct": 19.24
       },
       {
         "name": "FINANCE",
@@ -452,9 +452,9 @@
       {
         "name": "WASTE COLLECTION",
         "revised": 1846337.0,
-        "actual": 677628.68,
-        "delta": -1168708.32,
-        "pct": 36.7
+        "actual": 701775.36,
+        "delta": -1144561.64,
+        "pct": 38.01
       },
       {
         "name": "HARBOR",
