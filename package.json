@@ -18,7 +18,7 @@
     "test:local": "node scripts/test-local.mjs"
   },
   "dependencies": {
-    "@anthropic-ai/sdk": "^0.91.1",
+    "@anthropic-ai/sdk": "^1.17.0",
     "csv-parse": "^7.0.3",
     "csv-stringify": "^6.9.0",
     "p-limit": "^7.3.3",
