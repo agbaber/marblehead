@@ -1,20 +1,20 @@
 {
-  "as_of": "2026-12-11",
+  "as_of": "2026-12-12",
   "fiscal_year": "FY27",
   "checkbook_period_end": "2026-12-01",
   "source": "data/operating_budget_FY27.csv (Town of Marblehead Open Budget portal, /api/operating_budget.csv)",
   "generated_by": "scripts/build_budget_actual.py",
   "totals": {
     "all_funds_revised_budget": 138746602.26,
-    "all_funds_actual": 78331811.15,
+    "all_funds_actual": 78830211.53,
     "budgeted_annual": {
       "revised_budget": 127204296.0,
-      "actual": 64976842.57,
+      "actual": 65464228.43,
       "original_budget": 130510456.0
     },
     "other_funds": {
       "revised_budget": 11542306.26,
-      "actual": 13354968.58,
+      "actual": 13365983.1,
       "original_budget": 2400000.0
     }
   },
@@ -22,49 +22,49 @@
     {
       "name": "GENERAL FUND - TOWN",
       "revised_budget": 69474315.0,
-      "actual": 35158648.5,
+      "actual": 35243918.38,
       "original_budget": 69331077.0,
-      "encumbrance": 14221113.87
+      "encumbrance": 14175706.04
     },
     {
       "name": "GENERAL FUND - SCHOOL",
       "revised_budget": 47620287.0,
-      "actual": 14237351.24,
+      "actual": 14240437.87,
       "original_budget": 47620287.0,
-      "encumbrance": 29990535.7
+      "encumbrance": 30211842.36
     },
     {
       "name": "WATER ENTERPRISE OPERATING",
       "revised_budget": 4465301.0,
-      "actual": 5056261.47,
+      "actual": 5058862.39,
       "original_budget": 6865301.0,
       "encumbrance": 2911306.22
     },
     {
       "name": "SEWER ENTERPRISE OPERATING",
       "revised_budget": 2699291.0,
-      "actual": 2018102.8,
+      "actual": 2021407.94,
       "original_budget": 4799291.0,
       "encumbrance": 1768049.32
     },
     {
       "name": "HARBOR ENTERPRISE OPERATING",
       "revised_budget": 1669500.0,
-      "actual": 498992.36,
+      "actual": 499157.0,
       "original_budget": 1669500.0,
       "encumbrance": 408006.07
     },
     {
       "name": "GENERAL FUND - TAX ARTICLES",
       "revised_budget": 1275602.0,
-      "actual": 715707.56,
+      "actual": 1091934.56,
       "original_budget": 225000.0,
       "encumbrance": -27855.32
     },
     {
       "name": "ELECTRIC ENTERPRISE",
       "revised_budget": 0.0,
-      "actual": 7291778.64,
+      "actual": 7308510.29,
       "original_budget": 0.0,
       "encumbrance": 1284527.41
     }
@@ -80,9 +80,9 @@
     {
       "name": "DISTRICTWIDE",
       "revised_budget": 12884420.6,
-      "actual": 4128912.67,
+      "actual": 4131999.3,
       "original_budget": 13090519.6,
-      "encumbrance": 6732763.67
+      "encumbrance": 6954070.33
     },
     {
       "name": "HIGH SCHOOL",
@@ -108,7 +108,7 @@
     {
       "name": "FIRE",
       "revised_budget": 6471909.0,
-      "actual": 2819898.65,
+      "actual": 2822126.45,
       "original_budget": 6312967.0,
       "encumbrance": 2623655.46
     },
@@ -122,7 +122,7 @@
     {
       "name": "POLICE",
       "revised_budget": 5460658.0,
-      "actual": 2355296.54,
+      "actual": 2357906.25,
       "original_budget": 5415360.0,
       "encumbrance": 2317085.37
     },
@@ -136,7 +136,7 @@
     {
       "name": "WATER",
       "revised_budget": 4465301.0,
-      "actual": 5056261.47,
+      "actual": 5058862.39,
       "original_budget": 6865301.0,
       "encumbrance": 2911306.22
     },
@@ -150,7 +150,7 @@
     {
       "name": "PUBLIC WORKS",
       "revised_budget": 3193686.0,
-      "actual": 1012123.32,
+      "actual": 1022277.5,
       "original_budget": 3063365.0,
       "encumbrance": 1147679.27
     },
@@ -164,7 +164,7 @@
     {
       "name": "SEWER",
       "revised_budget": 2699291.0,
-      "actual": 2018102.8,
+      "actual": 2021407.94,
       "original_budget": 4799291.0,
       "encumbrance": 1768049.32
     },
@@ -178,49 +178,49 @@
     {
       "name": "FINANCE",
       "revised_budget": 2125453.0,
-      "actual": 952926.99,
+      "actual": 986619.76,
       "original_budget": 2125453.0,
-      "encumbrance": 612307.31
+      "encumbrance": 595643.65
     },
     {
       "name": "WASTE COLLECTION",
       "revised_budget": 1846337.0,
-      "actual": 701775.36,
+      "actual": 703620.33,
       "original_budget": 1790344.0,
       "encumbrance": 640865.08
     },
     {
       "name": "HARBOR",
       "revised_budget": 1669500.0,
-      "actual": 498992.36,
+      "actual": 499157.0,
       "original_budget": 1669500.0,
       "encumbrance": 408006.07
     },
     {
       "name": "ABBOT LIBRARY",
       "revised_budget": 1595790.0,
-      "actual": 635706.09,
+      "actual": 635874.83,
       "original_budget": 1595790.0,
       "encumbrance": 706123.32
     },
     {
       "name": "PARKS & RECREATION",
       "revised_budget": 1109588.0,
-      "actual": 407718.37,
+      "actual": 409127.17,
       "original_budget": 1088429.0,
       "encumbrance": 461815.93
     },
     {
       "name": "CAPITAL ADMINISTRATION",
       "revised_budget": 1000000.0,
-      "actual": 364924.98,
+      "actual": 393669.15,
       "original_budget": 1000000.0,
-      "encumbrance": 606753.37
+      "encumbrance": 578009.2
     },
     {
       "name": "EDUCATION",
       "revised_budget": 793127.0,
-      "actual": 245099.0,
+      "actual": 620059.0,
       "original_budget": 11000.0,
       "encumbrance": -49222.5
     },
@@ -241,21 +241,21 @@
     {
       "name": "PUBLIC BUILDINGS",
       "revised_budget": 701225.0,
-      "actual": 245495.19,
+      "actual": 246307.93,
       "original_budget": 701225.0,
       "encumbrance": 292296.16
     },
     {
       "name": "BUILDING INSPECTION",
       "revised_budget": 676519.0,
-      "actual": 297079.41,
+      "actual": 297148.6,
       "original_budget": 676519.0,
       "encumbrance": 626461.64
     },
     {
       "name": "COMMUNITY DEVELOP AND PLANNING",
       "revised_budget": 581657.0,
-      "actual": 142557.06,
+      "actual": 143297.06,
       "original_budget": 581657.0,
       "encumbrance": 189252.64
     },
@@ -269,7 +269,7 @@
     {
       "name": "CEMETERY",
       "revised_budget": 468931.0,
-      "actual": 238655.54,
+      "actual": 238741.78,
       "original_budget": 468931.0,
       "encumbrance": 249604.87
     },
@@ -283,7 +283,7 @@
     {
       "name": "ASSESSORS",
       "revised_budget": 388003.0,
-      "actual": 184930.49,
+      "actual": 188908.06,
       "original_budget": 388003.0,
       "encumbrance": 143496.84
     },
@@ -388,7 +388,7 @@
     {
       "name": "LIGHT",
       "revised_budget": 0.0,
-      "actual": 7291778.64,
+      "actual": 7308510.29,
       "original_budget": 0.0,
       "encumbrance": 1284527.41
     },
@@ -411,16 +411,16 @@
     {
       "name": "OTHER EXPENSE",
       "revised_budget": 39091074.0,
-      "actual": 25304568.66,
+      "actual": 25305288.16,
       "original_budget": 39082074.0,
-      "encumbrance": 38396.62
+      "encumbrance": 38481.74
     },
     {
       "name": "CONTRACTED SERVICES",
       "revised_budget": 15114162.0,
-      "actual": 8711369.73,
+      "actual": 9144827.14,
       "original_budget": 14336656.0,
-      "encumbrance": 7821526.61
+      "encumbrance": 8026235.08
     },
     {
       "name": "GOVERNMENTAL",
@@ -439,16 +439,16 @@
     {
       "name": "SUPPLIES AND MATL",
       "revised_budget": 2461324.0,
-      "actual": 969897.77,
+      "actual": 993095.55,
       "original_budget": 2458724.0,
-      "encumbrance": 491101.34
+      "encumbrance": 490950.75
     },
     {
       "name": "CAPITAL",
       "revised_budget": 1957576.0,
-      "actual": 1064653.39,
+      "actual": 1094664.56,
       "original_budget": 1656894.0,
-      "encumbrance": 602978.99
+      "encumbrance": 574234.82
     },
     {
       "name": "CLERICAL SALARIES",
@@ -476,9 +476,9 @@
     {
       "name": "UNDEFINED",
       "revised_budget": 47615287.0,
-      "actual": 14237351.24,
+      "actual": 14240437.87,
       "original_budget": 47615287.0,
-      "encumbrance": 29988714.2
+      "encumbrance": 30210020.86
     },
     {
       "name": "SALARIES",
@@ -490,9 +490,9 @@
     {
       "name": "EXPENSES",
       "revised_budget": 20339169.0,
-      "actual": 20622482.89,
+      "actual": 20701810.95,
       "original_budget": 24880169.0,
-      "encumbrance": 4016757.87
+      "encumbrance": 4000094.21
     },
     {
       "name": "GROUP INSURANCE",
@@ -525,9 +525,9 @@
     {
       "name": "CAPITAL RECURRING",
       "revised_budget": 1000000.0,
-      "actual": 364924.98,
+      "actual": 393669.15,
       "original_budget": 1000000.0,
-      "encumbrance": 606753.37
+      "encumbrance": 578009.2
     },
     {
       "name": "OTHER INSURANCE",
@@ -539,7 +539,7 @@
     {
       "name": "ART 26 2022 ESSEX NS AGGIE & T",
       "revised_budget": 749920.0,
-      "actual": 187480.0,
+      "actual": 562440.0,
       "original_budget": 0.0,
       "encumbrance": 0.0
     },
@@ -700,7 +700,7 @@
     {
       "name": "ART 9 2023 PURCH OF EQUIPMENT",
       "revised_budget": 0.0,
-      "actual": 0.0,
+      "actual": 1267.0,
       "original_budget": 0.0,
       "encumbrance": 0.0
     },
@@ -1122,7 +1122,7 @@
     {
       "name": "ELECTRICITY",
       "revised_budget": 1362938.0,
-      "actual": 4120891.36,
+      "actual": 4122332.21,
       "original_budget": 1362938.0,
       "encumbrance": 780546.75
     },
@@ -1145,14 +1145,14 @@
       "revised_budget": 1279100.0,
       "actual": 141852.28,
       "original_budget": 867690.0,
-      "encumbrance": 1032993.72
+      "encumbrance": 1113460.28
     },
     {
       "name": "R&M BUILDING AND GROUNDS",
       "revised_budget": 1244679.0,
-      "actual": 455550.12,
+      "actual": 457216.95,
       "original_budget": 1236179.0,
-      "encumbrance": 200257.91
+      "encumbrance": 209481.72
     },
     {
       "name": "INSURANCE PREMIUMS",
@@ -1185,9 +1185,9 @@
     {
       "name": "CAPITAL EXPENDITURE",
       "revised_budget": 1000000.0,
-      "actual": 364924.98,
+      "actual": 393669.15,
       "original_budget": 1000000.0,
-      "encumbrance": 606753.37
+      "encumbrance": 578009.2
     },
     {
       "name": "SENIOR CLERK",
@@ -1227,7 +1227,7 @@
     {
       "name": "TUITION-REGIONAL DISTRICTS",
       "revised_budget": 749920.0,
-      "actual": 187480.0,
+      "actual": 562440.0,
       "original_budget": 0.0,
       "encumbrance": 0.0
     },
@@ -1241,14 +1241,14 @@
     {
       "name": "INFORMATION TECHNOLOGY",
       "revised_budget": 673410.0,
-      "actual": 301436.88,
+      "actual": 322189.88,
       "original_budget": 663285.0,
-      "encumbrance": 143728.65
+      "encumbrance": 127545.65
     },
     {
       "name": "GAS USED FOR HEAT",
       "revised_budget": 653928.0,
-      "actual": 41317.98,
+      "actual": 46210.85,
       "original_budget": 653928.0,
       "encumbrance": 596255.67
     },
@@ -1264,7 +1264,7 @@
       "revised_budget": 621407.0,
       "actual": 123794.36,
       "original_budget": 876116.0,
-      "encumbrance": 450477.49
+      "encumbrance": 581718.44
     },
     {
       "name": "EDUCATIONAL SUPPLIES",
@@ -1276,7 +1276,7 @@
     {
       "name": "OTHER PROF & TECHNICAL",
       "revised_budget": 589237.0,
-      "actual": 630843.64,
+      "actual": 655224.07,
       "original_budget": 574322.0,
       "encumbrance": 71887.1
     },
@@ -1388,7 +1388,7 @@
     {
       "name": "COMPUTER RENTAL/LEASE",
       "revised_budget": 335960.0,
-      "actual": 259823.28,
+      "actual": 263060.86,
       "original_budget": 335960.0,
       "encumbrance": 5933.26
     },
@@ -1458,9 +1458,9 @@
     {
       "name": "R&M MOTOR VEHICLES",
       "revised_budget": 271180.0,
-      "actual": 183454.09,
+      "actual": 183521.9,
       "original_budget": 271180.0,
-      "encumbrance": 75425.69
+      "encumbrance": 75715.91
     },
     {
       "name": "MECHANIC PIPEFITTER",
@@ -1556,7 +1556,7 @@
     {
       "name": "GASOLINE UNLEADED",
       "revised_budget": 196727.0,
-      "actual": 61451.07,
+      "actual": 70648.13,
       "original_budget": 196727.0,
       "encumbrance": 552.39
     },
@@ -1605,7 +1605,7 @@
     {
       "name": "ELECT PWR-PUMPING STATIONS",
       "revised_budget": 160500.0,
-      "actual": 33892.5,
+      "actual": 34464.29,
       "original_budget": 160500.0,
       "encumbrance": 72793.32
     },
@@ -1696,7 +1696,7 @@
     {
       "name": "DIESEL FUEL",
       "revised_budget": 125832.0,
-      "actual": 67098.54,
+      "actual": 75720.14,
       "original_budget": 125832.0,
       "encumbrance": 536.9
     },
@@ -1717,7 +1717,7 @@
     {
       "name": "TELEPHONE",
       "revised_budget": 123148.0,
-      "actual": 28445.88,
+      "actual": 28948.08,
       "original_budget": 122188.0,
       "encumbrance": 37057.47
     },
@@ -1990,7 +1990,7 @@
     {
       "name": "OTHER MISC EXPENSE",
       "revised_budget": 70302.0,
-      "actual": 194528.56,
+      "actual": 195248.06,
       "original_budget": 70302.0,
       "encumbrance": -18411.49
     },
@@ -2067,7 +2067,7 @@
     {
       "name": "UNIFORMS/PROTECTIVE CLOTHING",
       "revised_budget": 67545.0,
-      "actual": 31997.68,
+      "actual": 35758.42,
       "original_budget": 67545.0,
       "encumbrance": 6192.94
     },
@@ -2167,7 +2167,7 @@
       "revised_budget": 59151.0,
       "actual": 7149.77,
       "original_budget": 59151.0,
-      "encumbrance": 3005.94
+      "encumbrance": 3091.06
     },
     {
       "name": "ATHLETICS OFFICIALS SALARIES",
@@ -2207,9 +2207,9 @@
     {
       "name": "MISC OFFICE SUPPLIES",
       "revised_budget": 56240.0,
-      "actual": 61349.2,
+      "actual": 62916.11,
       "original_budget": 56240.0,
-      "encumbrance": 14611.43
+      "encumbrance": 14460.84
     },
     {
       "name": "LIBRARY TECH SVCS ASSISTANT",
@@ -2326,7 +2326,7 @@
     {
       "name": "MISC BLDG R&M SUPPLIES",
       "revised_budget": 41290.0,
-      "actual": 4999.38,
+      "actual": 5050.85,
       "original_budget": 41290.0,
       "encumbrance": 3371.94
     },
@@ -2368,9 +2368,9 @@
     {
       "name": "CELLULAR PHONES",
       "revised_budget": 33109.0,
-      "actual": 11972.65,
+      "actual": 12055.32,
       "original_budget": 33109.0,
-      "encumbrance": 13400.23
+      "encumbrance": 13317.56
     },
     {
       "name": "MECHANIC PIPEFITTER II",
@@ -2459,7 +2459,7 @@
     {
       "name": "R&M OFFICE EQUIPMENT",
       "revised_budget": 24450.0,
-      "actual": 3186.83,
+      "actual": 3560.83,
       "original_budget": 24450.0,
       "encumbrance": 2233.57
     },
@@ -2522,7 +2522,7 @@
     {
       "name": "EQUIPMENT (REPLACEMENT)",
       "revised_budget": 21894.0,
-      "actual": 11057.0,
+      "actual": 12324.0,
       "original_budget": 21894.0,
       "encumbrance": 64.98
     },
@@ -2592,9 +2592,9 @@
     {
       "name": "INTERNET ACCESS",
       "revised_budget": 17888.0,
-      "actual": 14413.39,
+      "actual": 14940.77,
       "original_budget": 17888.0,
-      "encumbrance": 6757.44
+      "encumbrance": 6510.04
     },
     {
       "name": "STREET SWEEPER SUPPLIES",
