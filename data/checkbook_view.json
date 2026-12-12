@@ -3,10 +3,10 @@
   "snapshot": {
     "date": "2026-12-09",
     "fiscal_year": "FY27",
-    "row_count": 6926,
-    "total_paid": 54418354.85,
-    "interfund_total": 502825.14,
-    "external_paid": 53915529.71,
+    "row_count": 7043,
+    "total_paid": 54948479.61,
+    "interfund_total": 504614.69,
+    "external_paid": 54443864.92,
     "first_payment": "2026-07-01",
     "last_payment": "2026-12-09",
     "source_file": "checkbook_FY27_2026-12-09.csv"
@@ -16,7 +16,7 @@
       "key": "ballot",
       "label": "Voted by you, at the ballot",
       "amount": 5779739.5,
-      "share": 0.1062,
+      "share": 0.1052,
       "fund_count": 4,
       "top_funds": [
         {
@@ -44,48 +44,48 @@
     {
       "key": "town_meeting",
       "label": "Ratified at Town Meeting",
-      "amount": 30706080.04,
-      "share": 0.5643,
+      "amount": 31170663.55,
+      "share": 0.5673,
       "fund_count": 3,
       "top_funds": [
         {
           "name": "GENERAL FUND - TOWN",
-          "amount": 27282893.42,
-          "row_count": 2953
+          "amount": 27368163.3,
+          "row_count": 3004
         },
         {
           "name": "GENERAL FUND - SCHOOL",
-          "amount": 2707989.24,
-          "row_count": 1416
+          "amount": 2711075.87,
+          "row_count": 1421
         },
         {
           "name": "GENERAL FUND - TAX ARTICLES",
-          "amount": 715197.38,
-          "row_count": 72
+          "amount": 1091424.38,
+          "row_count": 74
         }
       ]
     },
     {
       "key": "ratepayer",
       "label": "Paid by ratepayers, not your tax bill",
-      "amount": 15475183.01,
-      "share": 0.2844,
+      "amount": 15531968.01,
+      "share": 0.2827,
       "fund_count": 8,
       "top_funds": [
         {
           "name": "ELECTRIC ENTERPRISE",
-          "amount": 8947862.52,
-          "row_count": 724
+          "amount": 8998576.82,
+          "row_count": 756
         },
         {
           "name": "WATER ENTERPRISE OPERATING",
-          "amount": 2192240.47,
-          "row_count": 199
+          "amount": 2194841.39,
+          "row_count": 206
         },
         {
           "name": "SEWER ENTERPRISE OPERATING",
-          "amount": 1526668.38,
-          "row_count": 414
+          "amount": 1529973.52,
+          "row_count": 422
         },
         {
           "name": "SEWER CAPITAL ARTICLES",
@@ -104,8 +104,8 @@
         },
         {
           "name": "HARBOR ENTERPRISE OPERATING",
-          "amount": 258660.89,
-          "row_count": 145
+          "amount": 258825.53,
+          "row_count": 148
         },
         {
           "name": "A36 2019 MWRA LOAN",
@@ -117,8 +117,8 @@
     {
       "key": "state_fed",
       "label": "State & federal restricted grants",
-      "amount": 1311556.8,
-      "share": 0.0241,
+      "amount": 1319418.88,
+      "share": 0.024,
       "fund_count": 20,
       "top_funds": [
         {
@@ -143,8 +143,8 @@
         },
         {
           "name": "COVID 19 ARPA (FED)",
-          "amount": 121797.13,
-          "row_count": 18
+          "amount": 129659.21,
+          "row_count": 21
         },
         {
           "name": "SPED IDEA 94-142 (240)",
@@ -200,8 +200,8 @@
     {
       "key": "other",
       "label": "Trusts, donations, and small fundraising funds",
-      "amount": 631938.7,
-      "share": 0.0116,
+      "amount": 632832.87,
+      "share": 0.0115,
       "fund_count": 43,
       "top_funds": [
         {
@@ -248,19 +248,19 @@
     }
   ],
   "gf_town_carveout": {
-    "total": 27282893.42,
+    "total": 27368163.3,
     "fixed_total": 23757141.87,
-    "fixed_share": 0.8708,
+    "fixed_share": 0.8681,
     "admin_contracts_total": 1252684.48,
-    "admin_contracts_share": 0.0459,
-    "other_recurring_total": 2273067.07,
-    "other_recurring_share": 0.0833,
+    "admin_contracts_share": 0.0458,
+    "other_recurring_total": 2358336.95,
+    "other_recurring_share": 0.0862,
     "segments": [
       {
         "key": "gic_insurance",
         "label": "GIC + insurance",
         "amount": 7978447.5,
-        "share": 0.2924,
+        "share": 0.2915,
         "row_count": 662,
         "top_vendors": [
           {
@@ -301,7 +301,7 @@
         "key": "debt_us_bank",
         "label": "Bond debt service (U.S. Bank)",
         "amount": 8254475.24,
-        "share": 0.3026,
+        "share": 0.3016,
         "row_count": 31,
         "top_vendors": [
           {
@@ -314,7 +314,7 @@
         "key": "pension",
         "label": "Pension assessment (PERAC)",
         "amount": 5843360.0,
-        "share": 0.2142,
+        "share": 0.2135,
         "row_count": 1,
         "top_vendors": [
           {
@@ -327,7 +327,7 @@
         "key": "cherry_sheet",
         "label": "State assessments (Cherry Sheet)",
         "amount": 1680859.13,
-        "share": 0.0616,
+        "share": 0.0614,
         "row_count": 42,
         "top_vendors": [
           {
@@ -340,7 +340,7 @@
         "key": "admin_contracts",
         "label": "Town Administrator multi-year contracts",
         "amount": 1252684.48,
-        "share": 0.0459,
+        "share": 0.0458,
         "row_count": 82,
         "top_vendors": [
           {
@@ -376,21 +376,21 @@
       {
         "key": "other_recurring",
         "label": "Other recurring (refunds, commodities, transfers)",
-        "amount": 2273067.07,
-        "share": 0.0833,
-        "row_count": 2135,
+        "amount": 2358336.95,
+        "share": 0.0862,
+        "row_count": 2186,
         "top_vendors": [
           {
             "name": "CAMPBELL CONSTRUCTION GROUP, LLC",
             "amount": 284804.59
           },
           {
-            "name": "DENNIS K BURKE INC",
-            "amount": 79092.51
+            "name": "KASCADE LLC",
+            "amount": 91964.1
           },
           {
-            "name": "KASCADE LLC",
-            "amount": 78059.1
+            "name": "DENNIS K BURKE INC",
+            "amount": 89316.86
           },
           {
             "name": "ROSELLI & CLARK PTR",

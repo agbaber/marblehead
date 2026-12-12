@@ -696,8 +696,8 @@
     },
     {
       "month": "2026-12",
-      "amount": 1151763.68,
-      "count": 710
+      "amount": 1681888.44,
+      "count": 827
     }
   ],
   "drill": {
@@ -1383,8 +1383,8 @@
         "top_vendors": [
           {
             "name": "DENNIS K BURKE INC",
-            "amount": 3199.83,
-            "count": 7
+            "amount": 3841.68,
+            "count": 9
           },
           {
             "name": "JEFFREY CHELGREN",
@@ -1407,6 +1407,11 @@
             "month": "2026-11",
             "amount": 860.65,
             "count": 2
+          },
+          {
+            "month": "2026-12",
+            "amount": 641.85,
+            "count": 2
           }
         ]
       },
@@ -1419,8 +1424,8 @@
           },
           {
             "name": "TYLER TECHNOLOGIES INC",
-            "amount": 29553.16,
-            "count": 8
+            "amount": 37194.74,
+            "count": 10
           },
           {
             "name": "RAFFAELE CONSTRUCTION",
@@ -1444,8 +1449,8 @@
           },
           {
             "name": "CLIFTON LARSON ALLEN LLP",
-            "amount": 1058.4,
-            "count": 2
+            "amount": 1278.9,
+            "count": 3
           }
         ],
         "monthly": [
@@ -1467,6 +1472,11 @@
           {
             "month": "2026-11",
             "amount": 11486.09,
+            "count": 3
+          },
+          {
+            "month": "2026-12",
+            "amount": 7862.08,
             "count": 3
           }
         ]
@@ -1496,8 +1506,8 @@
         "top_vendors": [
           {
             "name": "DENNIS K BURKE INC",
-            "amount": 1833.06,
-            "count": 9
+            "amount": 2069.91,
+            "count": 12
           }
         ],
         "monthly": [
@@ -1515,6 +1525,11 @@
             "month": "2026-11",
             "amount": 331.77,
             "count": 2
+          },
+          {
+            "month": "2026-12",
+            "amount": 236.85,
+            "count": 3
           }
         ]
       },
@@ -1628,14 +1643,19 @@
             "count": 20
           },
           {
+            "name": "NATIONAL GRID",
+            "amount": 72566.9,
+            "count": 11
+          },
+          {
             "name": "NORTHERN DATA SYSTEMS INC",
             "amount": 72452.05,
             "count": 9
           },
           {
-            "name": "NATIONAL GRID",
-            "amount": 71590.44,
-            "count": 10
+            "name": "ARTHUR J HURLEY CO INC",
+            "amount": 64039.58,
+            "count": 3
           },
           {
             "name": "JAMES R ROSENCRANTZ & SON INC",
@@ -1645,11 +1665,6 @@
           {
             "name": "SCHWEITZER ENGINEERING LABORATORIES INC",
             "amount": 49224.0,
-            "count": 2
-          },
-          {
-            "name": "ARTHUR J HURLEY CO INC",
-            "amount": 41656.93,
             "count": 2
           }
         ],
@@ -1681,8 +1696,8 @@
           },
           {
             "month": "2026-12",
-            "amount": 54757.25,
-            "count": 46
+            "amount": 105471.55,
+            "count": 78
           }
         ]
       },
@@ -1879,6 +1894,11 @@
             "month": "2026-11",
             "amount": 575058.35,
             "count": 266
+          },
+          {
+            "month": "2026-12",
+            "amount": 3086.63,
+            "count": 5
           }
         ]
       },
@@ -1886,8 +1906,8 @@
         "top_vendors": [
           {
             "name": "ESSEX NS AGRIC & TECHN SCHOOL DISTR",
-            "amount": 187480.0,
-            "count": 1
+            "amount": 562440.0,
+            "count": 2
           },
           {
             "name": "CN FINANCING INC",
@@ -1970,6 +1990,11 @@
             "month": "2026-11",
             "amount": 56184.57,
             "count": 13
+          },
+          {
+            "month": "2026-12",
+            "amount": 376227.0,
+            "count": 2
           }
         ]
       },
@@ -2022,18 +2047,18 @@
           },
           {
             "name": "TOWN OF MARBLEHEAD",
-            "amount": 92402.56,
-            "count": 120
+            "amount": 93620.32,
+            "count": 121
           },
           {
-            "name": "MEAD TALERMAN & COSTA LLC",
-            "amount": 82259.63,
-            "count": 31
+            "name": "KASCADE LLC",
+            "amount": 91964.1,
+            "count": 11
           },
           {
             "name": "DENNIS K BURKE INC",
-            "amount": 79092.51,
-            "count": 78
+            "amount": 89316.86,
+            "count": 97
           }
         ],
         "monthly": [
@@ -2064,8 +2089,8 @@
           },
           {
             "month": "2026-12",
-            "amount": 1002805.88,
-            "count": 623
+            "amount": 1088075.76,
+            "count": 674
           }
         ]
       },
@@ -2259,8 +2284,8 @@
           },
           {
             "month": "2026-12",
-            "amount": 9825.6,
-            "count": 8
+            "amount": 9990.24,
+            "count": 11
           }
         ]
       },
@@ -2760,8 +2785,8 @@
           },
           {
             "name": "SPRAGUE ENERGY CORP",
-            "amount": 19.02,
-            "count": 4
+            "amount": 34.49,
+            "count": 5
           }
         ],
         "monthly": [
@@ -2784,6 +2809,11 @@
             "month": "2026-11",
             "amount": 505.85,
             "count": 7
+          },
+          {
+            "month": "2026-12",
+            "amount": 15.47,
+            "count": 1
           }
         ]
       },
@@ -3381,8 +3411,8 @@
           },
           {
             "name": "TOWN OF MARBLEHEAD",
-            "amount": 25417.22,
-            "count": 129
+            "amount": 25672.31,
+            "count": 130
           },
           {
             "name": "MIIA HEALTH BENEFITS TRUST",
@@ -3395,6 +3425,11 @@
             "count": 21
           },
           {
+            "name": "DENNIS K BURKE INC",
+            "amount": 8690.18,
+            "count": 18
+          },
+          {
             "name": "SOUTHWORTH-MILTON INC",
             "amount": 8221.54,
             "count": 9
@@ -3403,11 +3438,6 @@
             "name": "HALEY WARD, INC",
             "amount": 8019.52,
             "count": 10
-          },
-          {
-            "name": "DENNIS K BURKE INC",
-            "amount": 6499.49,
-            "count": 14
           },
           {
             "name": "TNC INDUSTRIES INC",
@@ -3453,8 +3483,8 @@
           },
           {
             "month": "2026-12",
-            "amount": 15454.85,
-            "count": 14
+            "amount": 18759.99,
+            "count": 22
           }
         ]
       },
@@ -3877,13 +3907,13 @@
           },
           {
             "name": "DENNIS K BURKE INC",
-            "amount": 7075.56,
-            "count": 14
+            "amount": 8801.68,
+            "count": 18
           },
           {
             "name": "TOWN OF MARBLEHEAD",
-            "amount": 5767.63,
-            "count": 20
+            "amount": 6084.33,
+            "count": 21
           },
           {
             "name": "ENVIRONMENTAL SYSTEMS RESEARCH INST",
@@ -3896,14 +3926,14 @@
             "count": 10
           },
           {
+            "name": "NATIONAL GRID COMPANY",
+            "amount": 3329.49,
+            "count": 9
+          },
+          {
             "name": "CYVL, INC.",
             "amount": 3300.0,
             "count": 1
-          },
-          {
-            "name": "NATIONAL GRID COMPANY",
-            "amount": 2943.85,
-            "count": 8
           }
         ],
         "monthly": [
@@ -3934,8 +3964,8 @@
           },
           {
             "month": "2026-12",
-            "amount": 13510.2,
-            "count": 11
+            "amount": 16111.12,
+            "count": 18
           }
         ]
       },
