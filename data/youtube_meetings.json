@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-06T19:04:33.590Z",
+  "last_updated": "2026-12-12T03:58:52.819Z",
   "channel_url": "https://www.youtube.com/channel/UC3mmZuBmhKUJsXeWbqwFQJQ",
-  "total_videos": 276,
+  "total_videos": 278,
   "meetings": [
     {
       "youtube_id": "gYE7TlHvW9o",
@@ -2589,6 +2589,16 @@
       "youtube_id": "8kSM41wzPfY",
       "raw_title": "Question 2 Forum   5-24-22",
       "reason": "not a board meeting"
+    },
+    {
+      "youtube_id": "8E6qTY8v8wQ",
+      "raw_title": "Policy Subcommittee",
+      "reason": "no date in title; upload_date fetch failed"
+    },
+    {
+      "youtube_id": "UUDudVU6ImA",
+      "raw_title": "Marblehead School Committee Budget Subcommittee",
+      "reason": "no date in title; upload_date fetch failed"
     },
     {
       "youtube_id": "GtRgwsT-KxE",

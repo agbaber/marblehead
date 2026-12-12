@@ -1,8 +1,16 @@
 {
-  "last_updated": "2026-12-06T19:04:12.253Z",
+  "last_updated": "2026-12-12T03:58:31.522Z",
   "channel_url": "https://vimeo.com/marbleheadtv",
-  "total_videos": 2991,
+  "total_videos": 3005,
   "meetings": [
+    {
+      "vimeo_id": "1254275208",
+      "title": "Marblehead Select Board Meeting: 12-9-26",
+      "board_slug": "select-board",
+      "board_display": "Select Board",
+      "date": "2026-12-09",
+      "raw_title": "Marblehead Select Board Meeting: 12-9-26"
+    },
     {
       "vimeo_id": "1252427983",
       "title": "Marblehead Select Board Meeting: 12-2-26",
