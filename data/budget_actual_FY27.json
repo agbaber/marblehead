@@ -1,11 +1,11 @@
 {
-  "as_of": "2026-12-12",
+  "as_of": "2026-12-13",
   "fiscal_year": "FY27",
   "checkbook_period_end": "2026-12-01",
   "source": "data/operating_budget_FY27.csv (Town of Marblehead Open Budget portal, /api/operating_budget.csv)",
   "generated_by": "scripts/build_budget_actual.py",
   "totals": {
-    "all_funds_revised_budget": 138746602.26,
+    "all_funds_revised_budget": 138747586.19,
     "all_funds_actual": 78830211.53,
     "budgeted_annual": {
       "revised_budget": 127204296.0,
@@ -13,7 +13,7 @@
       "original_budget": 130510456.0
     },
     "other_funds": {
-      "revised_budget": 11542306.26,
+      "revised_budget": 11543290.19,
       "actual": 13365983.1,
       "original_budget": 2400000.0
     }
@@ -24,7 +24,7 @@
       "revised_budget": 69474315.0,
       "actual": 35243918.38,
       "original_budget": 69331077.0,
-      "encumbrance": 14175706.04
+      "encumbrance": 14179426.19
     },
     {
       "name": "GENERAL FUND - SCHOOL",
@@ -187,7 +187,7 @@
       "revised_budget": 1846337.0,
       "actual": 703620.33,
       "original_budget": 1790344.0,
-      "encumbrance": 640865.08
+      "encumbrance": 641865.08
     },
     {
       "name": "HARBOR",
@@ -264,7 +264,7 @@
       "revised_budget": 523548.0,
       "actual": 204008.21,
       "original_budget": 523548.0,
-      "encumbrance": 241199.33
+      "encumbrance": 243919.48
     },
     {
       "name": "CEMETERY",
@@ -420,7 +420,7 @@
       "revised_budget": 15114162.0,
       "actual": 9144827.14,
       "original_budget": 14336656.0,
-      "encumbrance": 8026235.08
+      "encumbrance": 8029955.23
     },
     {
       "name": "GOVERNMENTAL",
@@ -492,7 +492,7 @@
       "revised_budget": 20339169.0,
       "actual": 20701810.95,
       "original_budget": 24880169.0,
-      "encumbrance": 4000094.21
+      "encumbrance": 4003814.36
     },
     {
       "name": "GROUP INSURANCE",
@@ -1565,7 +1565,7 @@
       "revised_budget": 192698.0,
       "actual": 68906.7,
       "original_budget": 192698.0,
-      "encumbrance": 19339.96
+      "encumbrance": 22060.11
     },
     {
       "name": "NIGHT DIFF",
@@ -2804,7 +2804,7 @@
       "revised_budget": 10650.0,
       "actual": 5395.02,
       "original_budget": 10650.0,
-      "encumbrance": 1533.34
+      "encumbrance": 2533.34
     },
     {
       "name": "COA TEMP SPECIAL CLERK",
