@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-09",
+ "as_of": "2026-12-14",
  "generated_by": "scripts/build_checkbook_csv.py",
  "excluded_funds": [
   {
@@ -12,9 +12,9 @@
   {
    "name": "WORKERS COMPENSATION FUND",
    "reason": "Pays for medical care of named town employees with workers-compensation claims. Same identifiability concern as 111F.",
-   "row_count": 203,
-   "total_amount": 161998.91,
-   "distinct_vendors": 32
+   "row_count": 204,
+   "total_amount": 164175.25,
+   "distinct_vendors": 33
   }
  ],
  "columns_dropped": [],

@@ -1,9 +1,9 @@
 {
-  "as_of": "2026-12-09",
+  "as_of": "2026-12-14",
   "fiscal_year": "FY27",
   "generated_by": "scripts/build_checkbook_performance.py",
   "fy_months_elapsed": 6,
-  "fy_pct_elapsed": 44.4,
+  "fy_pct_elapsed": 45.8,
   "budget_execution": {
     "by_department": [
       {
@@ -696,8 +696,8 @@
     },
     {
       "month": "2026-12",
-      "amount": 1681888.44,
-      "count": 827
+      "amount": 1718850.33,
+      "count": 832
     }
   ],
   "drill": {
@@ -967,7 +967,7 @@
       "APLF FUND": {
         "top_vendors": [
           {
-            "name": "TAN DAN NGUYEN",
+            "name": "HYPHENATE LLC",
             "amount": 4500.0,
             "count": 1
           },
@@ -1624,8 +1624,8 @@
           },
           {
             "name": "COMMONWEALTH OF MA",
-            "amount": 315074.65,
-            "count": 12
+            "amount": 328061.03,
+            "count": 13
           },
           {
             "name": "MAYER TREE SERVICE",
@@ -1696,8 +1696,8 @@
           },
           {
             "month": "2026-12",
-            "amount": 105471.55,
-            "count": 78
+            "amount": 118457.93,
+            "count": 79
           }
         ]
       },
@@ -1930,13 +1930,13 @@
             "count": 6
           },
           {
-            "name": "WOODARD & CURRAN INC",
-            "amount": 32797.2,
-            "count": 2
+            "name": "FIRST AMERICAN COMMERCIAL BANCORP INC",
+            "amount": 46136.49,
+            "count": 3
           },
           {
-            "name": "FIRST AMERICAN COMMERCIAL BANCORP INC",
-            "amount": 30757.66,
+            "name": "WOODARD & CURRAN INC",
+            "amount": 32797.2,
             "count": 2
           },
           {
@@ -1993,8 +1993,8 @@
           },
           {
             "month": "2026-12",
-            "amount": 376227.0,
-            "count": 2
+            "amount": 391605.83,
+            "count": 3
           }
         ]
       },
@@ -2036,14 +2036,14 @@
             "count": 1
           },
           {
+            "name": "VOYA HOLDINGS INC",
+            "amount": 195143.53,
+            "count": 32
+          },
+          {
             "name": "ALTUS DENTAL INSURANCE COMPANY, INC",
             "amount": 194466.25,
             "count": 5
-          },
-          {
-            "name": "VOYA HOLDINGS INC",
-            "amount": 188426.09,
-            "count": 31
           },
           {
             "name": "TOWN OF MARBLEHEAD",
@@ -2089,8 +2089,8 @@
           },
           {
             "month": "2026-12",
-            "amount": 1088075.76,
-            "count": 674
+            "amount": 1094793.2,
+            "count": 675
           }
         ]
       },
@@ -2994,14 +2994,14 @@
             "count": 4
           },
           {
+            "name": "CAPTUREPOINT",
+            "amount": 19094.61,
+            "count": 6
+          },
+          {
             "name": "SAWYER ENTERPRISES",
             "amount": 19090.0,
             "count": 2
-          },
-          {
-            "name": "CAPTUREPOINT",
-            "amount": 17228.66,
-            "count": 5
           },
           {
             "name": "PATRICK KEVIN BUGLER",
@@ -3059,6 +3059,11 @@
             "month": "2026-11",
             "amount": 7724.23,
             "count": 15
+          },
+          {
+            "month": "2026-12",
+            "amount": 1879.24,
+            "count": 2
           }
         ]
       },

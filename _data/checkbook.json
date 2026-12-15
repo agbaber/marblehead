@@ -1,16 +1,16 @@
 {
- "as_of": "2026-12-09",
- "as_of_human": "Dec 9",
+ "as_of": "2026-12-14",
+ "as_of_human": "Dec 14",
  "fiscal_year": "FY27",
  "year": 2027,
  "fy_start": "2026-07-01",
  "fy_end": "2027-06-30",
  "months_elapsed": 6,
- "total_amount": 54948479.61,
- "total_M": "$54.9M",
- "row_count": 7043,
- "row_count_human": "7,043",
- "csv_filename": "checkbook_FY27_2026-12-09.csv",
+ "total_amount": 54985441.5,
+ "total_M": "$55.0M",
+ "row_count": 7048,
+ "row_count_human": "7,048",
+ "csv_filename": "checkbook_FY27_2026-12-14.csv",
  "performance_filename": "checkbook_performance.json",
  "generated_by": "scripts/build_checkbook_csv.py"
 }
