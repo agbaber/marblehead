@@ -1,9 +1,9 @@
 {
-  "as_of": "2026-12-14",
+  "as_of": "2026-12-15",
   "fiscal_year": "FY27",
   "generated_by": "scripts/build_checkbook_performance.py",
   "fy_months_elapsed": 6,
-  "fy_pct_elapsed": 45.8,
+  "fy_pct_elapsed": 46.0,
   "budget_execution": {
     "by_department": [
       {
@@ -691,13 +691,13 @@
     },
     {
       "month": "2026-11",
-      "amount": 6991987.53,
-      "count": 1224
+      "amount": 7015599.29,
+      "count": 1254
     },
     {
       "month": "2026-12",
-      "amount": 1718850.33,
-      "count": 832
+      "amount": 4319266.92,
+      "count": 1424
     }
   ],
   "drill": {
@@ -711,8 +711,8 @@
           },
           {
             "name": "D & R GENERAL CONTRACTING INC",
-            "amount": 953072.08,
-            "count": 2
+            "amount": 1458249.71,
+            "count": 5
           },
           {
             "name": "PAQCON LLC",
@@ -728,6 +728,11 @@
             "name": "MDM ENGINEERING COMPANY INC",
             "amount": 60723.02,
             "count": 3
+          },
+          {
+            "name": "MTECH NE LLC",
+            "amount": 49017.5,
+            "count": 1
           },
           {
             "name": "RICHARD D AMBROSIA INC",
@@ -758,11 +763,6 @@
             "name": "WEATHER SHIELD, INC",
             "amount": 7800.0,
             "count": 1
-          },
-          {
-            "name": "STRUCTURES NORTH CONSULTING ENGINEERS, INC",
-            "amount": 5785.0,
-            "count": 2
           }
         ],
         "monthly": [
@@ -790,6 +790,11 @@
             "month": "2026-11",
             "amount": 56204.76,
             "count": 8
+          },
+          {
+            "month": "2026-12",
+            "amount": 554195.13,
+            "count": 4
           }
         ]
       },
@@ -894,13 +899,13 @@
             "count": 1
           },
           {
-            "name": "WAKEFIELD MOVING & STORAGE SERVICES, LLC",
-            "amount": 5995.0,
-            "count": 1
+            "name": "MICHAEL SILVER",
+            "amount": 24200.0,
+            "count": 3
           },
           {
-            "name": "MICHAEL SILVER",
-            "amount": 5050.0,
+            "name": "WAKEFIELD MOVING & STORAGE SERVICES, LLC",
+            "amount": 5995.0,
             "count": 1
           },
           {
@@ -919,6 +924,11 @@
             "month": "2026-10",
             "amount": 210157.5,
             "count": 3
+          },
+          {
+            "month": "2026-12",
+            "amount": 19150.0,
+            "count": 2
           }
         ]
       },
@@ -938,12 +948,28 @@
           }
         ]
       },
+      "ABBOT FUND - HALL INCOME": {
+        "top_vendors": [
+          {
+            "name": "MARBLEHEAD GARDENS INC",
+            "amount": 191.76,
+            "count": 1
+          }
+        ],
+        "monthly": [
+          {
+            "month": "2026-12",
+            "amount": 191.76,
+            "count": 1
+          }
+        ]
+      },
       "ABBOT LIBRARY DONATION FUND": {
         "top_vendors": [
           {
             "name": "INGRAM LIBRARY SERVICES LLC",
-            "amount": 922.87,
-            "count": 10
+            "amount": 940.26,
+            "count": 11
           },
           {
             "name": "AMAZON CAPITAL SERVICES",
@@ -961,6 +987,11 @@
             "month": "2026-11",
             "amount": 922.87,
             "count": 10
+          },
+          {
+            "month": "2026-12",
+            "amount": 17.39,
+            "count": 1
           }
         ]
       },
@@ -972,14 +1003,19 @@
             "count": 1
           },
           {
+            "name": "AMAZON CAPITAL SERVICES",
+            "amount": 2321.72,
+            "count": 21
+          },
+          {
             "name": "ASSABET INTERACTIVE",
             "amount": 2150.0,
             "count": 1
           },
           {
-            "name": "AMAZON CAPITAL SERVICES",
-            "amount": 1941.1,
-            "count": 17
+            "name": "DEBBIE LEIBOWITZ",
+            "amount": 1000.0,
+            "count": 20
           },
           {
             "name": "IT SERVICEPOINT HOLDINGS LLC",
@@ -992,9 +1028,9 @@
             "count": 2
           },
           {
-            "name": "DEBBIE LEIBOWITZ",
-            "amount": 850.0,
-            "count": 17
+            "name": "DARA VANREMOORTEL",
+            "amount": 700.0,
+            "count": 4
           },
           {
             "name": "WHENTOWORK, LLC",
@@ -1002,9 +1038,9 @@
             "count": 1
           },
           {
-            "name": "DARA VANREMOORTEL",
-            "amount": 525.0,
-            "count": 3
+            "name": "FARONICS TECHNOLOGIES USA INC",
+            "amount": 203.5,
+            "count": 1
           },
           {
             "name": "U.S. TOY COMPANY INC",
@@ -1019,11 +1055,6 @@
           {
             "name": "KIMBERLY GRAD",
             "amount": 66.14,
-            "count": 1
-          },
-          {
-            "name": "STAPLES BUSINESS ADVANTAGE",
-            "amount": 51.04,
             "count": 1
           }
         ],
@@ -1052,6 +1083,11 @@
             "month": "2026-11",
             "amount": 1776.47,
             "count": 8
+          },
+          {
+            "month": "2026-12",
+            "amount": 909.12,
+            "count": 9
           }
         ]
       },
@@ -1123,6 +1159,32 @@
           }
         ]
       },
+      "CARTEN COA HOSP FUND": {
+        "top_vendors": [
+          {
+            "name": "NHOMS PLLC",
+            "amount": 1193.1,
+            "count": 1
+          },
+          {
+            "name": "BEAUPORT AMBULANCE SERVICE, INC",
+            "amount": 335.0,
+            "count": 1
+          },
+          {
+            "name": "BOSTON SPORTS MEDICINE INC",
+            "amount": 292.0,
+            "count": 1
+          }
+        ],
+        "monthly": [
+          {
+            "month": "2026-12",
+            "amount": 1820.1,
+            "count": 3
+          }
+        ]
+      },
       "CC MATERNAL HEALTH GRANT": {
         "top_vendors": [
           {
@@ -1143,8 +1205,8 @@
         "top_vendors": [
           {
             "name": "SOUTHWORTH-MILTON INC",
-            "amount": 142078.16,
-            "count": 1
+            "amount": 149662.67,
+            "count": 2
           },
           {
             "name": "TYLER EQUIPMENT CORPORATION",
@@ -1162,6 +1224,11 @@
             "month": "2026-11",
             "amount": 142078.16,
             "count": 1
+          },
+          {
+            "month": "2026-12",
+            "amount": 7584.51,
+            "count": 1
           }
         ]
       },
@@ -1169,33 +1236,38 @@
         "top_vendors": [
           {
             "name": "MELMARK NEW ENGLAND",
-            "amount": 103484.24,
-            "count": 6
+            "amount": 153200.26,
+            "count": 9
           },
           {
             "name": "BEVERLY SCHOOL FOR THE DEAF",
-            "amount": 60495.5,
-            "count": 4
+            "amount": 85579.0,
+            "count": 6
           },
           {
             "name": "MILESTONES, INC",
-            "amount": 44372.49,
-            "count": 4
+            "amount": 59613.91,
+            "count": 5
           },
           {
             "name": "BOSTON COLLEGE CAMPUS SCHOOL",
-            "amount": 39657.91,
-            "count": 3
+            "amount": 54115.58,
+            "count": 4
           },
           {
             "name": "HOPEFUL JOURNEYS EDUCATIONAL CENTER INC",
-            "amount": 29092.04,
-            "count": 2
+            "amount": 42106.9,
+            "count": 3
           },
           {
             "name": "LEARNING PREP SCHOOL",
-            "amount": 10085.04,
-            "count": 1
+            "amount": 17144.56,
+            "count": 2
+          },
+          {
+            "name": "JUDGE BAKER CHILDREN'S CENTER",
+            "amount": 15683.18,
+            "count": 2
           }
         ],
         "monthly": [
@@ -1213,6 +1285,11 @@
             "month": "2026-11",
             "amount": 92319.85,
             "count": 7
+          },
+          {
+            "month": "2026-12",
+            "amount": 140256.17,
+            "count": 11
           }
         ]
       },
@@ -1305,6 +1382,11 @@
             "count": 3
           },
           {
+            "name": "LIVING FIT LLC",
+            "amount": 1040.0,
+            "count": 5
+          },
+          {
             "name": "AMAZON",
             "amount": 1009.55,
             "count": 6
@@ -1320,19 +1402,14 @@
             "count": 5
           },
           {
-            "name": "LIVING FIT LLC",
-            "amount": 585.0,
-            "count": 3
+            "name": "KEVIN FIGUERA",
+            "amount": 640.0,
+            "count": 5
           },
           {
             "name": "STEPHANIE MAHONEY",
             "amount": 500.0,
             "count": 2
-          },
-          {
-            "name": "KEVIN FIGUERA",
-            "amount": 360.0,
-            "count": 3
           }
         ],
         "monthly": [
@@ -1360,6 +1437,11 @@
             "month": "2026-11",
             "amount": 4932.26,
             "count": 19
+          },
+          {
+            "month": "2026-12",
+            "amount": 735.0,
+            "count": 4
           }
         ]
       },
@@ -1419,8 +1501,8 @@
         "top_vendors": [
           {
             "name": "TOOLE DESIGN GROUP LLC",
-            "amount": 62341.39,
-            "count": 4
+            "amount": 117979.19,
+            "count": 6
           },
           {
             "name": "TYLER TECHNOLOGIES INC",
@@ -1431,6 +1513,11 @@
             "name": "RAFFAELE CONSTRUCTION",
             "amount": 19142.25,
             "count": 1
+          },
+          {
+            "name": "METASOURCE LLC",
+            "amount": 14018.74,
+            "count": 3
           },
           {
             "name": "TOWN OF NAHANT / SCHOOL DEPT",
@@ -1476,8 +1563,8 @@
           },
           {
             "month": "2026-12",
-            "amount": 7862.08,
-            "count": 3
+            "amount": 77518.62,
+            "count": 8
           }
         ]
       },
@@ -1634,18 +1721,18 @@
           },
           {
             "name": "NATIONAL GRAND BANK OF MARBLEHEAD",
-            "amount": 94611.97,
-            "count": 35
+            "amount": 95097.96,
+            "count": 38
           },
           {
             "name": "WESCO",
-            "amount": 88843.86,
-            "count": 20
+            "amount": 90405.36,
+            "count": 22
           },
           {
             "name": "NATIONAL GRID",
-            "amount": 72566.9,
-            "count": 11
+            "amount": 84831.98,
+            "count": 12
           },
           {
             "name": "NORTHERN DATA SYSTEMS INC",
@@ -1696,8 +1783,8 @@
           },
           {
             "month": "2026-12",
-            "amount": 118457.93,
-            "count": 79
+            "amount": 178645.69,
+            "count": 122
           }
         ]
       },
@@ -1810,18 +1897,23 @@
         "top_vendors": [
           {
             "name": "TOWN OF MARBLEHEAD",
-            "amount": 282758.71,
-            "count": 40
+            "amount": 350139.66,
+            "count": 48
           },
           {
             "name": "NORTHSHORE EDUCATION CONSORTIUM",
-            "amount": 278297.28,
-            "count": 78
+            "amount": 297629.6,
+            "count": 81
+          },
+          {
+            "name": "SUBLIME INC",
+            "amount": 101870.0,
+            "count": 8
           },
           {
             "name": "AMAZON CAPITAL SERVICES INC",
-            "amount": 89948.95,
-            "count": 232
+            "amount": 97776.82,
+            "count": 261
           },
           {
             "name": "MIIA HEALTH BENEFITS TRUST",
@@ -1829,14 +1921,19 @@
             "count": 6
           },
           {
-            "name": "SUBLIME INC",
-            "amount": 77560.0,
-            "count": 6
+            "name": "AMERICAN SERVICE CO., INC",
+            "amount": 74711.5,
+            "count": 23
           },
           {
-            "name": "AMERICAN SERVICE CO., INC",
-            "amount": 73886.5,
-            "count": 22
+            "name": "NEW ENGLAND ACADEMY LLC",
+            "amount": 73026.36,
+            "count": 9
+          },
+          {
+            "name": "WILLIAMS BRIDGE ACADEMY",
+            "amount": 62161.83,
+            "count": 11
           },
           {
             "name": "IMAGINE LEARNING LLC",
@@ -1857,16 +1954,6 @@
             "name": "KLETT WORLD LANGUAGES INC",
             "amount": 55985.9,
             "count": 2
-          },
-          {
-            "name": "COAST MAINTENANCE SUPPLY CO",
-            "amount": 52896.24,
-            "count": 19
-          },
-          {
-            "name": "WILLIAMS BRIDGE ACADEMY",
-            "amount": 51659.31,
-            "count": 9
           }
         ],
         "monthly": [
@@ -1897,8 +1984,8 @@
           },
           {
             "month": "2026-12",
-            "amount": 3086.63,
-            "count": 5
+            "amount": 411276.98,
+            "count": 147
           }
         ]
       },
@@ -1926,8 +2013,8 @@
           },
           {
             "name": "BMC CORP",
-            "amount": 46520.06,
-            "count": 6
+            "amount": 49620.13,
+            "count": 7
           },
           {
             "name": "FIRST AMERICAN COMMERCIAL BANCORP INC",
@@ -1993,8 +2080,8 @@
           },
           {
             "month": "2026-12",
-            "amount": 391605.83,
-            "count": 3
+            "amount": 404605.9,
+            "count": 5
           }
         ]
       },
@@ -2007,8 +2094,8 @@
           },
           {
             "name": "COMMONWEALTH OF MA",
-            "amount": 8064305.58,
-            "count": 57
+            "amount": 8065018.38,
+            "count": 58
           },
           {
             "name": "MARBLEHEAD CONTRIBUTORY RETIREMENT SYSTEM",
@@ -2047,8 +2134,8 @@
           },
           {
             "name": "TOWN OF MARBLEHEAD",
-            "amount": 93620.32,
-            "count": 121
+            "amount": 110539.57,
+            "count": 139
           },
           {
             "name": "KASCADE LLC",
@@ -2084,13 +2171,13 @@
           },
           {
             "month": "2026-11",
-            "amount": 2315940.0,
-            "count": 408
+            "amount": 2338307.25,
+            "count": 437
           },
           {
             "month": "2026-12",
-            "amount": 1094793.2,
-            "count": 675
+            "amount": 1206427.36,
+            "count": 869
           }
         ]
       },
@@ -2098,8 +2185,8 @@
         "top_vendors": [
           {
             "name": "BELKO LANDSCAPING LL",
-            "amount": 208525.0,
-            "count": 2
+            "amount": 432756.0,
+            "count": 5
           },
           {
             "name": "CROWLEY COTTRELL LLC",
@@ -2117,6 +2204,11 @@
             "month": "2026-10",
             "amount": 900.0,
             "count": 1
+          },
+          {
+            "month": "2026-12",
+            "amount": 224231.0,
+            "count": 3
           }
         ]
       },
@@ -2232,13 +2324,13 @@
           },
           {
             "name": "BOSTON YACHT CLUB",
-            "amount": 5590.61,
-            "count": 3
+            "amount": 6330.87,
+            "count": 4
           },
           {
             "name": "TOWN OF MARBLEHEAD",
-            "amount": 3387.41,
-            "count": 25
+            "amount": 3917.48,
+            "count": 31
           },
           {
             "name": "FAGONE MECHANICAL",
@@ -2246,14 +2338,14 @@
             "count": 1
           },
           {
+            "name": "THE WANDERLUST GROUP INC",
+            "amount": 2613.78,
+            "count": 6
+          },
+          {
             "name": "AMAZON CAPITAL SERVICES",
             "amount": 2251.71,
             "count": 11
-          },
-          {
-            "name": "THE WANDERLUST GROUP INC",
-            "amount": 2178.15,
-            "count": 5
           }
         ],
         "monthly": [
@@ -2284,8 +2376,8 @@
           },
           {
             "month": "2026-12",
-            "amount": 9990.24,
-            "count": 11
+            "amount": 12761.06,
+            "count": 25
           }
         ]
       },
@@ -2337,12 +2429,22 @@
             "name": "B & H PHOTO",
             "amount": 18247.5,
             "count": 1
+          },
+          {
+            "name": "DEMOULAS SUPER MARKET",
+            "amount": 397.53,
+            "count": 1
           }
         ],
         "monthly": [
           {
             "month": "2026-09",
             "amount": 18247.5,
+            "count": 1
+          },
+          {
+            "month": "2026-12",
+            "amount": 397.53,
             "count": 1
           }
         ]
@@ -2353,6 +2455,16 @@
             "name": "TOWN OF MARBLEHEAD",
             "amount": 43161.34,
             "count": 1
+          },
+          {
+            "name": "AMAZON CAPITAL SERVICES INC",
+            "amount": 4237.67,
+            "count": 1
+          },
+          {
+            "name": "HIGHLAND HARDWARE INC",
+            "amount": 892.0,
+            "count": 1
           }
         ],
         "monthly": [
@@ -2360,6 +2472,11 @@
             "month": "2026-11",
             "amount": 43161.34,
             "count": 1
+          },
+          {
+            "month": "2026-12",
+            "amount": 5129.67,
+            "count": 2
           }
         ]
       },
@@ -2367,8 +2484,13 @@
         "top_vendors": [
           {
             "name": "HESTIA",
-            "amount": 768.5,
-            "count": 4
+            "amount": 888.5,
+            "count": 5
+          },
+          {
+            "name": "ANDREA BUNDE",
+            "amount": 368.0,
+            "count": 3
           },
           {
             "name": "FRANCISCO URENA",
@@ -2376,9 +2498,9 @@
             "count": 1
           },
           {
-            "name": "ANDREA BUNDE",
-            "amount": 298.0,
-            "count": 2
+            "name": "ARCADIA PUBLISHING",
+            "amount": 285.87,
+            "count": 1
           },
           {
             "name": "JAMES KEATING",
@@ -2441,6 +2563,11 @@
             "month": "2026-11",
             "amount": 655.88,
             "count": 5
+          },
+          {
+            "month": "2026-12",
+            "amount": 475.87,
+            "count": 3
           }
         ]
       },
@@ -2450,6 +2577,11 @@
             "name": "REBECCA CURRAN",
             "amount": 11962.5,
             "count": 5
+          },
+          {
+            "name": "GALE ASSOCIATES INC",
+            "amount": 685.0,
+            "count": 1
           }
         ],
         "monthly": [
@@ -2471,6 +2603,11 @@
           {
             "month": "2026-11",
             "amount": 3080.0,
+            "count": 1
+          },
+          {
+            "month": "2026-12",
+            "amount": 685.0,
             "count": 1
           }
         ]
@@ -2547,8 +2684,8 @@
         "top_vendors": [
           {
             "name": "TOSHIBA AMERICA BUSINESS SOLUTIONS INC",
-            "amount": 1317.68,
-            "count": 4
+            "amount": 1850.62,
+            "count": 5
           },
           {
             "name": "MA LIBRARY SYSTEM ILL DEPT",
@@ -2576,6 +2713,11 @@
             "month": "2026-11",
             "amount": 10.0,
             "count": 1
+          },
+          {
+            "month": "2026-12",
+            "amount": 532.94,
+            "count": 1
           }
         ]
       },
@@ -2587,19 +2729,19 @@
             "count": 1
           },
           {
-            "name": "STAPLES BUSINESS ADVANTAGE",
-            "amount": 109.83,
+            "name": "CLAIRE KEYES",
+            "amount": 300.0,
             "count": 2
           },
           {
-            "name": "CLAIRE KEYES",
-            "amount": 100.0,
-            "count": 1
+            "name": "STAPLES BUSINESS ADVANTAGE",
+            "amount": 167.1,
+            "count": 3
           },
           {
             "name": "AMAZON CAPITAL SERVICES",
-            "amount": 60.05,
-            "count": 2
+            "amount": 114.99,
+            "count": 3
           }
         ],
         "monthly": [
@@ -2617,6 +2759,11 @@
             "month": "2026-11",
             "amount": 100.0,
             "count": 1
+          },
+          {
+            "month": "2026-12",
+            "amount": 312.21,
+            "count": 3
           }
         ]
       },
@@ -2720,6 +2867,11 @@
             "name": "METCO DIRECTORS ASSN",
             "amount": 400.0,
             "count": 1
+          },
+          {
+            "name": "MARK LIDDELL",
+            "amount": 350.0,
+            "count": 1
           }
         ],
         "monthly": [
@@ -2727,6 +2879,11 @@
             "month": "2026-11",
             "amount": 3001.19,
             "count": 2
+          },
+          {
+            "month": "2026-12",
+            "amount": 350.0,
+            "count": 1
           }
         ]
       },
@@ -2739,8 +2896,8 @@
           },
           {
             "name": "AMAZON CAPITAL SERVICES INC",
-            "amount": 542.91,
-            "count": 2
+            "amount": 604.87,
+            "count": 3
           }
         ],
         "monthly": [
@@ -2768,6 +2925,11 @@
             "month": "2026-11",
             "amount": 1543.17,
             "count": 2
+          },
+          {
+            "month": "2026-12",
+            "amount": 61.96,
+            "count": 1
           }
         ]
       },
@@ -2892,6 +3054,11 @@
       "OPIOID SETTLEMENT FUND": {
         "top_vendors": [
           {
+            "name": "BLOOM ED INC",
+            "amount": 14500.0,
+            "count": 1
+          },
+          {
             "name": "NORTHEAST BEHAVIORAL HEALTH CORPORATION",
             "amount": 6566.11,
             "count": 3
@@ -2932,6 +3099,11 @@
             "month": "2026-10",
             "amount": 6566.11,
             "count": 3
+          },
+          {
+            "month": "2026-12",
+            "amount": 14500.0,
+            "count": 1
           }
         ]
       },
@@ -2939,8 +3111,8 @@
         "top_vendors": [
           {
             "name": "DAWN LIVIGNE",
-            "amount": 800.0,
-            "count": 4
+            "amount": 1000.0,
+            "count": 5
           },
           {
             "name": "POP UP ART SCHOOL INC",
@@ -2966,6 +3138,11 @@
           },
           {
             "month": "2026-11",
+            "amount": 200.0,
+            "count": 1
+          },
+          {
+            "month": "2026-12",
             "amount": 200.0,
             "count": 1
           }
@@ -2994,14 +3171,14 @@
             "count": 4
           },
           {
+            "name": "SAWYER ENTERPRISES",
+            "amount": 19230.0,
+            "count": 3
+          },
+          {
             "name": "CAPTUREPOINT",
             "amount": 19094.61,
             "count": 6
-          },
-          {
-            "name": "SAWYER ENTERPRISES",
-            "amount": 19090.0,
-            "count": 2
           },
           {
             "name": "PATRICK KEVIN BUGLER",
@@ -3020,13 +3197,13 @@
           },
           {
             "name": "AMAZON CAPITAL SERVICES INC",
-            "amount": 6983.63,
-            "count": 59
+            "amount": 7493.18,
+            "count": 68
           },
           {
             "name": "ONE TIME PAY",
-            "amount": 6711.0,
-            "count": 44
+            "amount": 6866.0,
+            "count": 45
           },
           {
             "name": "KEVIN HUSSON",
@@ -3062,8 +3239,8 @@
           },
           {
             "month": "2026-12",
-            "amount": 1879.24,
-            "count": 2
+            "amount": 12026.84,
+            "count": 21
           }
         ]
       },
@@ -3177,13 +3354,23 @@
         "top_vendors": [
           {
             "name": "PERFORMANCE FOODSERVICE NORTHCENTER FOODS",
-            "amount": 183538.68,
-            "count": 108
+            "amount": 193224.77,
+            "count": 115
+          },
+          {
+            "name": "KITTREDGE EQUIPMENT CO",
+            "amount": 123252.19,
+            "count": 2
+          },
+          {
+            "name": "E AMANTI & SONS INC",
+            "amount": 38635.14,
+            "count": 2
           },
           {
             "name": "PZA GROUP, LLC",
-            "amount": 32285.0,
-            "count": 12
+            "amount": 35123.0,
+            "count": 13
           },
           {
             "name": "COMMONWEALTH OF MA",
@@ -3191,9 +3378,9 @@
             "count": 6
           },
           {
-            "name": "E AMANTI & SONS INC",
-            "amount": 12761.0,
-            "count": 1
+            "name": "THURSTON FOODS INC",
+            "amount": 12787.73,
+            "count": 9
           },
           {
             "name": "CHILL OUT RENTALS",
@@ -3206,14 +3393,14 @@
             "count": 2
           },
           {
-            "name": "THURSTON FOODS INC",
-            "amount": 11096.11,
-            "count": 8
-          },
-          {
             "name": "AMAZON CAPITAL SERVICES",
             "amount": 6347.45,
             "count": 2
+          },
+          {
+            "name": "FANTINI BAKING CO INC",
+            "amount": 4898.47,
+            "count": 39
           },
           {
             "name": "C.S. VENTILATION INC",
@@ -3221,19 +3408,9 @@
             "count": 2
           },
           {
-            "name": "FANTINI BAKING CO INC",
-            "amount": 4261.59,
-            "count": 33
-          },
-          {
             "name": "GOLD STAR FOODS INC",
             "amount": 3612.21,
             "count": 10
-          },
-          {
-            "name": "MICHAEL SILVER",
-            "amount": 2850.0,
-            "count": 3
           }
         ],
         "monthly": [
@@ -3264,8 +3441,8 @@
           },
           {
             "month": "2026-12",
-            "amount": 8597.4,
-            "count": 7
+            "amount": 172576.32,
+            "count": 25
           }
         ]
       },
@@ -3335,8 +3512,8 @@
           },
           {
             "name": "DAGLE ELECTRICAL CONSTRUCTION CORP",
-            "amount": 9534.74,
-            "count": 5
+            "amount": 10813.6,
+            "count": 6
           },
           {
             "name": "FIRST ELECTRIC MOTOR SERVICES INC",
@@ -3350,8 +3527,8 @@
           },
           {
             "name": "HART HALSEY LLC",
-            "amount": 3866.68,
-            "count": 3
+            "amount": 4249.36,
+            "count": 4
           },
           {
             "name": "WILSON CONTROLS LLC",
@@ -3364,14 +3541,14 @@
             "count": 2
           },
           {
+            "name": "AMRIZE NORTHEAST INC",
+            "amount": 1418.2,
+            "count": 4
+          },
+          {
             "name": "JOHN HOADLEY AND SONS INC",
             "amount": 1316.34,
             "count": 1
-          },
-          {
-            "name": "AMRIZE NORTHEAST INC",
-            "amount": 1125.14,
-            "count": 3
           }
         ],
         "monthly": [
@@ -3394,6 +3571,11 @@
             "month": "2026-11",
             "amount": 913133.9,
             "count": 18
+          },
+          {
+            "month": "2026-12",
+            "amount": 1954.6,
+            "count": 3
           }
         ]
       },
@@ -3416,8 +3598,8 @@
           },
           {
             "name": "TOWN OF MARBLEHEAD",
-            "amount": 25672.31,
-            "count": 130
+            "amount": 27606.57,
+            "count": 143
           },
           {
             "name": "MIIA HEALTH BENEFITS TRUST",
@@ -3426,8 +3608,8 @@
           },
           {
             "name": "NORTHERN DATA SYSTEMS INC",
-            "amount": 16916.94,
-            "count": 21
+            "amount": 17628.16,
+            "count": 23
           },
           {
             "name": "DENNIS K BURKE INC",
@@ -3488,8 +3670,8 @@
           },
           {
             "month": "2026-12",
-            "amount": 18759.99,
-            "count": 22
+            "amount": 25490.33,
+            "count": 58
           }
         ]
       },
@@ -3584,8 +3766,13 @@
         "top_vendors": [
           {
             "name": "NEW DIRECTION SOLUTIONS LLC",
-            "amount": 13927.4,
-            "count": 8
+            "amount": 51816.34,
+            "count": 16
+          },
+          {
+            "name": "SUNBELT STUFFING LLC",
+            "amount": 13748.32,
+            "count": 18
           },
           {
             "name": "PEARSON",
@@ -3598,9 +3785,19 @@
             "count": 1
           },
           {
+            "name": "PERKINS SCHOOLFOR THE BLIND",
+            "amount": 8342.5,
+            "count": 21
+          },
+          {
             "name": "EI US LLC",
-            "amount": 5989.27,
-            "count": 5
+            "amount": 6901.27,
+            "count": 6
+          },
+          {
+            "name": "AAC TECH SOLUTIONS LLC",
+            "amount": 6518.75,
+            "count": 3
           },
           {
             "name": "EVERY SPECIAL CHILD LLC",
@@ -3608,9 +3805,9 @@
             "count": 4
           },
           {
-            "name": "SUNBELT STUFFING LLC",
-            "amount": 4632.89,
-            "count": 6
+            "name": "THE NEW ENGLAND CENTER FOR CHILDREN INC",
+            "amount": 3704.3,
+            "count": 5
           },
           {
             "name": "KERRI MCDONALD-SCHAUB",
@@ -3618,29 +3815,14 @@
             "count": 1
           },
           {
-            "name": "PERKINS SCHOOLFOR THE BLIND",
-            "amount": 3485.0,
-            "count": 13
+            "name": "ZAINALI HUSSIAN",
+            "amount": 3420.0,
+            "count": 2
           },
           {
             "name": "ATHENAK12 EDUCATIONAL CONSULTING LLC",
             "amount": 3245.0,
             "count": 2
-          },
-          {
-            "name": "THE NEW ENGLAND CENTER FOR CHILDREN INC",
-            "amount": 2835.75,
-            "count": 4
-          },
-          {
-            "name": "SEEM COLLABORATIVE",
-            "amount": 2418.75,
-            "count": 2
-          },
-          {
-            "name": "BAYSTATE INTERPRETERS INC",
-            "amount": 2399.01,
-            "count": 5
           }
         ],
         "monthly": [
@@ -3668,6 +3850,11 @@
             "month": "2026-11",
             "amount": 13782.03,
             "count": 13
+          },
+          {
+            "month": "2026-12",
+            "amount": 65794.38,
+            "count": 40
           }
         ]
       },
@@ -3677,6 +3864,11 @@
             "name": "HANRAHAN CONSULTING LLC",
             "amount": 1785.0,
             "count": 5
+          },
+          {
+            "name": "APCO INTERNATIONAL INC",
+            "amount": 401.0,
+            "count": 1
           },
           {
             "name": "MCSA",
@@ -3694,6 +3886,11 @@
             "month": "2026-10",
             "amount": 225.0,
             "count": 1
+          },
+          {
+            "month": "2026-12",
+            "amount": 401.0,
+            "count": 1
           }
         ]
       },
@@ -3710,6 +3907,22 @@
             "month": "2026-09",
             "amount": 9096.71,
             "count": 2
+          }
+        ]
+      },
+      "VETERANS DONATION FUND": {
+        "top_vendors": [
+          {
+            "name": "ONE TIME PAY",
+            "amount": 300.0,
+            "count": 1
+          }
+        ],
+        "monthly": [
+          {
+            "month": "2026-12",
+            "amount": 300.0,
+            "count": 1
           }
         ]
       },
@@ -3789,6 +4002,11 @@
             "count": 1
           },
           {
+            "name": "JOHN DEERE FINANCIAL",
+            "amount": 1244.51,
+            "count": 1
+          },
+          {
             "name": "BOSTON DOCUMENT SYSTEMS, INC",
             "amount": 910.76,
             "count": 1
@@ -3827,8 +4045,8 @@
           },
           {
             "month": "2026-11",
-            "amount": 713.65,
-            "count": 1
+            "amount": 1958.16,
+            "count": 2
           }
         ]
       },
@@ -3836,8 +4054,8 @@
         "top_vendors": [
           {
             "name": "N GRANESE & SONS INC",
-            "amount": 685807.68,
-            "count": 7
+            "amount": 1368425.16,
+            "count": 8
           },
           {
             "name": "HALEY WARD, INC",
@@ -3846,17 +4064,17 @@
           },
           {
             "name": "EVERETT J PRESCOTT INC",
-            "amount": 5288.0,
-            "count": 1
+            "amount": 8688.0,
+            "count": 2
+          },
+          {
+            "name": "HART HALSEY LLC",
+            "amount": 1930.94,
+            "count": 2
           },
           {
             "name": "FERGUSON US HOLDINGS INC",
             "amount": 1460.28,
-            "count": 1
-          },
-          {
-            "name": "HART HALSEY LLC",
-            "amount": 1420.7,
             "count": 1
           }
         ],
@@ -3875,6 +4093,11 @@
             "month": "2026-11",
             "amount": 268463.99,
             "count": 18
+          },
+          {
+            "month": "2026-12",
+            "amount": 686527.72,
+            "count": 3
           }
         ]
       },
@@ -3902,8 +4125,13 @@
           },
           {
             "name": "NORTHERN DATA SYSTEMS INC",
-            "amount": 16844.96,
-            "count": 20
+            "amount": 17556.18,
+            "count": 22
+          },
+          {
+            "name": "FERGUSON US HOLDINGS INC",
+            "amount": 13431.41,
+            "count": 3
           },
           {
             "name": "MIIA PROPERTY & CASUALTY GR INC",
@@ -3917,8 +4145,8 @@
           },
           {
             "name": "TOWN OF MARBLEHEAD",
-            "amount": 6084.33,
-            "count": 21
+            "amount": 6441.47,
+            "count": 24
           },
           {
             "name": "ENVIRONMENTAL SYSTEMS RESEARCH INST",
@@ -3934,11 +4162,6 @@
             "name": "NATIONAL GRID COMPANY",
             "amount": 3329.49,
             "count": 9
-          },
-          {
-            "name": "CYVL, INC.",
-            "amount": 3300.0,
-            "count": 1
           }
         ],
         "monthly": [
@@ -3969,8 +4192,8 @@
           },
           {
             "month": "2026-12",
-            "amount": 16111.12,
-            "count": 18
+            "amount": 34163.86,
+            "count": 34
           }
         ]
       },
@@ -3978,14 +4201,19 @@
         "top_vendors": [
           {
             "name": "SOUTHWORTH-MILTON INC",
-            "amount": 175229.73,
-            "count": 1
+            "amount": 184583.96,
+            "count": 2
           }
         ],
         "monthly": [
           {
             "month": "2026-11",
             "amount": 175229.73,
+            "count": 1
+          },
+          {
+            "month": "2026-12",
+            "amount": 9354.23,
             "count": 1
           }
         ]
