@@ -1,8 +1,16 @@
 {
-  "last_updated": "2026-12-12T03:58:31.522Z",
+  "last_updated": "2026-12-16T04:57:36.298Z",
   "channel_url": "https://vimeo.com/marbleheadtv",
-  "total_videos": 3005,
+  "total_videos": 3011,
   "meetings": [
+    {
+      "vimeo_id": "1255515468",
+      "title": "Marblehead Board of Health Meeting: 12-14-26",
+      "board_slug": "board-of-health",
+      "board_display": "Board of Health",
+      "date": "2026-12-14",
+      "raw_title": "Marblehead Board of Health Meeting: 12-14-26"
+    },
     {
       "vimeo_id": "1254275208",
       "title": "Marblehead Select Board Meeting: 12-9-26",
