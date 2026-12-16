@@ -224,18 +224,18 @@
         "pct": 39.85
       },
       {
+        "name": "WASTE COLLECTION",
+        "revised": 1846337.0,
+        "actual": 718999.16,
+        "delta": -1127337.84,
+        "pct": 38.94
+      },
+      {
         "name": "FINANCE",
         "revised": 2125453.0,
         "actual": 986619.76,
         "delta": -1138833.24,
         "pct": 46.42
-      },
-      {
-        "name": "WASTE COLLECTION",
-        "revised": 1846337.0,
-        "actual": 703620.33,
-        "delta": -1142716.67,
-        "pct": 38.11
       },
       {
         "name": "HARBOR",
@@ -452,9 +452,9 @@
       {
         "name": "WASTE COLLECTION",
         "revised": 1846337.0,
-        "actual": 703620.33,
-        "delta": -1142716.67,
-        "pct": 38.11
+        "actual": 718999.16,
+        "delta": -1127337.84,
+        "pct": 38.94
       },
       {
         "name": "HARBOR",
