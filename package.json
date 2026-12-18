@@ -22,7 +22,7 @@
     "csv-parse": "^7.0.3",
     "csv-stringify": "^6.9.0",
     "p-limit": "^7.3.3",
-    "playwright": "^1.65.2"
+    "playwright": "^1.66.0"
   },
   "devDependencies": {
     "pagefind": "^1.6.0",
