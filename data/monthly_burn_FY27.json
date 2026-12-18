@@ -1,7 +1,7 @@
 {
-  "as_of": "2026-12-17",
+  "as_of": "2026-12-18",
   "latest_fiscal_month": "2026-12-01",
-  "generated_at": "2026-12-17T16:57:42+00:00",
+  "generated_at": "2026-12-18T16:30:56+00:00",
   "fiscal_year": "FY27",
   "fy_months": [
     "2026-07",
@@ -20,7 +20,7 @@
   "funds": [
     {
       "fund": "GENERAL FUND - TOWN",
-      "total_through_as_of": 35755861.49,
+      "total_through_as_of": 35755537.99,
       "series": [
         {
           "month": "2026-07",
@@ -49,37 +49,37 @@
         },
         {
           "month": "2026-12",
-          "cumulative": 35755861.49,
-          "monthly": 2418555.64
+          "cumulative": 35755537.99,
+          "monthly": 2418232.14
         },
         {
           "month": "2027-01",
-          "cumulative": 35755861.49,
+          "cumulative": 35755537.99,
           "monthly": 0.0
         },
         {
           "month": "2027-02",
-          "cumulative": 35755861.49,
+          "cumulative": 35755537.99,
           "monthly": 0.0
         },
         {
           "month": "2027-03",
-          "cumulative": 35755861.49,
+          "cumulative": 35755537.99,
           "monthly": 0.0
         },
         {
           "month": "2027-04",
-          "cumulative": 35755861.49,
+          "cumulative": 35755537.99,
           "monthly": 0.0
         },
         {
           "month": "2027-05",
-          "cumulative": 35755861.49,
+          "cumulative": 35755537.99,
           "monthly": 0.0
         },
         {
           "month": "2027-06",
-          "cumulative": 35755861.49,
+          "cumulative": 35755537.99,
           "monthly": 0.0
         }
       ]
