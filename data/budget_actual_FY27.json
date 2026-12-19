@@ -1,11 +1,11 @@
 {
-  "as_of": "2026-12-18",
+  "as_of": "2026-12-19",
   "fiscal_year": "FY27",
   "checkbook_period_end": "2026-12-01",
   "source": "data/operating_budget_FY27.csv (Town of Marblehead Open Budget portal, /api/operating_budget.csv)",
   "generated_by": "scripts/build_budget_actual.py",
   "totals": {
-    "all_funds_revised_budget": 138949635.97,
+    "all_funds_revised_budget": 139129187.89,
     "all_funds_actual": 83731742.61,
     "budgeted_annual": {
       "revised_budget": 127204296.0,
@@ -13,7 +13,7 @@
       "original_budget": 130510456.0
     },
     "other_funds": {
-      "revised_budget": 11745339.97,
+      "revised_budget": 11924891.89,
       "actual": 15582952.78,
       "original_budget": 2400000.0
     }
@@ -24,14 +24,14 @@
       "revised_budget": 69474315.0,
       "actual": 35755537.99,
       "original_budget": 69331077.0,
-      "encumbrance": 13145100.09
+      "encumbrance": 13953453.41
     },
     {
       "name": "GENERAL FUND - SCHOOL",
       "revised_budget": 47620287.0,
       "actual": 16216288.3,
       "original_budget": 47620287.0,
-      "encumbrance": 28810837.25
+      "encumbrance": 28811197.85
     },
     {
       "name": "WATER ENTERPRISE OPERATING",
@@ -82,7 +82,7 @@
       "revised_budget": 12884420.6,
       "actual": 4708751.49,
       "original_budget": 13090519.6,
-      "encumbrance": 6260456.43
+      "encumbrance": 6260495.8
     },
     {
       "name": "HIGH SCHOOL",
@@ -103,7 +103,7 @@
       "revised_budget": 7613162.37,
       "actual": 2500236.56,
       "original_budget": 7545798.37,
-      "encumbrance": 4994366.7
+      "encumbrance": 4994687.93
     },
     {
       "name": "FIRE",
@@ -124,7 +124,7 @@
       "revised_budget": 5460658.0,
       "actual": 2455515.66,
       "original_budget": 5415360.0,
-      "encumbrance": 2235119.87
+      "encumbrance": 2235832.67
     },
     {
       "name": "BROWN SCHOOL",
@@ -173,7 +173,7 @@
       "revised_budget": 2186516.0,
       "actual": 513660.65,
       "original_budget": 2186516.0,
-      "encumbrance": 1789622.33
+      "encumbrance": 2255622.33
     },
     {
       "name": "FINANCE",
@@ -187,7 +187,7 @@
       "revised_budget": 1846337.0,
       "actual": 652247.04,
       "original_budget": 1790344.0,
-      "encumbrance": 602632.07
+      "encumbrance": 933632.07
     },
     {
       "name": "HARBOR",
@@ -201,7 +201,7 @@
       "revised_budget": 1595790.0,
       "actual": 685764.67,
       "original_budget": 1595790.0,
-      "encumbrance": 659410.08
+      "encumbrance": 664920.08
     },
     {
       "name": "PARKS & RECREATION",
@@ -243,14 +243,14 @@
       "revised_budget": 701225.0,
       "actual": 250772.68,
       "original_budget": 701225.0,
-      "encumbrance": 287929.28
+      "encumbrance": 292313.42
     },
     {
       "name": "BUILDING INSPECTION",
       "revised_budget": 676519.0,
       "actual": 309813.19,
       "original_budget": 676519.0,
-      "encumbrance": 616026.58
+      "encumbrance": 616772.96
     },
     {
       "name": "COMMUNITY DEVELOP AND PLANNING",
@@ -406,7 +406,7 @@
       "revised_budget": 54958578.07,
       "actual": 21303896.11,
       "original_budget": 54839779.07,
-      "encumbrance": 32765163.1
+      "encumbrance": 32765945.9
     },
     {
       "name": "OTHER EXPENSE",
@@ -420,7 +420,7 @@
       "revised_budget": 15114162.0,
       "actual": 9629438.54,
       "original_budget": 14336656.0,
-      "encumbrance": 6936729.46
+      "encumbrance": 7744099.6
     },
     {
       "name": "GOVERNMENTAL",
@@ -441,7 +441,7 @@
       "revised_budget": 2461324.0,
       "actual": 1052665.51,
       "original_budget": 2458724.0,
-      "encumbrance": 450011.48
+      "encumbrance": 450572.46
     },
     {
       "name": "CAPITAL",
@@ -478,21 +478,21 @@
       "revised_budget": 47615287.0,
       "actual": 16216288.3,
       "original_budget": 47615287.0,
-      "encumbrance": 28809015.75
+      "encumbrance": 28809376.35
     },
     {
       "name": "SALARIES",
       "revised_budget": 25498956.0,
       "actual": 12400904.54,
       "original_budget": 25314718.0,
-      "encumbrance": 12069985.65
+      "encumbrance": 12070698.45
     },
     {
       "name": "EXPENSES",
       "revised_budget": 20325919.0,
       "actual": 20853515.13,
       "original_budget": 24880169.0,
-      "encumbrance": 3251177.95
+      "encumbrance": 4058818.47
     },
     {
       "name": "GROUP INSURANCE",
@@ -1103,7 +1103,7 @@
       "revised_budget": 2117516.0,
       "actual": 513660.65,
       "original_budget": 2117516.0,
-      "encumbrance": 1789622.33
+      "encumbrance": 2255622.33
     },
     {
       "name": "DEPARTMENT HEAD",
@@ -1152,7 +1152,7 @@
       "revised_budget": 1241284.0,
       "actual": 485737.75,
       "original_budget": 1236179.0,
-      "encumbrance": 188238.46
+      "encumbrance": 193896.25
     },
     {
       "name": "INSURANCE PREMIUMS",
@@ -1271,7 +1271,7 @@
       "revised_budget": 619218.0,
       "actual": 328258.08,
       "original_budget": 616618.0,
-      "encumbrance": 49943.48
+      "encumbrance": 50264.71
     },
     {
       "name": "OTHER PROF & TECHNICAL",
@@ -1397,7 +1397,7 @@
       "revised_budget": 317500.0,
       "actual": 1209.95,
       "original_budget": 317500.0,
-      "encumbrance": 0.0
+      "encumbrance": 317500.0
     },
     {
       "name": "VEHICLE LEASE",
@@ -1439,14 +1439,14 @@
       "revised_budget": 276000.0,
       "actual": 61726.73,
       "original_budget": 276000.0,
-      "encumbrance": 159101.09
+      "encumbrance": 163245.56
     },
     {
       "name": "OTHER DISPOSAL",
       "revised_budget": 275000.0,
       "actual": 55337.46,
       "original_budget": 275000.0,
-      "encumbrance": 49519.13
+      "encumbrance": 63019.13
     },
     {
       "name": "SUBSTITUTES",
@@ -1460,7 +1460,7 @@
       "revised_budget": 271180.0,
       "actual": 192338.58,
       "original_budget": 271180.0,
-      "encumbrance": 76192.1
+      "encumbrance": 76227.1
     },
     {
       "name": "MECHANIC PIPEFITTER",
@@ -1719,7 +1719,7 @@
       "revised_budget": 123148.0,
       "actual": 30203.4,
       "original_budget": 122188.0,
-      "encumbrance": 35822.34
+      "encumbrance": 36355.22
     },
     {
       "name": "LOCAL INSPECTORS",
@@ -2048,7 +2048,7 @@
       "revised_budget": 68145.0,
       "actual": 28877.02,
       "original_budget": 68145.0,
-      "encumbrance": 157.0
+      "encumbrance": 227.0
     },
     {
       "name": "TSA/403B MATCH",
@@ -2216,7 +2216,7 @@
       "revised_budget": 56240.0,
       "actual": 66940.65,
       "original_budget": 56240.0,
-      "encumbrance": 12397.85
+      "encumbrance": 12598.23
     },
     {
       "name": "LIBRARY TECH SVCS ASSISTANT",
@@ -2349,7 +2349,7 @@
       "revised_budget": 35750.0,
       "actual": 11358.43,
       "original_budget": 35750.0,
-      "encumbrance": 1645.99
+      "encumbrance": 1685.36
     },
     {
       "name": "POLICE POST STIPEND",
@@ -2853,7 +2853,7 @@
       "revised_budget": 10000.0,
       "actual": 35974.83,
       "original_budget": 10000.0,
-      "encumbrance": 5940.36
+      "encumbrance": 6653.16
     },
     {
       "name": "PAINT",
