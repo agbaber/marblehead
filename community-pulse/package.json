@@ -11,10 +11,10 @@
     "worker:deploy": "wrangler deploy worker/src/index.js"
   },
   "devDependencies": {
-    "@cloudflare/vitest-plugin": "^1.10.3",
+    "@cloudflare/vitest-plugin": "^1.13.0",
     "fake-indexeddb": "^5.0.2",
     "vitest": "^5.1.2",
-    "wrangler": "^4.170.0"
+    "wrangler": "^4.176.0"
   },
   "dependencies": {
     "@passwordless-id/webauthn": "^2.5.0"
