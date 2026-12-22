@@ -1,22 +1,22 @@
 {
   "schema_version": 1,
   "snapshot": {
-    "date": "2026-12-15",
+    "date": "2026-12-21",
     "fiscal_year": "FY27",
-    "row_count": 7670,
-    "total_paid": 57609469.85,
+    "row_count": 7700,
+    "total_paid": 59832368.63,
     "interfund_total": 592537.66,
-    "external_paid": 57016932.19,
+    "external_paid": 59239830.97,
     "first_payment": "2026-07-01",
-    "last_payment": "2026-12-15",
-    "source_file": "checkbook_FY27_2026-12-15.csv"
+    "last_payment": "2026-12-21",
+    "source_file": "checkbook_FY27_2026-12-21.csv"
   },
   "buckets": [
     {
       "key": "ballot",
       "label": "Voted by you, at the ballot",
       "amount": 6353084.63,
-      "share": 0.1103,
+      "share": 0.1062,
       "fund_count": 4,
       "top_funds": [
         {
@@ -44,14 +44,14 @@
     {
       "key": "town_meeting",
       "label": "Ratified at Town Meeting",
-      "amount": 31747951.65,
-      "share": 0.5511,
+      "amount": 33635630.05,
+      "share": 0.5622,
       "fund_count": 3,
       "top_funds": [
         {
           "name": "GENERAL FUND - TOWN",
-          "amount": 27508882.15,
-          "row_count": 3228
+          "amount": 29396560.55,
+          "row_count": 3245
         },
         {
           "name": "GENERAL FUND - SCHOOL",
@@ -68,19 +68,19 @@
     {
       "key": "ratepayer",
       "label": "Paid by ratepayers, not your tax bill",
-      "amount": 16321178.37,
-      "share": 0.2833,
+      "amount": 16449597.29,
+      "share": 0.2749,
       "fund_count": 8,
       "top_funds": [
         {
           "name": "ELECTRIC ENTERPRISE",
-          "amount": 9071750.96,
-          "row_count": 800
+          "amount": 9145154.49,
+          "row_count": 802
         },
         {
           "name": "WATER ENTERPRISE OPERATING",
-          "amount": 2212894.13,
-          "row_count": 222
+          "amount": 2239388.83,
+          "row_count": 223
         },
         {
           "name": "WATER CAPITAL ARTICLES",
@@ -89,8 +89,8 @@
         },
         {
           "name": "SEWER ENTERPRISE OPERATING",
-          "amount": 1536703.86,
-          "row_count": 458
+          "amount": 1553311.11,
+          "row_count": 459
         },
         {
           "name": "SEWER CAPITAL ARTICLES",
@@ -98,14 +98,14 @@
           "row_count": 36
         },
         {
+          "name": "HARBOR ENTERPRISE OPERATING",
+          "amount": 273509.79,
+          "row_count": 163
+        },
+        {
           "name": "A17 2023 MWRA LOAN",
           "amount": 266400.38,
           "row_count": 3
-        },
-        {
-          "name": "HARBOR ENTERPRISE OPERATING",
-          "amount": 261596.35,
-          "row_count": 162
         },
         {
           "name": "A36 2019 MWRA LOAN",
@@ -117,14 +117,14 @@
     {
       "key": "state_fed",
       "label": "State & federal restricted grants",
-      "amount": 1777327.57,
-      "share": 0.0309,
+      "amount": 1779430.91,
+      "share": 0.0297,
       "fund_count": 20,
       "top_funds": [
         {
           "name": "SCHOOL LUNCH",
-          "amount": 485467.2,
-          "row_count": 239
+          "amount": 487570.54,
+          "row_count": 240
         },
         {
           "name": "CIRCUIT BREAKER",
@@ -166,19 +166,19 @@
     {
       "key": "revolving",
       "label": "Revolving funds (paid by users of the service)",
-      "amount": 527863.15,
-      "share": 0.0092,
+      "amount": 726811.27,
+      "share": 0.0121,
       "fund_count": 5,
       "top_funds": [
+        {
+          "name": "WASTE REVOLVING FUND",
+          "amount": 346992.72,
+          "row_count": 30
+        },
         {
           "name": "PARK REVOLVING FUND",
           "amount": 346832.03,
           "row_count": 199
-        },
-        {
-          "name": "WASTE REVOLVING FUND",
-          "amount": 148044.6,
-          "row_count": 25
         },
         {
           "name": "COA REVOLVING",
@@ -200,8 +200,8 @@
     {
       "key": "other",
       "label": "Trusts, donations, and small fundraising funds",
-      "amount": 882064.48,
-      "share": 0.0153,
+      "amount": 887814.48,
+      "share": 0.0148,
       "fund_count": 46,
       "top_funds": [
         {
@@ -248,24 +248,24 @@
     }
   ],
   "gf_town_carveout": {
-    "total": 27508882.15,
-    "fixed_total": 23759656.12,
-    "fixed_share": 0.8637,
-    "admin_contracts_total": 1259401.92,
-    "admin_contracts_share": 0.0458,
+    "total": 29396560.55,
+    "fixed_total": 25358604.95,
+    "fixed_share": 0.8626,
+    "admin_contracts_total": 1548131.49,
+    "admin_contracts_share": 0.0527,
     "other_recurring_total": 2489824.11,
-    "other_recurring_share": 0.0905,
+    "other_recurring_share": 0.0847,
     "segments": [
       {
         "key": "gic_insurance",
         "label": "GIC + insurance",
-        "amount": 7980248.95,
-        "share": 0.2901,
-        "row_count": 664,
+        "amount": 9256289.99,
+        "share": 0.3149,
+        "row_count": 667,
         "top_vendors": [
           {
             "name": "COMMONWEALTH OF MA",
-            "amount": 6383446.45
+            "amount": 7659487.49
           },
           {
             "name": "MIIA HEALTH BENEFITS TRUST",
@@ -301,7 +301,7 @@
         "key": "debt_us_bank",
         "label": "Bond debt service (U.S. Bank)",
         "amount": 8254475.24,
-        "share": 0.3001,
+        "share": 0.2808,
         "row_count": 31,
         "top_vendors": [
           {
@@ -314,7 +314,7 @@
         "key": "pension",
         "label": "Pension assessment (PERAC)",
         "amount": 5843360.0,
-        "share": 0.2124,
+        "share": 0.1988,
         "row_count": 1,
         "top_vendors": [
           {
@@ -326,38 +326,42 @@
       {
         "key": "cherry_sheet",
         "label": "State assessments (Cherry Sheet)",
-        "amount": 1681571.93,
-        "share": 0.0611,
-        "row_count": 43,
+        "amount": 2004479.72,
+        "share": 0.0682,
+        "row_count": 46,
         "top_vendors": [
           {
             "name": "COMMONWEALTH OF MA",
-            "amount": 1681571.93
+            "amount": 2004479.72
           }
         ]
       },
       {
         "key": "admin_contracts",
         "label": "Town Administrator multi-year contracts",
-        "amount": 1259401.92,
-        "share": 0.0458,
-        "row_count": 83,
+        "amount": 1548131.49,
+        "share": 0.0527,
+        "row_count": 94,
         "top_vendors": [
           {
             "name": "REPUBLIC SERVICES INC",
             "amount": 539017.28
           },
           {
+            "name": "WASTE MANAGEMENT OF MA INC.",
+            "amount": 283272.0
+          },
+          {
             "name": "TYLER TECHNOLOGIES INC",
             "amount": 221452.35
           },
           {
-            "name": "ALTUS DENTAL INSURANCE COMPANY, INC",
-            "amount": 194466.25
+            "name": "VOYA HOLDINGS INC",
+            "amount": 196151.6
           },
           {
-            "name": "VOYA HOLDINGS INC",
-            "amount": 190694.03
+            "name": "ALTUS DENTAL INSURANCE COMPANY, INC",
+            "amount": 194466.25
           },
           {
             "name": "MEAD TALERMAN & COSTA LLC",
@@ -377,7 +381,7 @@
         "key": "other_recurring",
         "label": "Other recurring (refunds, commodities, transfers)",
         "amount": 2489824.11,
-        "share": 0.0905,
+        "share": 0.0847,
         "row_count": 2406,
         "top_vendors": [
           {
@@ -427,7 +431,7 @@
       "row_count": 33,
       "first_paid": "2026-07-20",
       "last_paid": "2026-12-08",
-      "days_since_last_paid": 7,
+      "days_since_last_paid": 13,
       "status": "active",
       "top_vendors": [
         {
@@ -467,7 +471,7 @@
       "row_count": 8,
       "first_paid": "2026-09-16",
       "last_paid": "2026-12-01",
-      "days_since_last_paid": 14,
+      "days_since_last_paid": 20,
       "status": "active",
       "top_vendors": [
         {
@@ -507,8 +511,8 @@
       "row_count": 4,
       "first_paid": "2026-07-08",
       "last_paid": "2026-10-20",
-      "days_since_last_paid": 56,
-      "status": "active",
+      "days_since_last_paid": 62,
+      "status": "wrapping",
       "top_vendors": [
         {
           "name": "CAMPBELL CONSTRUCTION GROUP, LLC",
@@ -537,7 +541,7 @@
       "row_count": 3,
       "first_paid": "2026-08-28",
       "last_paid": "2026-09-18",
-      "days_since_last_paid": 88,
+      "days_since_last_paid": 94,
       "status": "wrapping",
       "top_vendors": [
         {

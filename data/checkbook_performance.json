@@ -1,9 +1,9 @@
 {
-  "as_of": "2026-12-15",
+  "as_of": "2026-12-21",
   "fiscal_year": "FY27",
   "generated_by": "scripts/build_checkbook_performance.py",
   "fy_months_elapsed": 6,
-  "fy_pct_elapsed": 46.0,
+  "fy_pct_elapsed": 47.7,
   "budget_execution": {
     "by_department": [
       {
@@ -696,8 +696,8 @@
     },
     {
       "month": "2026-12",
-      "amount": 4319266.92,
-      "count": 1424
+      "amount": 6542165.7,
+      "count": 1454
     }
   ],
   "drill": {
@@ -999,8 +999,8 @@
         "top_vendors": [
           {
             "name": "HYPHENATE LLC",
-            "amount": 4500.0,
-            "count": 1
+            "amount": 10250.0,
+            "count": 3
           },
           {
             "name": "AMAZON CAPITAL SERVICES",
@@ -1086,8 +1086,8 @@
           },
           {
             "month": "2026-12",
-            "amount": 909.12,
-            "count": 9
+            "amount": 6659.12,
+            "count": 11
           }
         ]
       },
@@ -1705,14 +1705,14 @@
             "count": 1
           },
           {
+            "name": "COMMONWEALTH OF MA",
+            "amount": 378918.88,
+            "count": 14
+          },
+          {
             "name": "FISCHBACH & MOORE ELECTRIC GROUP LCC",
             "amount": 331315.19,
             "count": 4
-          },
-          {
-            "name": "COMMONWEALTH OF MA",
-            "amount": 328061.03,
-            "count": 13
           },
           {
             "name": "MAYER TREE SERVICE",
@@ -1721,8 +1721,8 @@
           },
           {
             "name": "NATIONAL GRAND BANK OF MARBLEHEAD",
-            "amount": 95097.96,
-            "count": 38
+            "amount": 117643.64,
+            "count": 39
           },
           {
             "name": "WESCO",
@@ -1783,8 +1783,8 @@
           },
           {
             "month": "2026-12",
-            "amount": 178645.69,
-            "count": 122
+            "amount": 252049.22,
+            "count": 124
           }
         ]
       },
@@ -2088,14 +2088,14 @@
       "GENERAL FUND - TOWN": {
         "top_vendors": [
           {
+            "name": "COMMONWEALTH OF MA",
+            "amount": 9663967.21,
+            "count": 64
+          },
+          {
             "name": "U.S. BANK",
             "amount": 8254475.24,
             "count": 31
-          },
-          {
-            "name": "COMMONWEALTH OF MA",
-            "amount": 8065018.38,
-            "count": 58
           },
           {
             "name": "MARBLEHEAD CONTRIBUTORY RETIREMENT SYSTEM",
@@ -2118,14 +2118,19 @@
             "count": 2
           },
           {
+            "name": "WASTE MANAGEMENT OF MA INC.",
+            "amount": 283272.0,
+            "count": 10
+          },
+          {
             "name": "TYLER TECHNOLOGIES INC",
             "amount": 221452.35,
             "count": 1
           },
           {
             "name": "VOYA HOLDINGS INC",
-            "amount": 195143.53,
-            "count": 32
+            "amount": 200601.1,
+            "count": 33
           },
           {
             "name": "ALTUS DENTAL INSURANCE COMPANY, INC",
@@ -2141,11 +2146,6 @@
             "name": "KASCADE LLC",
             "amount": 91964.1,
             "count": 11
-          },
-          {
-            "name": "DENNIS K BURKE INC",
-            "amount": 89316.86,
-            "count": 97
           }
         ],
         "monthly": [
@@ -2176,8 +2176,8 @@
           },
           {
             "month": "2026-12",
-            "amount": 1206427.36,
-            "count": 869
+            "amount": 3094105.76,
+            "count": 886
           }
         ]
       },
@@ -2294,8 +2294,8 @@
           },
           {
             "name": "COMMONWEALTH OF MA",
-            "amount": 60313.76,
-            "count": 5
+            "amount": 72227.2,
+            "count": 6
           },
           {
             "name": "ONLINE MOORING LLC",
@@ -2376,8 +2376,8 @@
           },
           {
             "month": "2026-12",
-            "amount": 12761.06,
-            "count": 25
+            "amount": 24674.5,
+            "count": 26
           }
         ]
       },
@@ -3374,8 +3374,8 @@
           },
           {
             "name": "COMMONWEALTH OF MA",
-            "amount": 14292.8,
-            "count": 6
+            "amount": 16396.14,
+            "count": 7
           },
           {
             "name": "THURSTON FOODS INC",
@@ -3441,8 +3441,8 @@
           },
           {
             "month": "2026-12",
-            "amount": 172576.32,
-            "count": 25
+            "amount": 174679.66,
+            "count": 26
           }
         ]
       },
@@ -3593,8 +3593,8 @@
           },
           {
             "name": "COMMONWEALTH OF MA",
-            "amount": 84969.13,
-            "count": 8
+            "amount": 101576.38,
+            "count": 9
           },
           {
             "name": "TOWN OF MARBLEHEAD",
@@ -3670,8 +3670,8 @@
           },
           {
             "month": "2026-12",
-            "amount": 25490.33,
-            "count": 58
+            "amount": 42097.58,
+            "count": 59
           }
         ]
       },
@@ -3987,6 +3987,11 @@
       "WASTE REVOLVING FUND": {
         "top_vendors": [
           {
+            "name": "WASTE MANAGEMENT OF MA INC.",
+            "amount": 198948.12,
+            "count": 5
+          },
+          {
             "name": "FIRST AMERICAN COMMERCIAL BANCORP INC",
             "amount": 88684.59,
             "count": 4
@@ -4047,6 +4052,11 @@
             "month": "2026-11",
             "amount": 1958.16,
             "count": 2
+          },
+          {
+            "month": "2026-12",
+            "amount": 198948.12,
+            "count": 5
           }
         ]
       },
@@ -4115,8 +4125,8 @@
           },
           {
             "name": "COMMONWEALTH OF MA",
-            "amount": 131540.06,
-            "count": 9
+            "amount": 158034.76,
+            "count": 10
           },
           {
             "name": "MIIA HEALTH BENEFITS TRUST",
@@ -4192,8 +4202,8 @@
           },
           {
             "month": "2026-12",
-            "amount": 34163.86,
-            "count": 34
+            "amount": 60658.56,
+            "count": 35
           }
         ]
       },
