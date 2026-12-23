@@ -1,22 +1,22 @@
 {
   "schema_version": 1,
   "snapshot": {
-    "date": "2026-12-21",
+    "date": "2026-12-22",
     "fiscal_year": "FY27",
-    "row_count": 7700,
-    "total_paid": 59832368.63,
-    "interfund_total": 592537.66,
-    "external_paid": 59239830.97,
+    "row_count": 7742,
+    "total_paid": 60314871.13,
+    "interfund_total": 592832.83,
+    "external_paid": 59722038.3,
     "first_payment": "2026-07-01",
-    "last_payment": "2026-12-21",
-    "source_file": "checkbook_FY27_2026-12-21.csv"
+    "last_payment": "2026-12-22",
+    "source_file": "checkbook_FY27_2026-12-22.csv"
   },
   "buckets": [
     {
       "key": "ballot",
       "label": "Voted by you, at the ballot",
       "amount": 6353084.63,
-      "share": 0.1062,
+      "share": 0.1053,
       "fund_count": 4,
       "top_funds": [
         {
@@ -44,14 +44,14 @@
     {
       "key": "town_meeting",
       "label": "Ratified at Town Meeting",
-      "amount": 33635630.05,
-      "share": 0.5622,
+      "amount": 33677106.01,
+      "share": 0.5584,
       "fund_count": 3,
       "top_funds": [
         {
           "name": "GENERAL FUND - TOWN",
-          "amount": 29396560.55,
-          "row_count": 3245
+          "amount": 29438036.51,
+          "row_count": 3247
         },
         {
           "name": "GENERAL FUND - SCHOOL",
@@ -68,14 +68,14 @@
     {
       "key": "ratepayer",
       "label": "Paid by ratepayers, not your tax bill",
-      "amount": 16449597.29,
-      "share": 0.2749,
+      "amount": 16758935.17,
+      "share": 0.2779,
       "fund_count": 8,
       "top_funds": [
         {
           "name": "ELECTRIC ENTERPRISE",
-          "amount": 9145154.49,
-          "row_count": 802
+          "amount": 9441453.64,
+          "row_count": 824
         },
         {
           "name": "WATER ENTERPRISE OPERATING",
@@ -99,8 +99,8 @@
         },
         {
           "name": "HARBOR ENTERPRISE OPERATING",
-          "amount": 273509.79,
-          "row_count": 163
+          "amount": 286548.52,
+          "row_count": 175
         },
         {
           "name": "A17 2023 MWRA LOAN",
@@ -117,8 +117,8 @@
     {
       "key": "state_fed",
       "label": "State & federal restricted grants",
-      "amount": 1779430.91,
-      "share": 0.0297,
+      "amount": 1911119.57,
+      "share": 0.0317,
       "fund_count": 20,
       "top_funds": [
         {
@@ -133,8 +133,8 @@
         },
         {
           "name": "COVID 19 ARPA (FED)",
-          "amount": 199315.75,
-          "row_count": 26
+          "amount": 307969.27,
+          "row_count": 31
         },
         {
           "name": "WINTER RECOVERY GRANT",
@@ -153,8 +153,8 @@
         },
         {
           "name": "COMMUNITY COMPACT GRANT",
-          "amount": 61463.03,
-          "row_count": 1
+          "amount": 84498.17,
+          "row_count": 2
         },
         {
           "name": "JAIL DIVERSION GRANT (FED)",
@@ -201,7 +201,7 @@
       "key": "other",
       "label": "Trusts, donations, and small fundraising funds",
       "amount": 887814.48,
-      "share": 0.0148,
+      "share": 0.0147,
       "fund_count": 46,
       "top_funds": [
         {
@@ -248,19 +248,19 @@
     }
   ],
   "gf_town_carveout": {
-    "total": 29396560.55,
+    "total": 29438036.51,
     "fixed_total": 25358604.95,
-    "fixed_share": 0.8626,
-    "admin_contracts_total": 1548131.49,
-    "admin_contracts_share": 0.0527,
-    "other_recurring_total": 2489824.11,
+    "fixed_share": 0.8614,
+    "admin_contracts_total": 1587175.45,
+    "admin_contracts_share": 0.0539,
+    "other_recurring_total": 2492256.11,
     "other_recurring_share": 0.0847,
     "segments": [
       {
         "key": "gic_insurance",
         "label": "GIC + insurance",
         "amount": 9256289.99,
-        "share": 0.3149,
+        "share": 0.3144,
         "row_count": 667,
         "top_vendors": [
           {
@@ -301,7 +301,7 @@
         "key": "debt_us_bank",
         "label": "Bond debt service (U.S. Bank)",
         "amount": 8254475.24,
-        "share": 0.2808,
+        "share": 0.2804,
         "row_count": 31,
         "top_vendors": [
           {
@@ -314,7 +314,7 @@
         "key": "pension",
         "label": "Pension assessment (PERAC)",
         "amount": 5843360.0,
-        "share": 0.1988,
+        "share": 0.1985,
         "row_count": 1,
         "top_vendors": [
           {
@@ -327,7 +327,7 @@
         "key": "cherry_sheet",
         "label": "State assessments (Cherry Sheet)",
         "amount": 2004479.72,
-        "share": 0.0682,
+        "share": 0.0681,
         "row_count": 46,
         "top_vendors": [
           {
@@ -339,9 +339,9 @@
       {
         "key": "admin_contracts",
         "label": "Town Administrator multi-year contracts",
-        "amount": 1548131.49,
-        "share": 0.0527,
-        "row_count": 94,
+        "amount": 1587175.45,
+        "share": 0.0539,
+        "row_count": 95,
         "top_vendors": [
           {
             "name": "REPUBLIC SERVICES INC",
@@ -352,16 +352,16 @@
             "amount": 283272.0
           },
           {
+            "name": "ALTUS DENTAL INSURANCE COMPANY, INC",
+            "amount": 233510.21
+          },
+          {
             "name": "TYLER TECHNOLOGIES INC",
             "amount": 221452.35
           },
           {
             "name": "VOYA HOLDINGS INC",
             "amount": 196151.6
-          },
-          {
-            "name": "ALTUS DENTAL INSURANCE COMPANY, INC",
-            "amount": 194466.25
           },
           {
             "name": "MEAD TALERMAN & COSTA LLC",
@@ -380,9 +380,9 @@
       {
         "key": "other_recurring",
         "label": "Other recurring (refunds, commodities, transfers)",
-        "amount": 2489824.11,
+        "amount": 2492256.11,
         "share": 0.0847,
-        "row_count": 2406,
+        "row_count": 2407,
         "top_vendors": [
           {
             "name": "CAMPBELL CONSTRUCTION GROUP, LLC",
@@ -431,7 +431,7 @@
       "row_count": 33,
       "first_paid": "2026-07-20",
       "last_paid": "2026-12-08",
-      "days_since_last_paid": 13,
+      "days_since_last_paid": 14,
       "status": "active",
       "top_vendors": [
         {
@@ -471,7 +471,7 @@
       "row_count": 8,
       "first_paid": "2026-09-16",
       "last_paid": "2026-12-01",
-      "days_since_last_paid": 20,
+      "days_since_last_paid": 21,
       "status": "active",
       "top_vendors": [
         {
@@ -511,7 +511,7 @@
       "row_count": 4,
       "first_paid": "2026-07-08",
       "last_paid": "2026-10-20",
-      "days_since_last_paid": 62,
+      "days_since_last_paid": 63,
       "status": "wrapping",
       "top_vendors": [
         {
@@ -541,7 +541,7 @@
       "row_count": 3,
       "first_paid": "2026-08-28",
       "last_paid": "2026-09-18",
-      "days_since_last_paid": 94,
+      "days_since_last_paid": 95,
       "status": "wrapping",
       "top_vendors": [
         {
