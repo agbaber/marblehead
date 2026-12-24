@@ -1,38 +1,38 @@
 {
   "schema_version": 1,
   "snapshot": {
-    "date": "2026-12-22",
+    "date": "2026-12-23",
     "fiscal_year": "FY27",
-    "row_count": 7742,
-    "total_paid": 60314871.13,
-    "interfund_total": 592832.83,
-    "external_paid": 59722038.3,
+    "row_count": 8202,
+    "total_paid": 62196367.87,
+    "interfund_total": 642297.97,
+    "external_paid": 61554069.9,
     "first_payment": "2026-07-01",
-    "last_payment": "2026-12-22",
-    "source_file": "checkbook_FY27_2026-12-22.csv"
+    "last_payment": "2026-12-23",
+    "source_file": "checkbook_FY27_2026-12-23.csv"
   },
   "buckets": [
     {
       "key": "ballot",
       "label": "Voted by you, at the ballot",
-      "amount": 6353084.63,
-      "share": 0.1053,
+      "amount": 6865649.26,
+      "share": 0.1104,
       "fund_count": 4,
       "top_funds": [
         {
           "name": "A11 2022 CAPITAL IMPROVEMENT",
-          "amount": 5896135.22,
-          "row_count": 33
-        },
-        {
-          "name": "A34 2025-HS ROOF & HVAC SYST",
-          "amount": 240511.44,
-          "row_count": 8
+          "amount": 5905568.2,
+          "row_count": 36
         },
         {
           "name": "A33 2025-ALLEY BLDG IMPROV",
-          "amount": 214487.97,
-          "row_count": 4
+          "amount": 609082.87,
+          "row_count": 7
+        },
+        {
+          "name": "A34 2025-HS ROOF & HVAC SYST",
+          "amount": 349048.19,
+          "row_count": 11
         },
         {
           "name": "A34 2015 NEW TRANSF STATION",
@@ -44,19 +44,19 @@
     {
       "key": "town_meeting",
       "label": "Ratified at Town Meeting",
-      "amount": 33677106.01,
-      "share": 0.5584,
+      "amount": 34056938.76,
+      "share": 0.5476,
       "fund_count": 3,
       "top_funds": [
         {
           "name": "GENERAL FUND - TOWN",
-          "amount": 29438036.51,
-          "row_count": 3247
+          "amount": 29515590.02,
+          "row_count": 3382
         },
         {
           "name": "GENERAL FUND - SCHOOL",
-          "amount": 3119266.22,
-          "row_count": 1563
+          "amount": 3421545.46,
+          "row_count": 1696
         },
         {
           "name": "GENERAL FUND - TAX ARTICLES",
@@ -68,8 +68,8 @@
     {
       "key": "ratepayer",
       "label": "Paid by ratepayers, not your tax bill",
-      "amount": 16758935.17,
-      "share": 0.2779,
+      "amount": 17323311.5,
+      "share": 0.2785,
       "fund_count": 8,
       "top_funds": [
         {
@@ -79,8 +79,13 @@
         },
         {
           "name": "WATER ENTERPRISE OPERATING",
-          "amount": 2239388.83,
-          "row_count": 223
+          "amount": 2258868.11,
+          "row_count": 238
+        },
+        {
+          "name": "SEWER ENTERPRISE OPERATING",
+          "amount": 2095110.4,
+          "row_count": 501
         },
         {
           "name": "WATER CAPITAL ARTICLES",
@@ -88,14 +93,9 @@
           "row_count": 29
         },
         {
-          "name": "SEWER ENTERPRISE OPERATING",
-          "amount": 1553311.11,
-          "row_count": 459
-        },
-        {
           "name": "SEWER CAPITAL ARTICLES",
-          "amount": 1235998.02,
-          "row_count": 36
+          "amount": 1239095.78,
+          "row_count": 38
         },
         {
           "name": "HARBOR ENTERPRISE OPERATING",
@@ -117,24 +117,29 @@
     {
       "key": "state_fed",
       "label": "State & federal restricted grants",
-      "amount": 1911119.57,
-      "share": 0.0317,
-      "fund_count": 20,
+      "amount": 2311694.92,
+      "share": 0.0372,
+      "fund_count": 22,
       "top_funds": [
         {
-          "name": "SCHOOL LUNCH",
-          "amount": 487570.54,
-          "row_count": 240
+          "name": "CIRCUIT BREAKER",
+          "amount": 586797.96,
+          "row_count": 37
         },
         {
-          "name": "CIRCUIT BREAKER",
-          "amount": 427443.39,
-          "row_count": 31
+          "name": "SCHOOL LUNCH",
+          "amount": 571090.84,
+          "row_count": 289
         },
         {
           "name": "COVID 19 ARPA (FED)",
-          "amount": 307969.27,
-          "row_count": 31
+          "amount": 318183.68,
+          "row_count": 35
+        },
+        {
+          "name": "SPED IDEA 94-142 (240)",
+          "amount": 186062.68,
+          "row_count": 155
         },
         {
           "name": "WINTER RECOVERY GRANT",
@@ -147,43 +152,38 @@
           "row_count": 3
         },
         {
-          "name": "SPED IDEA 94-142 (240)",
-          "amount": 147209.86,
-          "row_count": 132
-        },
-        {
           "name": "COMMUNITY COMPACT GRANT",
           "amount": 84498.17,
           "row_count": 2
         },
         {
-          "name": "JAIL DIVERSION GRANT (FED)",
-          "amount": 37583.55,
-          "row_count": 4
+          "name": "CHAPTER 90",
+          "amount": 60137.5,
+          "row_count": 1
         }
       ]
     },
     {
       "key": "revolving",
       "label": "Revolving funds (paid by users of the service)",
-      "amount": 726811.27,
-      "share": 0.0121,
+      "amount": 738593.72,
+      "share": 0.0119,
       "fund_count": 5,
       "top_funds": [
+        {
+          "name": "PARK REVOLVING FUND",
+          "amount": 354529.48,
+          "row_count": 211
+        },
         {
           "name": "WASTE REVOLVING FUND",
           "amount": 346992.72,
           "row_count": 30
         },
         {
-          "name": "PARK REVOLVING FUND",
-          "amount": 346832.03,
-          "row_count": 199
-        },
-        {
           "name": "COA REVOLVING",
-          "amount": 23692.55,
-          "row_count": 75
+          "amount": 27777.55,
+          "row_count": 84
         },
         {
           "name": "VACCINE REVOLVING FUND",
@@ -200,9 +200,9 @@
     {
       "key": "other",
       "label": "Trusts, donations, and small fundraising funds",
-      "amount": 887814.48,
-      "share": 0.0147,
-      "fund_count": 46,
+      "amount": 900179.71,
+      "share": 0.0145,
+      "fund_count": 48,
       "top_funds": [
         {
           "name": "GERRY PLAYGROUND DONATION",
@@ -240,27 +240,27 @@
           "row_count": 3
         },
         {
-          "name": "OLD BURIAL HILL DONATION",
-          "amount": 20100.0,
-          "row_count": 2
+          "name": "HISTORIC DONATION FUND",
+          "amount": 22067.5,
+          "row_count": 9
         }
       ]
     }
   ],
   "gf_town_carveout": {
-    "total": 29438036.51,
-    "fixed_total": 25358604.95,
-    "fixed_share": 0.8614,
-    "admin_contracts_total": 1587175.45,
-    "admin_contracts_share": 0.0539,
-    "other_recurring_total": 2492256.11,
-    "other_recurring_share": 0.0847,
+    "total": 29515590.02,
+    "fixed_total": 25359317.75,
+    "fixed_share": 0.8592,
+    "admin_contracts_total": 1589027.95,
+    "admin_contracts_share": 0.0538,
+    "other_recurring_total": 2567244.32,
+    "other_recurring_share": 0.087,
     "segments": [
       {
         "key": "gic_insurance",
         "label": "GIC + insurance",
         "amount": 9256289.99,
-        "share": 0.3144,
+        "share": 0.3136,
         "row_count": 667,
         "top_vendors": [
           {
@@ -301,7 +301,7 @@
         "key": "debt_us_bank",
         "label": "Bond debt service (U.S. Bank)",
         "amount": 8254475.24,
-        "share": 0.2804,
+        "share": 0.2797,
         "row_count": 31,
         "top_vendors": [
           {
@@ -314,7 +314,7 @@
         "key": "pension",
         "label": "Pension assessment (PERAC)",
         "amount": 5843360.0,
-        "share": 0.1985,
+        "share": 0.198,
         "row_count": 1,
         "top_vendors": [
           {
@@ -326,26 +326,26 @@
       {
         "key": "cherry_sheet",
         "label": "State assessments (Cherry Sheet)",
-        "amount": 2004479.72,
-        "share": 0.0681,
-        "row_count": 46,
+        "amount": 2005192.52,
+        "share": 0.0679,
+        "row_count": 47,
         "top_vendors": [
           {
             "name": "COMMONWEALTH OF MA",
-            "amount": 2004479.72
+            "amount": 2005192.52
           }
         ]
       },
       {
         "key": "admin_contracts",
         "label": "Town Administrator multi-year contracts",
-        "amount": 1587175.45,
-        "share": 0.0539,
-        "row_count": 95,
+        "amount": 1589027.95,
+        "share": 0.0538,
+        "row_count": 97,
         "top_vendors": [
           {
             "name": "REPUBLIC SERVICES INC",
-            "amount": 539017.28
+            "amount": 540869.78
           },
           {
             "name": "WASTE MANAGEMENT OF MA INC.",
@@ -380,9 +380,9 @@
       {
         "key": "other_recurring",
         "label": "Other recurring (refunds, commodities, transfers)",
-        "amount": 2492256.11,
-        "share": 0.0847,
-        "row_count": 2407,
+        "amount": 2567244.32,
+        "share": 0.087,
+        "row_count": 2539,
         "top_vendors": [
           {
             "name": "CAMPBELL CONSTRUCTION GROUP, LLC",
@@ -414,7 +414,7 @@
           },
           {
             "name": "AGRESOURCE",
-            "amount": 63725.0
+            "amount": 64525.0
           }
         ]
       }
@@ -427,27 +427,27 @@
       "ballot_date": "2022-06-21",
       "purpose": "roofs, roads/sidewalks, smart panels, HVAC, salt shed, HS boiler",
       "context": "Bonds run 10-20 years; debt service appears in U.S. Bank rows through the late 2030s.",
-      "amount": 5896135.22,
-      "row_count": 33,
+      "amount": 5905568.2,
+      "row_count": 36,
       "first_paid": "2026-07-20",
-      "last_paid": "2026-12-08",
-      "days_since_last_paid": 14,
+      "last_paid": "2026-12-21",
+      "days_since_last_paid": 2,
       "status": "active",
       "top_vendors": [
         {
           "name": "HOMER CONTRACTING IN",
           "amount": 3740036.0,
-          "share": 0.6343
+          "share": 0.6333
         },
         {
           "name": "D & R GENERAL CONTRACTING INC",
           "amount": 1458249.71,
-          "share": 0.2473
+          "share": 0.2469
         },
         {
           "name": "PAQCON LLC",
           "amount": 339150.0,
-          "share": 0.0575
+          "share": 0.0574
         },
         {
           "name": "LEFTFIELD LLC",
@@ -462,72 +462,72 @@
       ]
     },
     {
-      "fund_id": "A34 2025-HS ROOF & HVAC SYST",
-      "display": "A34 2025-HS ROOF & HVAC SYST",
-      "ballot_date": "",
-      "purpose": "",
-      "context": "",
-      "amount": 240511.44,
-      "row_count": 8,
-      "first_paid": "2026-09-16",
-      "last_paid": "2026-12-01",
-      "days_since_last_paid": 21,
-      "status": "active",
-      "top_vendors": [
-        {
-          "name": "HOMER CONTRACTING IN",
-          "amount": 102600.0,
-          "share": 0.4266
-        },
-        {
-          "name": "LEFTFIELD LLC",
-          "amount": 57145.0,
-          "share": 0.2376
-        },
-        {
-          "name": "RAYMOND DESIGN ASSOCIATES INC",
-          "amount": 50412.5,
-          "share": 0.2096
-        },
-        {
-          "name": "MICHAEL SILVER",
-          "amount": 24200.0,
-          "share": 0.1006
-        },
-        {
-          "name": "WAKEFIELD MOVING & STORAGE SERVICES, LLC",
-          "amount": 5995.0,
-          "share": 0.0249
-        }
-      ]
-    },
-    {
       "fund_id": "A33 2025-ALLEY BLDG IMPROV",
       "display": "A33 2025 Mary Alley Building Improv + HVAC",
       "ballot_date": "2025-06-10",
       "purpose": "town's most recent debt exclusion",
       "context": "Bond is in pre-issuance design phase; debt service starts once construction draws begin.",
-      "amount": 214487.97,
-      "row_count": 4,
+      "amount": 609082.87,
+      "row_count": 7,
       "first_paid": "2026-07-08",
-      "last_paid": "2026-10-20",
-      "days_since_last_paid": 63,
-      "status": "wrapping",
+      "last_paid": "2026-12-21",
+      "days_since_last_paid": 2,
+      "status": "active",
       "top_vendors": [
         {
           "name": "CAMPBELL CONSTRUCTION GROUP, LLC",
-          "amount": 157708.17,
-          "share": 0.7353
+          "amount": 537816.66,
+          "share": 0.883
         },
         {
           "name": "NV5",
-          "amount": 53422.0,
-          "share": 0.2491
+          "amount": 67908.41,
+          "share": 0.1115
         },
         {
           "name": "TODD FLANNERY",
           "amount": 3357.8,
-          "share": 0.0157
+          "share": 0.0055
+        }
+      ]
+    },
+    {
+      "fund_id": "A34 2025-HS ROOF & HVAC SYST",
+      "display": "A34 2025-HS ROOF & HVAC SYST",
+      "ballot_date": "",
+      "purpose": "",
+      "context": "",
+      "amount": 349048.19,
+      "row_count": 11,
+      "first_paid": "2026-09-16",
+      "last_paid": "2026-12-11",
+      "days_since_last_paid": 12,
+      "status": "active",
+      "top_vendors": [
+        {
+          "name": "LEFTFIELD LLC",
+          "amount": 150088.0,
+          "share": 0.43
+        },
+        {
+          "name": "HOMER CONTRACTING IN",
+          "amount": 102600.0,
+          "share": 0.2939
+        },
+        {
+          "name": "RAYMOND DESIGN ASSOCIATES INC",
+          "amount": 66006.25,
+          "share": 0.1891
+        },
+        {
+          "name": "MICHAEL SILVER",
+          "amount": 24200.0,
+          "share": 0.0693
+        },
+        {
+          "name": "WAKEFIELD MOVING & STORAGE SERVICES, LLC",
+          "amount": 5995.0,
+          "share": 0.0172
         }
       ]
     },
@@ -541,7 +541,7 @@
       "row_count": 3,
       "first_paid": "2026-08-28",
       "last_paid": "2026-09-18",
-      "days_since_last_paid": 95,
+      "days_since_last_paid": 96,
       "status": "wrapping",
       "top_vendors": [
         {
