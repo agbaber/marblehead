@@ -5433,3 +5433,26 @@ body.me-subscription-page .ms-pref button[type="submit"] { background: var(--c-n
     grid-template-columns: 1fr;
   }
 }
+
+/* Coming up in town government (_includes/coming-up.html) */
+.coming-up { margin: 32px 0; }
+.coming-up-h {
+  font-size: 14px; font-weight: 700; letter-spacing: 1.4px; text-transform: uppercase;
+  color: var(--text-subtle); margin: 0 0 12px;
+}
+.coming-up-list { list-style: none; margin: 0; padding: 0; }
+.coming-up-list li {
+  display: grid; grid-template-columns: 7.5em 1fr; gap: 4px 14px;
+  padding: 10px 0; border-top: 1px solid var(--divider);
+  font-size: 15px; line-height: 1.45;
+}
+.coming-up-list li:first-child { border-top: none; }
+.cu-when { font-weight: 700; color: var(--c-navy); }
+.cu-approx { font-weight: 400; color: var(--text-subtle); font-size: 13px; }
+.cu-body { color: var(--text-subtle); font-size: 13px; }
+.cu-detail { display: block; color: var(--text-muted); font-size: 14px; margin-top: 2px; }
+.cu-src { display: inline-block; font-size: 12px; margin-top: 3px; }
+.coming-up p.cu-foot { font-size: 13px; max-width: none; color: var(--text-subtle); margin: 8px 0 0; }
+@media (max-width: 600px) {
+  .coming-up-list li { grid-template-columns: 1fr; }
+}
