@@ -1,18 +1,18 @@
 {
- "as_of": "2026-12-06",
+ "as_of": "2026-12-27",
  "fiscal_year": "FY26",
- "actuals_sha256": "607b873aa4ec8cb5e04d60f694530ef52061d7e8499c187857736dc6d3c2db49",
+ "actuals_sha256": "394f29668e0cc5378a41d04b0120bde64b9716857160c32f7b4e7841dc2710be",
  "envelope": "BUDGETED ANNUAL FUNDS",
  "envelope_totals": {
   "revised_budget": 127338097.88,
-  "actual": 135981345.66,
+  "actual": 136087221.88,
   "original_budget": 123810031.12
  },
  "by_fund": {
   "GENERAL FUND - TOWN": {
    "rollup": {
     "revised_budget": 60614084.0,
-    "actual": 58558040.48,
+    "actual": 58629646.75,
     "original_budget": 59561708.0
    },
    "by_department": [
@@ -31,19 +31,19 @@
     {
      "name": "FIRE",
      "revised_budget": 5711260.0,
-     "actual": 5627455.21,
+     "actual": 5629532.35,
      "original_budget": 5561260.0
     },
     {
      "name": "POLICE",
      "revised_budget": 5152170.0,
-     "actual": 5081487.25,
+     "actual": 5083666.14,
      "original_budget": 4984687.0
     },
     {
      "name": "WASTE COLLECTION",
      "revised_budget": 2959902.0,
-     "actual": 2839667.46,
+     "actual": 2841745.01,
      "original_budget": 2943402.0
     },
     {
@@ -55,19 +55,19 @@
     {
      "name": "PUBLIC WORKS",
      "revised_budget": 2213842.0,
-     "actual": 1941272.59,
+     "actual": 1942062.53,
      "original_budget": 2301042.0
     },
     {
      "name": "FINANCE",
      "revised_budget": 1845746.0,
-     "actual": 1764394.16,
+     "actual": 1781061.27,
      "original_budget": 1688913.0
     },
     {
      "name": "ABBOT LIBRARY",
      "revised_budget": 1501292.0,
-     "actual": 1415615.57,
+     "actual": 1415575.57,
      "original_budget": 1493292.0
     },
     {
@@ -79,13 +79,13 @@
     {
      "name": "PARKS & RECREATION",
      "revised_budget": 1056607.0,
-     "actual": 998667.62,
+     "actual": 1001033.97,
      "original_budget": 1037027.0
     },
     {
      "name": "SELECT BOARD",
      "revised_budget": 700051.0,
-     "actual": 539985.86,
+     "actual": 542183.93,
      "original_budget": 700051.0
     },
     {
@@ -97,25 +97,25 @@
     {
      "name": "SNOW REMOVAL",
      "revised_budget": 687658.0,
-     "actual": 687053.81,
+     "actual": 687657.22,
      "original_budget": 105000.0
     },
     {
      "name": "CEMETERY",
      "revised_budget": 500243.0,
-     "actual": 479844.83,
+     "actual": 480690.47,
      "original_budget": 495043.0
     },
     {
      "name": "COMMUNITY DEVELOP AND PLANNING",
      "revised_budget": 435831.0,
-     "actual": 402420.31,
+     "actual": 402540.31,
      "original_budget": 494402.0
     },
     {
      "name": "COUNCIL ON AGING",
      "revised_budget": 426160.0,
-     "actual": 420641.54,
+     "actual": 422889.15,
      "original_budget": 423460.0
     },
     {
@@ -127,19 +127,19 @@
     {
      "name": "PUBLIC BUILDINGS",
      "revised_budget": 363026.0,
-     "actual": 313655.46,
+     "actual": 316670.1,
      "original_budget": 286826.0
     },
     {
      "name": "HEALTH",
      "revised_budget": 335541.0,
-     "actual": 315857.37,
+     "actual": 316360.56,
      "original_budget": 326041.0
     },
     {
      "name": "HUMAN RESOURCES",
      "revised_budget": 335522.0,
-     "actual": 290523.39,
+     "actual": 323963.12,
      "original_budget": 294927.0
     },
     {
@@ -151,7 +151,7 @@
     {
      "name": "VETERANS SERVICES",
      "revised_budget": 149830.0,
-     "actual": 116762.12,
+     "actual": 119242.15,
      "original_budget": 148525.0
     },
     {
@@ -187,7 +187,7 @@
     {
      "name": "MEMORIAL & VETERANS DAY",
      "revised_budget": 7550.0,
-     "actual": 5072.5,
+     "actual": 5109.47,
      "original_budget": 7550.0
     },
     {
@@ -225,7 +225,7 @@
     {
      "name": "OTHER EXPENSE",
      "revised_budget": 31124624.8,
-     "actual": 30876407.76,
+     "actual": 30887948.02,
      "original_budget": 31798623.0
     },
     {
@@ -237,7 +237,7 @@
     {
      "name": "CONTRACTED SERVICES",
      "revised_budget": 5152427.8,
-     "actual": 4763266.29,
+     "actual": 4818504.66,
      "original_budget": 4814460.0
     },
     {
@@ -255,7 +255,7 @@
     {
      "name": "SUPPLIES AND MATL",
      "revised_budget": 1123966.27,
-     "actual": 945979.42,
+     "actual": 950807.06,
      "original_budget": 913370.0
     },
     {
@@ -275,38 +275,38 @@
   "GENERAL FUND - SCHOOL": {
    "rollup": {
     "revised_budget": 49120287.0,
-    "actual": 48022726.38,
+    "actual": 48049330.23,
     "original_budget": 49120287.0
    },
    "by_department": [
     {
      "name": "DISTRICTWIDE",
      "revised_budget": 14574494.16,
-     "actual": 14910920.14,
+     "actual": 14930455.52,
      "original_budget": 17832596.0
     },
     {
      "name": "HIGH SCHOOL",
      "revised_budget": 11158028.0,
-     "actual": 10752428.99,
+     "actual": 10754824.75,
      "original_budget": 9105277.0
     },
     {
      "name": "VILLAGE SCHOOL",
      "revised_budget": 7679662.0,
-     "actual": 7378153.17,
+     "actual": 7378610.75,
      "original_budget": 7301893.0
     },
     {
      "name": "MIDDLE SCHOOL",
      "revised_budget": 5857003.0,
-     "actual": 5530443.09,
+     "actual": 5533730.82,
      "original_budget": 5569396.0
     },
     {
      "name": "BROWN SCHOOL",
      "revised_budget": 5476278.84,
-     "actual": 5290472.52,
+     "actual": 5291399.92,
      "original_budget": 5227512.0
     },
     {
@@ -332,7 +332,7 @@
     {
      "name": "CONTRACTED SERVICES",
      "revised_budget": 7940853.0,
-     "actual": 8690938.24,
+     "actual": 8699042.65,
      "original_budget": 7948732.0
     },
     {
@@ -350,19 +350,19 @@
     {
      "name": "OTHER EXPENSE",
      "revised_budget": 1335568.47,
-     "actual": 1098238.81,
+     "actual": 1104236.22,
      "original_budget": 815138.0
     },
     {
      "name": "SUPPLIES AND MATL",
      "revised_budget": 1219582.53,
-     "actual": 1084716.46,
+     "actual": 1096101.51,
      "original_budget": 934244.0
     },
     {
      "name": "CAPITAL",
      "revised_budget": 106178.0,
-     "actual": 227893.54,
+     "actual": 229010.52,
      "original_budget": 94994.0
     }
    ]
@@ -370,14 +370,14 @@
   "WATER ENTERPRISE OPERATING": {
    "rollup": {
     "revised_budget": 6475995.0,
-    "actual": 5814159.88,
+    "actual": 5817390.21,
     "original_budget": 6463957.0
    },
    "by_department": [
     {
      "name": "WATER",
      "revised_budget": 6475995.0,
-     "actual": 5814159.88,
+     "actual": 5817390.21,
      "original_budget": 6463957.0
     }
    ],
@@ -391,19 +391,19 @@
     {
      "name": "OTHER EXPENSE",
      "revised_budget": 1171721.0,
-     "actual": 1060127.0,
+     "actual": 1060327.0,
      "original_budget": 1171721.0
     },
     {
      "name": "PROFESSIONAL SALARY",
      "revised_budget": 1162019.0,
-     "actual": 1117109.5,
+     "actual": 1117884.5,
      "original_budget": 1149981.0
     },
     {
      "name": "CONTRACTED SERVICES",
      "revised_budget": 239600.0,
-     "actual": 133790.78,
+     "actual": 135844.26,
      "original_budget": 239600.0
     },
     {
@@ -421,7 +421,7 @@
     {
      "name": "SUPPLIES AND MATL",
      "revised_budget": 145700.0,
-     "actual": 107665.34,
+     "actual": 107867.19,
      "original_budget": 145700.0
     }
    ]
@@ -429,14 +429,14 @@
   "SEWER ENTERPRISE OPERATING": {
    "rollup": {
     "revised_budget": 5544161.0,
-    "actual": 5215194.81,
+    "actual": 5216862.11,
     "original_budget": 5532269.0
    },
    "by_department": [
     {
      "name": "SEWER",
      "revised_budget": 5544161.0,
-     "actual": 5215194.81,
+     "actual": 5216862.11,
      "original_budget": 5532269.0
     }
    ],
@@ -450,19 +450,19 @@
     {
      "name": "PROFESSIONAL SALARY",
      "revised_budget": 1178392.0,
-     "actual": 1086018.24,
+     "actual": 1086432.24,
      "original_budget": 1166500.0
     },
     {
      "name": "OTHER EXPENSE",
      "revised_budget": 468989.0,
-     "actual": 393460.13,
+     "actual": 393910.93,
      "original_budget": 468989.0
     },
     {
      "name": "CONTRACTED SERVICES",
      "revised_budget": 293192.0,
-     "actual": 206674.94,
+     "actual": 207477.44,
      "original_budget": 293192.0
     },
     {
@@ -488,7 +488,7 @@
   "GENERAL FUND - TAX ARTICLES": {
    "rollup": {
     "revised_budget": 4305002.88,
-    "actual": 2454816.94,
+    "actual": 2457585.41,
     "original_budget": 1854936.12
    },
    "by_department": [
@@ -507,7 +507,7 @@
     {
      "name": "PUBLIC BUILDINGS",
      "revised_budget": 555285.65,
-     "actual": 226655.13,
+     "actual": 229423.6,
      "original_budget": 485285.65
     },
     {
@@ -575,7 +575,7 @@
     {
      "name": "CONTRACTED SERVICES",
      "revised_budget": 1370532.77,
-     "actual": 801026.05,
+     "actual": 803794.52,
      "original_budget": 743209.77
     }
    ]
@@ -774,14 +774,14 @@
   "DISTRICTWIDE": {
    "rollup": {
     "revised_budget": 14574494.16,
-    "actual": 14910920.14,
+    "actual": 14930455.52,
     "original_budget": 17832596.0
    },
    "by_category": [
     {
      "name": "CONTRACTED SERVICES",
      "revised_budget": 7735892.0,
-     "actual": 8530660.08,
+     "actual": 8535439.17,
      "original_budget": 9309954.0
     },
     {
@@ -799,13 +799,13 @@
     {
      "name": "OTHER EXPENSE",
      "revised_budget": 1210834.75,
-     "actual": 1011214.3,
+     "actual": 1016431.84,
      "original_budget": 700182.0
     },
     {
      "name": "SUPPLIES AND MATL",
      "revised_budget": 699769.25,
-     "actual": 674554.76,
+     "actual": 683042.53,
      "original_budget": 395068.0
     },
     {
@@ -817,7 +817,7 @@
     {
      "name": "CAPITAL",
      "revised_budget": 85100.0,
-     "actual": 223995.62,
+     "actual": 225046.6,
      "original_budget": 85100.0
     }
    ],
@@ -825,7 +825,7 @@
     {
      "name": "UNDEFINED",
      "revised_budget": 14574494.16,
-     "actual": 14910920.14,
+     "actual": 14930455.52,
      "original_budget": 17832596.0
     }
    ]
@@ -833,7 +833,7 @@
   "HIGH SCHOOL": {
    "rollup": {
     "revised_budget": 11158028.0,
-    "actual": 10752428.99,
+    "actual": 10754824.75,
     "original_budget": 9105277.0
    },
    "by_category": [
@@ -858,25 +858,25 @@
     {
      "name": "SUPPLIES AND MATL",
      "revised_budget": 228443.0,
-     "actual": 193305.33,
+     "actual": 193561.77,
      "original_budget": 224265.0
     },
     {
      "name": "CONTRACTED SERVICES",
      "revised_budget": 181577.0,
-     "actual": 151006.19,
+     "actual": 153004.51,
      "original_budget": -1382999.0
     },
     {
      "name": "OTHER EXPENSE",
      "revised_budget": 70249.0,
-     "actual": 58330.58,
+     "actual": 58405.58,
      "original_budget": 64983.0
     },
     {
      "name": "CAPITAL",
      "revised_budget": 9078.0,
-     "actual": 156.55,
+     "actual": 222.55,
      "original_budget": 9894.0
     }
    ],
@@ -884,7 +884,7 @@
     {
      "name": "UNDEFINED",
      "revised_budget": 11158028.0,
-     "actual": 10752428.99,
+     "actual": 10754824.75,
      "original_budget": 9105277.0
     }
    ]
@@ -915,7 +915,7 @@
   "VILLAGE SCHOOL": {
    "rollup": {
     "revised_budget": 7679662.0,
-    "actual": 7378153.17,
+    "actual": 7378610.75,
     "original_budget": 7301893.0
    },
    "by_category": [
@@ -940,7 +940,7 @@
     {
      "name": "SUPPLIES AND MATL",
      "revised_budget": 99428.0,
-     "actual": 55530.81,
+     "actual": 55988.39,
      "original_budget": 111628.0
     },
     {
@@ -966,7 +966,7 @@
     {
      "name": "UNDEFINED",
      "revised_budget": 7679662.0,
-     "actual": 7378153.17,
+     "actual": 7378610.75,
      "original_budget": 7301893.0
     }
    ]
@@ -974,7 +974,7 @@
   "WATER": {
    "rollup": {
     "revised_budget": 6475995.0,
-    "actual": 5814159.88,
+    "actual": 5817390.21,
     "original_budget": 6463957.0
    },
    "by_category": [
@@ -987,19 +987,19 @@
     {
      "name": "OTHER EXPENSE",
      "revised_budget": 1171721.0,
-     "actual": 1060127.0,
+     "actual": 1060327.0,
      "original_budget": 1171721.0
     },
     {
      "name": "PROFESSIONAL SALARY",
      "revised_budget": 1162019.0,
-     "actual": 1117109.5,
+     "actual": 1117884.5,
      "original_budget": 1149981.0
     },
     {
      "name": "CONTRACTED SERVICES",
      "revised_budget": 239600.0,
-     "actual": 133790.78,
+     "actual": 135844.26,
      "original_budget": 239600.0
     },
     {
@@ -1017,7 +1017,7 @@
     {
      "name": "SUPPLIES AND MATL",
      "revised_budget": 145700.0,
-     "actual": 107665.34,
+     "actual": 107867.19,
      "original_budget": 145700.0
     }
    ],
@@ -1031,13 +1031,13 @@
     {
      "name": "SALARIES",
      "revised_budget": 1620300.0,
-     "actual": 1577955.45,
+     "actual": 1578730.45,
      "original_budget": 1608262.0
     },
     {
      "name": "EXPENSES",
      "revised_budget": 781393.0,
-     "actual": 479495.43,
+     "actual": 481950.76,
      "original_budget": 781393.0
     },
     {
@@ -1051,7 +1051,7 @@
   "MIDDLE SCHOOL": {
    "rollup": {
     "revised_budget": 5857003.0,
-    "actual": 5530443.09,
+    "actual": 5533730.82,
     "original_budget": 5569396.0
    },
    "by_category": [
@@ -1076,19 +1076,19 @@
     {
      "name": "SUPPLIES AND MATL",
      "revised_budget": 48940.0,
-     "actual": 39171.39,
+     "actual": 40427.25,
      "original_budget": 58442.0
     },
     {
      "name": "OTHER EXPENSE",
      "revised_budget": 16577.0,
-     "actual": 10384.46,
+     "actual": 11089.33,
      "original_budget": 16577.0
     },
     {
      "name": "CONTRACTED SERVICES",
      "revised_budget": 15147.0,
-     "actual": 7839.73,
+     "actual": 9166.73,
      "original_budget": 13107.0
     }
    ],
@@ -1096,7 +1096,7 @@
     {
      "name": "UNDEFINED",
      "revised_budget": 5857003.0,
-     "actual": 5530443.09,
+     "actual": 5533730.82,
      "original_budget": 5569396.0
     }
    ]
@@ -1104,7 +1104,7 @@
   "FIRE": {
    "rollup": {
     "revised_budget": 5752426.13,
-    "actual": 5643159.15,
+    "actual": 5645236.29,
     "original_budget": 5586722.13
    },
    "by_category": [
@@ -1117,19 +1117,19 @@
     {
      "name": "CONTRACTED SERVICES",
      "revised_budget": 211425.59,
-     "actual": 205003.72,
+     "actual": 205900.6,
      "original_budget": 146891.0
     },
     {
      "name": "SUPPLIES AND MATL",
      "revised_budget": 71172.77,
-     "actual": 65470.28,
+     "actual": 66036.2,
      "original_budget": 106133.0
     },
     {
      "name": "OTHER EXPENSE",
      "revised_budget": 29004.74,
-     "actual": 20356.94,
+     "actual": 20971.28,
      "original_budget": 46327.0
     },
     {
@@ -1149,7 +1149,7 @@
     {
      "name": "EXPENSES",
      "revised_budget": 340645.0,
-     "actual": 332622.84,
+     "actual": 334699.98,
      "original_budget": 340645.0
     },
     {
@@ -1187,7 +1187,7 @@
   "SEWER": {
    "rollup": {
     "revised_budget": 5544161.0,
-    "actual": 5215194.81,
+    "actual": 5216862.11,
     "original_budget": 5532269.0
    },
    "by_category": [
@@ -1200,19 +1200,19 @@
     {
      "name": "PROFESSIONAL SALARY",
      "revised_budget": 1178392.0,
-     "actual": 1086018.24,
+     "actual": 1086432.24,
      "original_budget": 1166500.0
     },
     {
      "name": "OTHER EXPENSE",
      "revised_budget": 468989.0,
-     "actual": 393460.13,
+     "actual": 393910.93,
      "original_budget": 468989.0
     },
     {
      "name": "CONTRACTED SERVICES",
      "revised_budget": 293192.0,
-     "actual": 206674.94,
+     "actual": 207477.44,
      "original_budget": 293192.0
     },
     {
@@ -1244,13 +1244,13 @@
     {
      "name": "SALARIES",
      "revised_budget": 1571131.0,
-     "actual": 1454288.79,
+     "actual": 1454702.79,
      "original_budget": 1559239.0
     },
     {
      "name": "EXPENSES",
      "revised_budget": 705285.0,
-     "actual": 493661.15,
+     "actual": 494914.45,
      "original_budget": 705285.0
     }
    ]
@@ -1258,7 +1258,7 @@
   "BROWN SCHOOL": {
    "rollup": {
     "revised_budget": 5476278.84,
-    "actual": 5290472.52,
+    "actual": 5291399.92,
     "original_budget": 5227512.0
    },
    "by_category": [
@@ -1283,7 +1283,7 @@
     {
      "name": "SUPPLIES AND MATL",
      "revised_budget": 75897.28,
-     "actual": 58764.54,
+     "actual": 59691.94,
      "original_budget": 77265.0
     },
     {
@@ -1303,7 +1303,7 @@
     {
      "name": "UNDEFINED",
      "revised_budget": 5476278.84,
-     "actual": 5290472.52,
+     "actual": 5291399.92,
      "original_budget": 5227512.0
     }
    ]
@@ -1311,7 +1311,7 @@
   "POLICE": {
    "rollup": {
     "revised_budget": 5303437.09,
-    "actual": 5224156.46,
+    "actual": 5226335.35,
     "original_budget": 4988272.09
    },
    "by_category": [
@@ -1330,19 +1330,19 @@
     {
      "name": "CONTRACTED SERVICES",
      "revised_budget": 126797.75,
-     "actual": 115072.6,
+     "actual": 115208.78,
      "original_budget": 108738.0
     },
     {
      "name": "SUPPLIES AND MATL",
      "revised_budget": 87788.0,
-     "actual": 77601.95,
+     "actual": 77788.06,
      "original_budget": 97113.0
     },
     {
      "name": "OTHER EXPENSE",
      "revised_budget": 49202.25,
-     "actual": 44728.22,
+     "actual": 46584.82,
      "original_budget": 50676.0
     }
    ],
@@ -1356,7 +1356,7 @@
     {
      "name": "EXPENSES",
      "revised_budget": 233788.0,
-     "actual": 207402.77,
+     "actual": 209581.66,
      "original_budget": 221527.0
     },
     {
@@ -1477,7 +1477,7 @@
   "PUBLIC WORKS": {
    "rollup": {
     "revised_budget": 3365281.69,
-    "actual": 2342550.7,
+    "actual": 2343340.64,
     "original_budget": 2646763.87
    },
    "by_category": [
@@ -1496,19 +1496,19 @@
     {
      "name": "CONTRACTED SERVICES",
      "revised_budget": 461701.91,
-     "actual": 148395.08,
+     "actual": 148304.71,
      "original_budget": 461349.21
     },
     {
      "name": "SUPPLIES AND MATL",
      "revised_budget": 194993.3,
-     "actual": 130188.29,
+     "actual": 130400.78,
      "original_budget": 196346.0
     },
     {
      "name": "OTHER EXPENSE",
      "revised_budget": 62080.0,
-     "actual": 43401.31,
+     "actual": 44069.13,
      "original_budget": 61080.0
     },
     {
@@ -1534,7 +1534,7 @@
     {
      "name": "EXPENSES",
      "revised_budget": 375680.0,
-     "actual": 238100.79,
+     "actual": 238497.73,
      "original_budget": 399680.0
     },
     {
@@ -1564,7 +1564,7 @@
     {
      "name": "PW MAINTAIN STREETS & SIDEWALK",
      "revised_budget": 73526.0,
-     "actual": 50213.01,
+     "actual": 50606.01,
      "original_budget": 49526.0
     },
     {
@@ -1596,14 +1596,14 @@
   "WASTE COLLECTION": {
    "rollup": {
     "revised_budget": 3085898.09,
-    "actual": 2953482.43,
+    "actual": 2955559.98,
     "original_budget": 2943402.09
    },
    "by_category": [
     {
      "name": "CONTRACTED SERVICES",
      "revised_budget": 2298584.97,
-     "actual": 2208744.04,
+     "actual": 2209902.33,
      "original_budget": 2327354.0
     },
     {
@@ -1621,7 +1621,7 @@
     {
      "name": "SUPPLIES AND MATL",
      "revised_budget": 98863.08,
-     "actual": 98642.3,
+     "actual": 99561.56,
      "original_budget": 71150.0
     },
     {
@@ -1635,7 +1635,7 @@
     {
      "name": "EXPENSES",
      "revised_budget": 2284004.0,
-     "actual": 2215472.41,
+     "actual": 2217549.96,
      "original_budget": 2284004.0
     },
     {
@@ -1702,14 +1702,14 @@
   "FINANCE": {
    "rollup": {
     "revised_budget": 2099530.93,
-    "actual": 1860769.16,
+    "actual": 1877436.27,
     "original_budget": 1942697.93
    },
    "by_category": [
     {
      "name": "CONTRACTED SERVICES",
      "revised_budget": 918600.0,
-     "actual": 926129.66,
+     "actual": 939353.86,
      "original_budget": 768600.0
     },
     {
@@ -1727,13 +1727,13 @@
     {
      "name": "OTHER EXPENSE",
      "revised_budget": 22500.0,
-     "actual": 15023.67,
+     "actual": 18445.6,
      "original_budget": 22500.0
     },
     {
      "name": "SUPPLIES AND MATL",
      "revised_budget": 14100.0,
-     "actual": 8700.78,
+     "actual": 8721.76,
      "original_budget": 14100.0
     }
    ],
@@ -1741,7 +1741,7 @@
     {
      "name": "EXPENSES",
      "revised_budget": 997127.0,
-     "actual": 957633.31,
+     "actual": 974300.42,
      "original_budget": 847127.0
     },
     {
@@ -1785,7 +1785,7 @@
   "ABBOT LIBRARY": {
    "rollup": {
     "revised_budget": 1501292.0,
-    "actual": 1415615.57,
+    "actual": 1415575.57,
     "original_budget": 1493292.0
    },
    "by_category": [
@@ -1810,7 +1810,7 @@
     {
      "name": "OTHER EXPENSE",
      "revised_budget": 600.0,
-     "actual": 0,
+     "actual": -40.0,
      "original_budget": 1425.0
     }
    ],
@@ -1824,7 +1824,7 @@
     {
      "name": "EXPENSES",
      "revised_budget": 350289.0,
-     "actual": 345239.0,
+     "actual": 345199.0,
      "original_budget": 345239.0
     }
    ]
@@ -1997,7 +1997,7 @@
   "PARKS & RECREATION": {
    "rollup": {
     "revised_budget": 1149141.26,
-    "actual": 1083225.43,
+    "actual": 1085591.78,
     "original_budget": 1045002.26
    },
    "by_category": [
@@ -2010,13 +2010,13 @@
     {
      "name": "CONTRACTED SERVICES",
      "revised_budget": 209729.09,
-     "actual": 184319.88,
+     "actual": 186189.99,
      "original_budget": 190831.0
     },
     {
      "name": "SUPPLIES AND MATL",
      "revised_budget": 98446.21,
-     "actual": 91692.07,
+     "actual": 92082.06,
      "original_budget": 101300.0
     },
     {
@@ -2028,7 +2028,7 @@
     {
      "name": "OTHER EXPENSE",
      "revised_budget": 3135.7,
-     "actual": 3035.7,
+     "actual": 3141.95,
      "original_budget": 3200.0
     }
    ],
@@ -2042,7 +2042,7 @@
     {
      "name": "EXPENSES",
      "revised_budget": 236750.0,
-     "actual": 213679.59,
+     "actual": 216045.94,
      "original_budget": 236750.0
     },
     {
@@ -2086,14 +2086,14 @@
   "PUBLIC BUILDINGS": {
    "rollup": {
     "revised_budget": 918311.65,
-    "actual": 540310.59,
+    "actual": 546093.7,
     "original_budget": 772111.65
    },
    "by_category": [
     {
      "name": "CONTRACTED SERVICES",
      "revised_budget": 660466.01,
-     "actual": 335234.9,
+     "actual": 340600.98,
      "original_budget": 589263.76
     },
     {
@@ -2111,7 +2111,7 @@
     {
      "name": "SUPPLIES AND MATL",
      "revised_budget": 18822.75,
-     "actual": 10192.64,
+     "actual": 10609.67,
      "original_budget": 17025.0
     },
     {
@@ -2125,7 +2125,7 @@
     {
      "name": "EXPENSES",
      "revised_budget": 222895.0,
-     "actual": 186309.31,
+     "actual": 189323.95,
      "original_budget": 149895.0
     },
     {
@@ -2149,7 +2149,7 @@
     {
      "name": "Art 10 2021 BUILDING IMPROV",
      "revised_budget": 116816.46,
-     "actual": 7926.41,
+     "actual": 10694.88,
      "original_budget": 116816.46
     },
     {
@@ -2181,7 +2181,7 @@
   "SELECT BOARD": {
    "rollup": {
     "revised_budget": 720316.8,
-    "actual": 542862.86,
+    "actual": 545060.93,
     "original_budget": 720316.8
    },
    "by_category": [
@@ -2194,19 +2194,19 @@
     {
      "name": "CONTRACTED SERVICES",
      "revised_budget": 181482.83,
-     "actual": 84392.21,
+     "actual": 84533.09,
      "original_budget": 183115.8
     },
     {
      "name": "OTHER EXPENSE",
      "revised_budget": 25054.83,
-     "actual": 22547.83,
+     "actual": 24593.03,
      "original_budget": 24213.0
     },
     {
      "name": "SUPPLIES AND MATL",
      "revised_budget": 9891.14,
-     "actual": 5892.26,
+     "actual": 5904.25,
      "original_budget": 9100.0
     }
    ],
@@ -2220,7 +2220,7 @@
     {
      "name": "EXPENSES",
      "revised_budget": 196163.0,
-     "actual": 109955.3,
+     "actual": 112153.37,
      "original_budget": 196163.0
     },
     {
@@ -2246,7 +2246,7 @@
   "CEMETERY": {
    "rollup": {
     "revised_budget": 703243.0,
-    "actual": 614907.0,
+    "actual": 615752.64,
     "original_budget": 518043.0
    },
    "by_category": [
@@ -2265,7 +2265,7 @@
     {
      "name": "CONTRACTED SERVICES",
      "revised_budget": 37077.7,
-     "actual": 22950.28,
+     "actual": 23476.92,
      "original_budget": 38289.0
     },
     {
@@ -2277,7 +2277,7 @@
     {
      "name": "OTHER EXPENSE",
      "revised_budget": 1217.42,
-     "actual": 634.86,
+     "actual": 953.86,
      "original_budget": 1010.0
     }
    ],
@@ -2297,7 +2297,7 @@
     {
      "name": "EXPENSES",
      "revised_budget": 35373.0,
-     "actual": 27082.52,
+     "actual": 27928.16,
      "original_budget": 35373.0
     },
     {
@@ -2358,7 +2358,7 @@
   "SNOW REMOVAL": {
    "rollup": {
     "revised_budget": 687658.0,
-    "actual": 687053.81,
+    "actual": 687657.22,
     "original_budget": 105000.0
    },
    "by_category": [
@@ -2377,7 +2377,7 @@
     {
      "name": "CONTRACTED SERVICES",
      "revised_budget": 55861.0,
-     "actual": 92565.51,
+     "actual": 93168.92,
      "original_budget": 20861.0
     },
     {
@@ -2397,7 +2397,7 @@
     {
      "name": "EXPENSES",
      "revised_budget": 321565.6,
-     "actual": 320962.19,
+     "actual": 321565.6,
      "original_budget": 55100.0
     }
    ]
@@ -2405,7 +2405,7 @@
   "COMMUNITY DEVELOP AND PLANNING": {
    "rollup": {
     "revised_budget": 435831.0,
-    "actual": 402420.31,
+    "actual": 402540.31,
     "original_budget": 494402.0
    },
    "by_category": [
@@ -2418,7 +2418,7 @@
     {
      "name": "CONTRACTED SERVICES",
      "revised_budget": 31206.0,
-     "actual": 11290.32,
+     "actual": 11410.32,
      "original_budget": 31206.0
     },
     {
@@ -2438,7 +2438,7 @@
     {
      "name": "EXPENSES",
      "revised_budget": 37706.0,
-     "actual": 13528.44,
+     "actual": 13648.44,
      "original_budget": 37706.0
     }
    ]
@@ -2481,7 +2481,7 @@
   "COUNCIL ON AGING": {
    "rollup": {
     "revised_budget": 426160.0,
-    "actual": 420641.54,
+    "actual": 422889.15,
     "original_budget": 423460.0
    },
    "by_category": [
@@ -2494,19 +2494,19 @@
     {
      "name": "CONTRACTED SERVICES",
      "revised_budget": 10759.0,
-     "actual": 9089.42,
+     "actual": 9160.37,
      "original_budget": 10759.0
     },
     {
      "name": "OTHER EXPENSE",
      "revised_budget": 10000.0,
-     "actual": 10277.05,
+     "actual": 10546.26,
      "original_budget": 10000.0
     },
     {
      "name": "SUPPLIES AND MATL",
      "revised_budget": 5500.0,
-     "actual": 3614.82,
+     "actual": 5522.27,
      "original_budget": 5500.0
     }
    ],
@@ -2520,7 +2520,7 @@
     {
      "name": "EXPENSES",
      "revised_budget": 26259.0,
-     "actual": 22981.29,
+     "actual": 25228.9,
      "original_budget": 26259.0
     }
    ]
@@ -2575,7 +2575,7 @@
   "HEALTH": {
    "rollup": {
     "revised_budget": 335641.0,
-    "actual": 315857.37,
+    "actual": 316360.56,
     "original_budget": 326141.0
    },
    "by_category": [
@@ -2588,7 +2588,7 @@
     {
      "name": "CONTRACTED SERVICES",
      "revised_budget": 77528.62,
-     "actual": 72978.03,
+     "actual": 73186.22,
      "original_budget": 77899.0
     },
     {
@@ -2600,7 +2600,7 @@
     {
      "name": "OTHER EXPENSE",
      "revised_budget": 2932.0,
-     "actual": 406.9,
+     "actual": 701.9,
      "original_budget": 2932.0
     },
     {
@@ -2620,7 +2620,7 @@
     {
      "name": "EXPENSES",
      "revised_budget": 87481.0,
-     "actual": 79831.79,
+     "actual": 80334.98,
      "original_budget": 87481.0
     },
     {
@@ -2640,7 +2640,7 @@
   "HUMAN RESOURCES": {
    "rollup": {
     "revised_budget": 335522.0,
-    "actual": 290523.39,
+    "actual": 323963.12,
     "original_budget": 294927.0
    },
    "by_category": [
@@ -2653,7 +2653,7 @@
     {
      "name": "CONTRACTED SERVICES",
      "revised_budget": 46000.0,
-     "actual": 4275.0,
+     "actual": 37714.73,
      "original_budget": 11000.0
     },
     {
@@ -2679,7 +2679,7 @@
     {
      "name": "EXPENSES",
      "revised_budget": 50000.0,
-     "actual": 5004.48,
+     "actual": 38444.21,
      "original_budget": 15000.0
     }
    ]
@@ -2734,7 +2734,7 @@
   "VETERANS SERVICES": {
    "rollup": {
     "revised_budget": 149830.0,
-    "actual": 116762.12,
+    "actual": 119242.15,
     "original_budget": 148525.0
    },
    "by_category": [
@@ -2747,19 +2747,19 @@
     {
      "name": "OTHER EXPENSE",
      "revised_budget": 67250.0,
-     "actual": 38507.75,
+     "actual": 40455.69,
      "original_budget": 67250.0
     },
     {
      "name": "SUPPLIES AND MATL",
      "revised_budget": 3005.0,
-     "actual": 625.48,
+     "actual": 821.9,
      "original_budget": 1700.0
     },
     {
      "name": "CONTRACTED SERVICES",
      "revised_budget": 850.0,
-     "actual": 608.22,
+     "actual": 943.89,
      "original_budget": 850.0
     }
    ],
@@ -2779,7 +2779,7 @@
     {
      "name": "EXPENSES",
      "revised_budget": 6105.0,
-     "actual": 2723.27,
+     "actual": 5203.3,
      "original_budget": 4800.0
     }
    ]
@@ -2874,14 +2874,7 @@
      "original_budget": 444000.0
     }
    ],
-   "by_division": [
-    {
-     "name": "EXPENSES",
-     "revised_budget": 27358.0,
-     "actual": 0,
-     "original_budget": 444000.0
-    }
-   ]
+   "by_division": []
   },
   "PLANNING BOARD": {
    "rollup": {
@@ -2938,7 +2931,7 @@
   "MEMORIAL & VETERANS DAY": {
    "rollup": {
     "revised_budget": 7550.0,
-    "actual": 5072.5,
+    "actual": 5109.47,
     "original_budget": 7550.0
    },
    "by_category": [
@@ -2957,7 +2950,7 @@
     {
      "name": "OTHER EXPENSE",
      "revised_budget": 500.0,
-     "actual": 0,
+     "actual": 36.97,
      "original_budget": 500.0
     }
    ],
@@ -2965,7 +2958,7 @@
     {
      "name": "EXPENSES",
      "revised_budget": 7550.0,
-     "actual": 5072.5,
+     "actual": 5109.47,
      "original_budget": 7550.0
     }
    ]
@@ -3036,14 +3029,7 @@
      "original_budget": 2100.0
     }
    ],
-   "by_division": [
-    {
-     "name": "EXPENSES",
-     "revised_budget": 2100.0,
-     "actual": 0,
-     "original_budget": 2100.0
-    }
-   ]
+   "by_division": []
   },
   "MODERATOR": {
    "rollup": {
@@ -3155,7 +3141,7 @@
   "PROFESSIONAL SALARY": {
    "rollup": {
     "revised_budget": 52732098.38,
-    "actual": 53651533.98,
+    "actual": 53652722.98,
     "original_budget": 52634082.0
    },
    "by_fund": [
@@ -3174,13 +3160,13 @@
     {
      "name": "SEWER ENTERPRISE OPERATING",
      "revised_budget": 1178392.0,
-     "actual": 1086018.24,
+     "actual": 1086432.24,
      "original_budget": 1166500.0
     },
     {
      "name": "WATER ENTERPRISE OPERATING",
      "revised_budget": 1162019.0,
-     "actual": 1117109.5,
+     "actual": 1117884.5,
      "original_budget": 1149981.0
     },
     {
@@ -3254,13 +3240,13 @@
     {
      "name": "SEWER",
      "revised_budget": 1178392.0,
-     "actual": 1086018.24,
+     "actual": 1086432.24,
      "original_budget": 1166500.0
     },
     {
      "name": "WATER",
      "revised_budget": 1162019.0,
-     "actual": 1117109.5,
+     "actual": 1117884.5,
      "original_budget": 1149981.0
     },
     {
@@ -3400,32 +3386,32 @@
   "OTHER EXPENSE": {
    "rollup": {
     "revised_budget": 34361533.27,
-    "actual": 35946590.18,
+    "actual": 35964778.65,
     "original_budget": 34515101.0
    },
    "by_fund": [
     {
      "name": "GENERAL FUND - TOWN",
      "revised_budget": 31124624.8,
-     "actual": 30876407.76,
+     "actual": 30887948.02,
      "original_budget": 31798623.0
     },
     {
      "name": "GENERAL FUND - SCHOOL",
      "revised_budget": 1335568.47,
-     "actual": 1098238.81,
+     "actual": 1104236.22,
      "original_budget": 815138.0
     },
     {
      "name": "WATER ENTERPRISE OPERATING",
      "revised_budget": 1171721.0,
-     "actual": 1060127.0,
+     "actual": 1060327.0,
      "original_budget": 1171721.0
     },
     {
      "name": "SEWER ENTERPRISE OPERATING",
      "revised_budget": 468989.0,
-     "actual": 393460.13,
+     "actual": 393910.93,
      "original_budget": 468989.0
     },
     {
@@ -3457,19 +3443,19 @@
     {
      "name": "DISTRICTWIDE",
      "revised_budget": 1210834.75,
-     "actual": 1011214.3,
+     "actual": 1016431.84,
      "original_budget": 700182.0
     },
     {
      "name": "WATER",
      "revised_budget": 1171721.0,
-     "actual": 1060127.0,
+     "actual": 1060327.0,
      "original_budget": 1171721.0
     },
     {
      "name": "SEWER",
      "revised_budget": 468989.0,
-     "actual": 393460.13,
+     "actual": 393910.93,
      "original_budget": 468989.0
     },
     {
@@ -3487,31 +3473,31 @@
     {
      "name": "HIGH SCHOOL",
      "revised_budget": 70249.0,
-     "actual": 58330.58,
+     "actual": 58405.58,
      "original_budget": 64983.0
     },
     {
      "name": "VETERANS SERVICES",
      "revised_budget": 67250.0,
-     "actual": 38507.75,
+     "actual": 40455.69,
      "original_budget": 67250.0
     },
     {
      "name": "PUBLIC WORKS",
      "revised_budget": 62080.0,
-     "actual": 43401.31,
+     "actual": 44069.13,
      "original_budget": 61080.0
     },
     {
      "name": "POLICE",
      "revised_budget": 49202.25,
-     "actual": 44728.22,
+     "actual": 46584.82,
      "original_budget": 50676.0
     },
     {
      "name": "FIRE",
      "revised_budget": 29004.74,
-     "actual": 20356.94,
+     "actual": 20971.28,
      "original_budget": 46327.0
     },
     {
@@ -3523,19 +3509,19 @@
     {
      "name": "SELECT BOARD",
      "revised_budget": 25054.83,
-     "actual": 22547.83,
+     "actual": 24593.03,
      "original_budget": 24213.0
     },
     {
      "name": "FINANCE",
      "revised_budget": 22500.0,
-     "actual": 15023.67,
+     "actual": 18445.6,
      "original_budget": 22500.0
     },
     {
      "name": "MIDDLE SCHOOL",
      "revised_budget": 16577.0,
-     "actual": 10384.46,
+     "actual": 11089.33,
      "original_budget": 16577.0
     },
     {
@@ -3565,7 +3551,7 @@
     {
      "name": "COUNCIL ON AGING",
      "revised_budget": 10000.0,
-     "actual": 10277.05,
+     "actual": 10546.26,
      "original_budget": 10000.0
     },
     {
@@ -3577,13 +3563,13 @@
     {
      "name": "PARKS & RECREATION",
      "revised_budget": 3135.7,
-     "actual": 3035.7,
+     "actual": 3141.95,
      "original_budget": 3200.0
     },
     {
      "name": "HEALTH",
      "revised_budget": 2932.0,
-     "actual": 406.9,
+     "actual": 701.9,
      "original_budget": 2932.0
     },
     {
@@ -3601,7 +3587,7 @@
     {
      "name": "CEMETERY",
      "revised_budget": 1217.42,
-     "actual": 634.86,
+     "actual": 953.86,
      "original_budget": 1010.0
     },
     {
@@ -3613,13 +3599,13 @@
     {
      "name": "ABBOT LIBRARY",
      "revised_budget": 600.0,
-     "actual": 0,
+     "actual": -40.0,
      "original_budget": 1425.0
     },
     {
      "name": "MEMORIAL & VETERANS DAY",
      "revised_budget": 500.0,
-     "actual": 0,
+     "actual": 36.97,
      "original_budget": 500.0
     },
     {
@@ -3657,26 +3643,26 @@
   "CONTRACTED SERVICES": {
    "rollup": {
     "revised_budget": 15356605.57,
-    "actual": 23679342.56,
+    "actual": 23748309.79,
     "original_budget": 14399193.77
    },
    "by_fund": [
     {
      "name": "GENERAL FUND - SCHOOL",
      "revised_budget": 7940853.0,
-     "actual": 8690938.24,
+     "actual": 8699042.65,
      "original_budget": 7948732.0
     },
     {
      "name": "GENERAL FUND - TOWN",
      "revised_budget": 5152427.8,
-     "actual": 4763266.29,
+     "actual": 4818504.66,
      "original_budget": 4814460.0
     },
     {
      "name": "GENERAL FUND - TAX ARTICLES",
      "revised_budget": 1370532.77,
-     "actual": 801026.05,
+     "actual": 803794.52,
      "original_budget": 743209.77
     },
     {
@@ -3688,13 +3674,13 @@
     {
      "name": "SEWER ENTERPRISE OPERATING",
      "revised_budget": 293192.0,
-     "actual": 206674.94,
+     "actual": 207477.44,
      "original_budget": 293192.0
     },
     {
      "name": "WATER ENTERPRISE OPERATING",
      "revised_budget": 239600.0,
-     "actual": 133790.78,
+     "actual": 135844.26,
      "original_budget": 239600.0
     },
     {
@@ -3708,25 +3694,25 @@
     {
      "name": "DISTRICTWIDE",
      "revised_budget": 7735892.0,
-     "actual": 8530660.08,
+     "actual": 8535439.17,
      "original_budget": 9309954.0
     },
     {
      "name": "WASTE COLLECTION",
      "revised_budget": 2298584.97,
-     "actual": 2208744.04,
+     "actual": 2209902.33,
      "original_budget": 2327354.0
     },
     {
      "name": "FINANCE",
      "revised_budget": 918600.0,
-     "actual": 926129.66,
+     "actual": 939353.86,
      "original_budget": 768600.0
     },
     {
      "name": "PUBLIC BUILDINGS",
      "revised_budget": 660466.01,
-     "actual": 335234.9,
+     "actual": 340600.98,
      "original_budget": 589263.76
     },
     {
@@ -3738,7 +3724,7 @@
     {
      "name": "PUBLIC WORKS",
      "revised_budget": 461701.91,
-     "actual": 148395.08,
+     "actual": 148304.71,
      "original_budget": 461349.21
     },
     {
@@ -3750,37 +3736,37 @@
     {
      "name": "SEWER",
      "revised_budget": 293192.0,
-     "actual": 206674.94,
+     "actual": 207477.44,
      "original_budget": 293192.0
     },
     {
      "name": "WATER",
      "revised_budget": 239600.0,
-     "actual": 133790.78,
+     "actual": 135844.26,
      "original_budget": 239600.0
     },
     {
      "name": "FIRE",
      "revised_budget": 211425.59,
-     "actual": 205003.72,
+     "actual": 205900.6,
      "original_budget": 146891.0
     },
     {
      "name": "PARKS & RECREATION",
      "revised_budget": 209729.09,
-     "actual": 184319.88,
+     "actual": 186189.99,
      "original_budget": 190831.0
     },
     {
      "name": "HIGH SCHOOL",
      "revised_budget": 181577.0,
-     "actual": 151006.19,
+     "actual": 153004.51,
      "original_budget": -1382999.0
     },
     {
      "name": "SELECT BOARD",
      "revised_budget": 181482.83,
-     "actual": 84392.21,
+     "actual": 84533.09,
      "original_budget": 183115.8
     },
     {
@@ -3792,7 +3778,7 @@
     {
      "name": "POLICE",
      "revised_budget": 126797.75,
-     "actual": 115072.6,
+     "actual": 115208.78,
      "original_budget": 108738.0
     },
     {
@@ -3810,7 +3796,7 @@
     {
      "name": "HEALTH",
      "revised_budget": 77528.62,
-     "actual": 72978.03,
+     "actual": 73186.22,
      "original_budget": 77899.0
     },
     {
@@ -3828,25 +3814,25 @@
     {
      "name": "SNOW REMOVAL",
      "revised_budget": 55861.0,
-     "actual": 92565.51,
+     "actual": 93168.92,
      "original_budget": 20861.0
     },
     {
      "name": "HUMAN RESOURCES",
      "revised_budget": 46000.0,
-     "actual": 4275.0,
+     "actual": 37714.73,
      "original_budget": 11000.0
     },
     {
      "name": "CEMETERY",
      "revised_budget": 37077.7,
-     "actual": 22950.28,
+     "actual": 23476.92,
      "original_budget": 38289.0
     },
     {
      "name": "COMMUNITY DEVELOP AND PLANNING",
      "revised_budget": 31206.0,
-     "actual": 11290.32,
+     "actual": 11410.32,
      "original_budget": 31206.0
     },
     {
@@ -3858,7 +3844,7 @@
     {
      "name": "MIDDLE SCHOOL",
      "revised_budget": 15147.0,
-     "actual": 7839.73,
+     "actual": 9166.73,
      "original_budget": 13107.0
     },
     {
@@ -3870,7 +3856,7 @@
     {
      "name": "COUNCIL ON AGING",
      "revised_budget": 10759.0,
-     "actual": 9089.42,
+     "actual": 9160.37,
      "original_budget": 10759.0
     },
     {
@@ -3906,7 +3892,7 @@
     {
      "name": "VETERANS SERVICES",
      "revised_budget": 850.0,
-     "actual": 608.22,
+     "actual": 943.89,
      "original_budget": 850.0
     },
     {
@@ -4008,49 +3994,12 @@
      "original_budget": 6449488.0
     }
    ],
-   "by_department": [
-    {
-     "name": "DISTRICTWIDE",
-     "revised_budget": 1635700.16,
-     "actual": 1695407.45,
-     "original_budget": 3212835.0
-    },
-    {
-     "name": "HIGH SCHOOL",
-     "revised_budget": 1099167.0,
-     "actual": 853402.92,
-     "original_budget": 708661.0
-    },
-    {
-     "name": "GLOVER SCHOOL",
-     "revised_budget": 1060474.0,
-     "actual": 922439.5,
-     "original_budget": 736873.0
-    },
-    {
-     "name": "VILLAGE SCHOOL",
-     "revised_budget": 1012293.0,
-     "actual": 1123657.41,
-     "original_budget": 651178.0
-    },
-    {
-     "name": "BROWN SCHOOL",
-     "revised_budget": 964511.88,
-     "actual": 815845.94,
-     "original_budget": 649350.0
-    },
-    {
-     "name": "MIDDLE SCHOOL",
-     "revised_budget": 799164.0,
-     "actual": 726481.63,
-     "original_budget": 490591.0
-    }
-   ]
+   "by_department": []
   },
   "CAPITAL": {
    "rollup": {
     "revised_budget": 3311275.11,
-    "actual": 2126916.01,
+    "actual": 2128032.99,
     "original_budget": 1477347.35
    },
    "by_fund": [
@@ -4069,7 +4018,7 @@
     {
      "name": "GENERAL FUND - SCHOOL",
      "revised_budget": 106178.0,
-     "actual": 227893.54,
+     "actual": 229010.52,
      "original_budget": 94994.0
     },
     {
@@ -4149,7 +4098,7 @@
     {
      "name": "DISTRICTWIDE",
      "revised_budget": 85100.0,
-     "actual": 223995.62,
+     "actual": 225046.6,
      "original_budget": 85100.0
     },
     {
@@ -4179,7 +4128,7 @@
     {
      "name": "HIGH SCHOOL",
      "revised_budget": 9078.0,
-     "actual": 156.55,
+     "actual": 222.55,
      "original_budget": 9894.0
     },
     {
@@ -4199,26 +4148,26 @@
   "SUPPLIES AND MATL": {
    "rollup": {
     "revised_budget": 2642948.8,
-    "actual": 2423472.41,
+    "actual": 2439886.95,
     "original_budget": 2147014.0
    },
    "by_fund": [
     {
      "name": "GENERAL FUND - SCHOOL",
      "revised_budget": 1219582.53,
-     "actual": 1084716.46,
+     "actual": 1096101.51,
      "original_budget": 934244.0
     },
     {
      "name": "GENERAL FUND - TOWN",
      "revised_budget": 1123966.27,
-     "actual": 945979.42,
+     "actual": 950807.06,
      "original_budget": 913370.0
     },
     {
      "name": "WATER ENTERPRISE OPERATING",
      "revised_budget": 145700.0,
-     "actual": 107665.34,
+     "actual": 107867.19,
      "original_budget": 145700.0
     },
     {
@@ -4244,7 +4193,7 @@
     {
      "name": "DISTRICTWIDE",
      "revised_budget": 699769.25,
-     "actual": 674554.76,
+     "actual": 683042.53,
      "original_budget": 395068.0
     },
     {
@@ -4256,13 +4205,13 @@
     {
      "name": "HIGH SCHOOL",
      "revised_budget": 228443.0,
-     "actual": 193305.33,
+     "actual": 193561.77,
      "original_budget": 224265.0
     },
     {
      "name": "PUBLIC WORKS",
      "revised_budget": 194993.3,
-     "actual": 130188.29,
+     "actual": 130400.78,
      "original_budget": 196346.0
     },
     {
@@ -4274,7 +4223,7 @@
     {
      "name": "WATER",
      "revised_budget": 145700.0,
-     "actual": 107665.34,
+     "actual": 107867.19,
      "original_budget": 145700.0
     },
     {
@@ -4286,37 +4235,37 @@
     {
      "name": "VILLAGE SCHOOL",
      "revised_budget": 99428.0,
-     "actual": 55530.81,
+     "actual": 55988.39,
      "original_budget": 111628.0
     },
     {
      "name": "WASTE COLLECTION",
      "revised_budget": 98863.08,
-     "actual": 98642.3,
+     "actual": 99561.56,
      "original_budget": 71150.0
     },
     {
      "name": "PARKS & RECREATION",
      "revised_budget": 98446.21,
-     "actual": 91692.07,
+     "actual": 92082.06,
      "original_budget": 101300.0
     },
     {
      "name": "POLICE",
      "revised_budget": 87788.0,
-     "actual": 77601.95,
+     "actual": 77788.06,
      "original_budget": 97113.0
     },
     {
      "name": "BROWN SCHOOL",
      "revised_budget": 75897.28,
-     "actual": 58764.54,
+     "actual": 59691.94,
      "original_budget": 77265.0
     },
     {
      "name": "FIRE",
      "revised_budget": 71172.77,
-     "actual": 65470.28,
+     "actual": 66036.2,
      "original_budget": 106133.0
     },
     {
@@ -4328,7 +4277,7 @@
     {
      "name": "MIDDLE SCHOOL",
      "revised_budget": 48940.0,
-     "actual": 39171.39,
+     "actual": 40427.25,
      "original_budget": 58442.0
     },
     {
@@ -4352,19 +4301,19 @@
     {
      "name": "PUBLIC BUILDINGS",
      "revised_budget": 18822.75,
-     "actual": 10192.64,
+     "actual": 10609.67,
      "original_budget": 17025.0
     },
     {
      "name": "FINANCE",
      "revised_budget": 14100.0,
-     "actual": 8700.78,
+     "actual": 8721.76,
      "original_budget": 14100.0
     },
     {
      "name": "SELECT BOARD",
      "revised_budget": 9891.14,
-     "actual": 5892.26,
+     "actual": 5904.25,
      "original_budget": 9100.0
     },
     {
@@ -4394,7 +4343,7 @@
     {
      "name": "COUNCIL ON AGING",
      "revised_budget": 5500.0,
-     "actual": 3614.82,
+     "actual": 5522.27,
      "original_budget": 5500.0
     },
     {
@@ -4418,7 +4367,7 @@
     {
      "name": "VETERANS SERVICES",
      "revised_budget": 3005.0,
-     "actual": 625.48,
+     "actual": 821.9,
      "original_budget": 1700.0
     },
     {
@@ -4605,14 +4554,14 @@
   "UNDEFINED": {
    "rollup": {
     "revised_budget": 49120287.0,
-    "actual": 48022726.38,
+    "actual": 48049330.23,
     "original_budget": 49120287.0
    },
    "by_fund": [
     {
      "name": "GENERAL FUND - SCHOOL",
      "revised_budget": 49120287.0,
-     "actual": 48022726.38,
+     "actual": 48049330.23,
      "original_budget": 49120287.0
     }
    ],
@@ -4620,31 +4569,31 @@
     {
      "name": "DISTRICTWIDE",
      "revised_budget": 14574494.16,
-     "actual": 14910920.14,
+     "actual": 14930455.52,
      "original_budget": 17832596.0
     },
     {
      "name": "HIGH SCHOOL",
      "revised_budget": 11158028.0,
-     "actual": 10752428.99,
+     "actual": 10754824.75,
      "original_budget": 9105277.0
     },
     {
      "name": "VILLAGE SCHOOL",
      "revised_budget": 7679662.0,
-     "actual": 7378153.17,
+     "actual": 7378610.75,
      "original_budget": 7301893.0
     },
     {
      "name": "MIDDLE SCHOOL",
      "revised_budget": 5857003.0,
-     "actual": 5530443.09,
+     "actual": 5533730.82,
      "original_budget": 5569396.0
     },
     {
      "name": "BROWN SCHOOL",
      "revised_budget": 5476278.84,
-     "actual": 5290472.52,
+     "actual": 5291399.92,
      "original_budget": 5227512.0
     },
     {
@@ -4664,7 +4613,7 @@
   "SALARIES": {
    "rollup": {
     "revised_budget": 23305708.4,
-    "actual": 26191485.44,
+    "actual": 26192674.44,
     "original_budget": 22737663.0
    },
    "by_fund": [
@@ -4677,13 +4626,13 @@
     {
      "name": "WATER ENTERPRISE OPERATING",
      "revised_budget": 1620300.0,
-     "actual": 1577955.45,
+     "actual": 1578730.45,
      "original_budget": 1608262.0
     },
     {
      "name": "SEWER ENTERPRISE OPERATING",
      "revised_budget": 1571131.0,
-     "actual": 1454288.79,
+     "actual": 1454702.79,
      "original_budget": 1559239.0
     },
     {
@@ -4721,13 +4670,13 @@
     {
      "name": "WATER",
      "revised_budget": 1620300.0,
-     "actual": 1577955.45,
+     "actual": 1578730.45,
      "original_budget": 1608262.0
     },
     {
      "name": "SEWER",
      "revised_budget": 1571131.0,
-     "actual": 1454288.79,
+     "actual": 1454702.79,
      "original_budget": 1559239.0
     },
     {
@@ -4861,26 +4810,26 @@
   "EXPENSES": {
    "rollup": {
     "revised_budget": 21225346.6,
-    "actual": 30503602.32,
+    "actual": 30578524.22,
     "original_budget": 20424150.0
    },
    "by_fund": [
     {
      "name": "GENERAL FUND - TOWN",
      "revised_budget": 19400687.6,
-     "actual": 18148928.4,
+     "actual": 18220141.67,
      "original_budget": 18599491.0
     },
     {
      "name": "WATER ENTERPRISE OPERATING",
      "revised_budget": 781393.0,
-     "actual": 479495.43,
+     "actual": 481950.76,
      "original_budget": 781393.0
     },
     {
      "name": "SEWER ENTERPRISE OPERATING",
      "revised_budget": 705285.0,
-     "actual": 493661.15,
+     "actual": 494914.45,
      "original_budget": 705285.0
     },
     {
@@ -4912,7 +4861,7 @@
     {
      "name": "WASTE COLLECTION",
      "revised_budget": 2284004.0,
-     "actual": 2215472.41,
+     "actual": 2217549.96,
      "original_budget": 2284004.0
     },
     {
@@ -4924,37 +4873,37 @@
     {
      "name": "FINANCE",
      "revised_budget": 997127.0,
-     "actual": 957633.31,
+     "actual": 974300.42,
      "original_budget": 847127.0
     },
     {
      "name": "WATER",
      "revised_budget": 781393.0,
-     "actual": 479495.43,
+     "actual": 481950.76,
      "original_budget": 781393.0
     },
     {
      "name": "SEWER",
      "revised_budget": 705285.0,
-     "actual": 493661.15,
+     "actual": 494914.45,
      "original_budget": 705285.0
     },
     {
      "name": "PUBLIC WORKS",
      "revised_budget": 375680.0,
-     "actual": 238100.79,
+     "actual": 238497.73,
      "original_budget": 399680.0
     },
     {
      "name": "ABBOT LIBRARY",
      "revised_budget": 350289.0,
-     "actual": 345239.0,
+     "actual": 345199.0,
      "original_budget": 345239.0
     },
     {
      "name": "FIRE",
      "revised_budget": 340645.0,
-     "actual": 332622.84,
+     "actual": 334699.98,
      "original_budget": 340645.0
     },
     {
@@ -4966,31 +4915,31 @@
     {
      "name": "SNOW REMOVAL",
      "revised_budget": 321565.6,
-     "actual": 320962.19,
+     "actual": 321565.6,
      "original_budget": 55100.0
     },
     {
      "name": "PARKS & RECREATION",
      "revised_budget": 236750.0,
-     "actual": 213679.59,
+     "actual": 216045.94,
      "original_budget": 236750.0
     },
     {
      "name": "POLICE",
      "revised_budget": 233788.0,
-     "actual": 207402.77,
+     "actual": 209581.66,
      "original_budget": 221527.0
     },
     {
      "name": "PUBLIC BUILDINGS",
      "revised_budget": 222895.0,
-     "actual": 186309.31,
+     "actual": 189323.95,
      "original_budget": 149895.0
     },
     {
      "name": "SELECT BOARD",
      "revised_budget": 196163.0,
-     "actual": 109955.3,
+     "actual": 112153.37,
      "original_budget": 196163.0
     },
     {
@@ -5020,13 +4969,13 @@
     {
      "name": "HEALTH",
      "revised_budget": 87481.0,
-     "actual": 79831.79,
+     "actual": 80334.98,
      "original_budget": 87481.0
     },
     {
      "name": "HUMAN RESOURCES",
      "revised_budget": 50000.0,
-     "actual": 5004.48,
+     "actual": 38444.21,
      "original_budget": 15000.0
     },
     {
@@ -5038,13 +4987,13 @@
     {
      "name": "COMMUNITY DEVELOP AND PLANNING",
      "revised_budget": 37706.0,
-     "actual": 13528.44,
+     "actual": 13648.44,
      "original_budget": 37706.0
     },
     {
      "name": "CEMETERY",
      "revised_budget": 35373.0,
-     "actual": 27082.52,
+     "actual": 27928.16,
      "original_budget": 35373.0
     },
     {
@@ -5056,7 +5005,7 @@
     {
      "name": "COUNCIL ON AGING",
      "revised_budget": 26259.0,
-     "actual": 22981.29,
+     "actual": 25228.9,
      "original_budget": 26259.0
     },
     {
@@ -5074,7 +5023,7 @@
     {
      "name": "MEMORIAL & VETERANS DAY",
      "revised_budget": 7550.0,
-     "actual": 5072.5,
+     "actual": 5109.47,
      "original_budget": 7550.0
     },
     {
@@ -5086,7 +5035,7 @@
     {
      "name": "VETERANS SERVICES",
      "revised_budget": 6105.0,
-     "actual": 2723.27,
+     "actual": 5203.3,
      "original_budget": 4800.0
     },
     {
@@ -5591,14 +5540,14 @@
   "Art 10 2021 BUILDING IMPROV": {
    "rollup": {
     "revised_budget": 116816.46,
-    "actual": 7926.41,
+    "actual": 10694.88,
     "original_budget": 116816.46
    },
    "by_fund": [
     {
      "name": "GENERAL FUND - TAX ARTICLES",
      "revised_budget": 116816.46,
-     "actual": 7926.41,
+     "actual": 10694.88,
      "original_budget": 116816.46
     }
    ],
@@ -5606,7 +5555,7 @@
     {
      "name": "PUBLIC BUILDINGS",
      "revised_budget": 116816.46,
-     "actual": 7926.41,
+     "actual": 10694.88,
      "original_budget": 116816.46
     }
    ]
@@ -5736,14 +5685,14 @@
   "PW MAINTAIN STREETS & SIDEWALK": {
    "rollup": {
     "revised_budget": 73526.0,
-    "actual": 50213.01,
+    "actual": 50606.01,
     "original_budget": 49526.0
    },
    "by_fund": [
     {
      "name": "GENERAL FUND - TOWN",
      "revised_budget": 73526.0,
-     "actual": 50213.01,
+     "actual": 50606.01,
      "original_budget": 49526.0
     }
    ],
@@ -5751,7 +5700,7 @@
     {
      "name": "PUBLIC WORKS",
      "revised_budget": 73526.0,
-     "actual": 50213.01,
+     "actual": 50606.01,
      "original_budget": 49526.0
     }
    ]
@@ -6736,7 +6685,7 @@
    {
     "name": "EDUCATIONAL SOFTWARE",
     "revised_budget": 227969.75,
-    "actual": 256236.82,
+    "actual": 257108.99,
     "original_budget": 267691.0
    },
    {
@@ -6766,25 +6715,31 @@
    {
     "name": "OTHER MISC EXPENSE",
     "revised_budget": 26000.0,
-    "actual": 4353.29,
+    "actual": 5152.15,
     "original_budget": 62641.0
    },
    {
     "name": "IN-STATE TRAVEL",
     "revised_budget": 21600.0,
-    "actual": 12438.43,
+    "actual": 14777.14,
     "original_budget": 31850.0
    },
    {
     "name": "IN-STATE CONFERENCE",
     "revised_budget": 10250.0,
-    "actual": 8023.97,
+    "actual": 8582.84,
     "original_budget": 0
    },
    {
     "name": "SCHOOLS PCARD",
     "revised_budget": 0,
     "actual": 0,
+    "original_budget": 0
+   },
+   {
+    "name": "DUES AND MEMBERSHIPS",
+    "revised_budget": 0,
+    "actual": 648.93,
     "original_budget": 0
    }
   ],
@@ -6822,13 +6777,13 @@
    {
     "name": "R&M BUILDING AND GROUNDS",
     "revised_budget": 557089.0,
-    "actual": 781448.9,
+    "actual": 781690.9,
     "original_budget": 557089.0
    },
    {
     "name": "GAS USED FOR HEAT",
     "revised_budget": 489840.0,
-    "actual": 523075.32,
+    "actual": 523375.32,
     "original_budget": 489840.0
    },
    {
@@ -6846,7 +6801,7 @@
    {
     "name": "OTHER PROF & TECHNICAL",
     "revised_budget": 167838.0,
-    "actual": 395600.94,
+    "actual": 397435.21,
     "original_budget": 18000.0
    },
    {
@@ -6858,7 +6813,7 @@
    {
     "name": "R&M MOTOR VEHICLES",
     "revised_budget": 73905.0,
-    "actual": 75556.11,
+    "actual": 77726.54,
     "original_budget": 58905.0
    },
    {
@@ -6882,7 +6837,7 @@
    {
     "name": "PROFESSIONAL DEVELOPMENT",
     "revised_budget": 8500.0,
-    "actual": 6461.19,
+    "actual": 6693.58,
     "original_budget": 2500.0
    },
    {
@@ -6994,7 +6949,7 @@
    {
     "name": "COMPUTER EQUIPMENT",
     "revised_budget": 80000.0,
-    "actual": 223995.62,
+    "actual": 225046.6,
     "original_budget": 80000.0
    },
    {
@@ -7008,25 +6963,25 @@
    {
     "name": "EDUCATIONAL SUPPLIES",
     "revised_budget": 307401.25,
-    "actual": 305784.43,
+    "actual": 307511.23,
     "original_budget": 14520.0
    },
    {
     "name": "BLDG & EQUIP R&M SUPPLIES",
     "revised_budget": 165262.0,
-    "actual": 117733.36,
+    "actual": 118156.21,
     "original_budget": 180262.0
    },
    {
     "name": "CUSTODIAL SUPPLIES",
     "revised_budget": 142256.0,
-    "actual": 154177.68,
+    "actual": 154649.9,
     "original_budget": 142256.0
    },
    {
     "name": "TECHNOLOGY EQUIPMENT",
     "revised_budget": 31000.0,
-    "actual": 30046.1,
+    "actual": 31051.42,
     "original_budget": 31000.0
    },
    {
@@ -7038,7 +6993,7 @@
    {
     "name": "GASOLINE UNLEADED",
     "revised_budget": 15300.0,
-    "actual": 17537.78,
+    "actual": 19919.5,
     "original_budget": 15300.0
    },
    {
@@ -7050,13 +7005,13 @@
    {
     "name": "OFFICE SUPPLIES",
     "revised_budget": 10720.0,
-    "actual": 10492.26,
+    "actual": 10716.62,
     "original_budget": 0
    },
    {
     "name": "VEHICULAR SUPPLIES",
     "revised_budget": 510.0,
-    "actual": 5959.38,
+    "actual": 8213.88,
     "original_budget": 510.0
    },
    {
@@ -7122,7 +7077,7 @@
    {
     "name": "DUES",
     "revised_budget": 9404.0,
-    "actual": 8473.0,
+    "actual": 8548.0,
     "original_budget": 9404.0
    },
    {
@@ -7154,13 +7109,13 @@
    {
     "name": "PROFESSIONAL & TECHNICAL",
     "revised_budget": 43554.0,
-    "actual": 41602.23,
+    "actual": 41676.59,
     "original_budget": 43554.0
    },
    {
     "name": "OTHER PURCHASED SERVICES",
     "revised_budget": 25059.0,
-    "actual": 24015.7,
+    "actual": 24665.7,
     "original_budget": 25059.0
    },
    {
@@ -7178,7 +7133,7 @@
    {
     "name": "REPAIRS & MAINTENANCE",
     "revised_budget": 3040.0,
-    "actual": 700.0,
+    "actual": 1973.96,
     "original_budget": 3040.0
    },
    {
@@ -7248,7 +7203,7 @@
    {
     "name": "EQUIPMENT (REPLACEMENT)",
     "revised_budget": 9078.0,
-    "actual": 156.55,
+    "actual": 222.55,
     "original_budget": 9894.0
    }
   ],
@@ -7256,7 +7211,7 @@
    {
     "name": "EDUCATIONAL SUPPLIES",
     "revised_budget": 165463.11,
-    "actual": 146590.65,
+    "actual": 146658.1,
     "original_budget": 166483.0
    },
    {
@@ -7268,7 +7223,7 @@
    {
     "name": "OFFICE SUPPLIES",
     "revised_budget": 18766.94,
-    "actual": 16075.15,
+    "actual": 16264.14,
     "original_budget": 15012.0
    },
    {
@@ -7476,7 +7431,7 @@
    {
     "name": "OFFICE SUPPLIES",
     "revised_budget": 900.0,
-    "actual": 1091.09,
+    "actual": 1548.67,
     "original_budget": 1100.0
    },
    {
@@ -7612,7 +7567,7 @@
    {
     "name": "IN-SERVICE TRAINING",
     "revised_budget": 9125.0,
-    "actual": 0,
+    "actual": 775.0,
     "original_budget": 9125.0
    },
    {
@@ -7710,7 +7665,7 @@
    {
     "name": "LICENSE/PERMITS EXPENSE",
     "revised_budget": 14000.0,
-    "actual": 8836.47,
+    "actual": 8931.47,
     "original_budget": 14000.0
    },
    {
@@ -7728,7 +7683,7 @@
    {
     "name": "DUES",
     "revised_budget": 2000.0,
-    "actual": 672.0,
+    "actual": 777.0,
     "original_budget": 2000.0
    },
    {
@@ -7766,7 +7721,7 @@
    {
     "name": "R&M MOTOR VEHICLES",
     "revised_budget": 29000.0,
-    "actual": 9964.48,
+    "actual": 9985.96,
     "original_budget": 29000.0
    },
    {
@@ -7814,13 +7769,13 @@
    {
     "name": "POSTAGE",
     "revised_budget": 10500.0,
-    "actual": 11918.61,
+    "actual": 12368.61,
     "original_budget": 10500.0
    },
    {
     "name": "R&M BUILDING AND GROUNDS",
     "revised_budget": 5000.0,
-    "actual": 2510.97,
+    "actual": 2512.97,
     "original_budget": 5000.0
    },
    {
@@ -7906,6 +7861,12 @@
     "revised_budget": 300.0,
     "actual": 0,
     "original_budget": 300.0
+   },
+   {
+    "name": "EMPLOYEE TRAINING/SEMINARS",
+    "revised_budget": 0,
+    "actual": 1580.0,
+    "original_budget": 0
    }
   ],
   "WATER||GOVERNMENTAL": [
@@ -7958,7 +7919,7 @@
    {
     "name": "MISC OTHER SUPPLIES",
     "revised_budget": 68000.0,
-    "actual": 57645.49,
+    "actual": 57737.39,
     "original_budget": 68000.0
    },
    {
@@ -7994,7 +7955,7 @@
    {
     "name": "MISC OFFICE SUPPLIES",
     "revised_budget": 3240.0,
-    "actual": 1812.94,
+    "actual": 1922.89,
     "original_budget": 3240.0
    },
    {
@@ -8072,7 +8033,7 @@
    {
     "name": "EDUCATIONAL SOFTWARE",
     "revised_budget": 13260.0,
-    "actual": 10384.46,
+    "actual": 10910.33,
     "original_budget": 13260.0
    },
    {
@@ -8084,7 +8045,7 @@
    {
     "name": "IN-STATE TRAVEL PRINCIPAL",
     "revised_budget": 510.0,
-    "actual": 0,
+    "actual": 179.0,
     "original_budget": 510.0
    }
   ],
@@ -8092,19 +8053,19 @@
    {
     "name": "OTHER PURCHASED SERVICES",
     "revised_budget": 5100.0,
-    "actual": 5204.0,
+    "actual": 5540.0,
     "original_budget": 5100.0
    },
    {
     "name": "PROFESSIONAL & TECHNICAL",
     "revised_budget": 4947.0,
-    "actual": 884.05,
+    "actual": 1180.05,
     "original_budget": 4947.0
    },
    {
     "name": "PRINTING SERVICES",
     "revised_budget": 3060.0,
-    "actual": 600.0,
+    "actual": 1295.0,
     "original_budget": 3060.0
    },
    {
@@ -8144,7 +8105,7 @@
    {
     "name": "EDUCATIONAL SUPPLIES",
     "revised_budget": 31633.0,
-    "actual": 28066.61,
+    "actual": 28723.8,
     "original_budget": 31633.0
    },
    {
@@ -8162,7 +8123,7 @@
    {
     "name": "OFFICE SUPPLIES",
     "revised_budget": 1548.0,
-    "actual": 775.8,
+    "actual": 1374.47,
     "original_budget": 1548.0
    },
    {
@@ -8354,7 +8315,7 @@
    {
     "name": "LICENSE/PERMITS EXPENSE",
     "revised_budget": 3125.0,
-    "actual": 0,
+    "actual": 614.34,
     "original_budget": 3125.0
    },
    {
@@ -8380,13 +8341,13 @@
    {
     "name": "R&M MOTOR VEHICLES",
     "revised_budget": 92787.22,
-    "actual": 96626.96,
+    "actual": 96654.95,
     "original_budget": 48924.0
    },
    {
     "name": "R&M BUILDING AND GROUNDS",
     "revised_budget": 32616.27,
-    "actual": 18591.17,
+    "actual": 19460.06,
     "original_budget": 27400.0
    },
    {
@@ -8510,7 +8471,7 @@
    {
     "name": "MISC MEDICAL & SURGICAL",
     "revised_budget": 13547.21,
-    "actual": 13645.86,
+    "actual": 14047.86,
     "original_budget": 19649.0
    },
    {
@@ -8570,7 +8531,7 @@
    {
     "name": "MISC OFFICE SUPPLIES",
     "revised_budget": 334.5,
-    "actual": 334.5,
+    "actual": 498.42,
     "original_budget": 2525.0
    },
    {
@@ -8680,7 +8641,7 @@
    {
     "name": "IN-SERVICE TRAINING",
     "revised_budget": 16125.0,
-    "actual": 169.01,
+    "actual": 583.01,
     "original_budget": 16125.0
    },
    {
@@ -8826,7 +8787,7 @@
    {
     "name": "DUES",
     "revised_budget": 250.0,
-    "actual": 0,
+    "actual": 90.0,
     "original_budget": 250.0
    },
    {
@@ -8838,154 +8799,8 @@
    {
     "name": "IN SERVICE TRAINING",
     "revised_budget": 0,
-    "actual": 330.75,
+    "actual": 691.55,
     "original_budget": 0
-   }
-  ],
-  "SEWER||CONTRACTED SERVICES": [
-   {
-    "name": "ELECT PWR-PUMPING STATIONS",
-    "revised_budget": 110000.0,
-    "actual": 97021.63,
-    "original_budget": 110000.0
-   },
-   {
-    "name": "COMPUTER RENTAL/LEASE",
-    "revised_budget": 24800.0,
-    "actual": 11428.0,
-    "original_budget": 24800.0
-   },
-   {
-    "name": "R&M OTHER EQUIPMENT",
-    "revised_budget": 23825.0,
-    "actual": 16241.9,
-    "original_budget": 23825.0
-   },
-   {
-    "name": "R&M MOTOR VEHICLES",
-    "revised_budget": 23325.0,
-    "actual": 7230.69,
-    "original_budget": 23325.0
-   },
-   {
-    "name": "OTHER PROF & TECHNICAL",
-    "revised_budget": 19950.0,
-    "actual": 6033.44,
-    "original_budget": 19950.0
-   },
-   {
-    "name": "ENGINEERING/ARCHITECTURAL",
-    "revised_budget": 15000.0,
-    "actual": 12068.0,
-    "original_budget": 15000.0
-   },
-   {
-    "name": "GAS USED FOR HEAT",
-    "revised_budget": 14000.0,
-    "actual": 12399.86,
-    "original_budget": 14000.0
-   },
-   {
-    "name": "OTHER PURCHASED SERVICES",
-    "revised_budget": 12000.0,
-    "actual": 3190.0,
-    "original_budget": 12000.0
-   },
-   {
-    "name": "POSTAGE",
-    "revised_budget": 10705.0,
-    "actual": 11397.13,
-    "original_budget": 10705.0
-   },
-   {
-    "name": "INFORMATION TECHNOLOGY",
-    "revised_budget": 5500.0,
-    "actual": 12776.28,
-    "original_budget": 5500.0
-   },
-   {
-    "name": "CELLULAR PHONES",
-    "revised_budget": 4600.0,
-    "actual": 1956.37,
-    "original_budget": 4600.0
-   },
-   {
-    "name": "TELEPHONE",
-    "revised_budget": 4580.0,
-    "actual": 2597.0,
-    "original_budget": 4580.0
-   },
-   {
-    "name": "RENTAL-PHOTOCOPIER",
-    "revised_budget": 3600.0,
-    "actual": 2050.71,
-    "original_budget": 3600.0
-   },
-   {
-    "name": "R&M RADIO",
-    "revised_budget": 3500.0,
-    "actual": 900.27,
-    "original_budget": 3500.0
-   },
-   {
-    "name": "R&M COMPUTER EQUIPMENT",
-    "revised_budget": 3500.0,
-    "actual": 0,
-    "original_budget": 3500.0
-   },
-   {
-    "name": "LEGAL SERVICES",
-    "revised_budget": 3000.0,
-    "actual": 1010.58,
-    "original_budget": 3000.0
-   },
-   {
-    "name": "R&M BUILDING AND GROUNDS",
-    "revised_budget": 2807.0,
-    "actual": 1337.17,
-    "original_budget": 2807.0
-   },
-   {
-    "name": "INTERNET ACCESS",
-    "revised_budget": 2500.0,
-    "actual": 4322.51,
-    "original_budget": 2500.0
-   },
-   {
-    "name": "TELEPHONE ANSWERING SERVICE",
-    "revised_budget": 2000.0,
-    "actual": 1488.4,
-    "original_budget": 2000.0
-   },
-   {
-    "name": "MEDICAL/DOCTOR SERVICES",
-    "revised_budget": 1200.0,
-    "actual": 775.0,
-    "original_budget": 1200.0
-   },
-   {
-    "name": "LEGAL NOTICES",
-    "revised_budget": 1000.0,
-    "actual": 150.0,
-    "original_budget": 1000.0
-   },
-   {
-    "name": "ADVERTISING",
-    "revised_budget": 1000.0,
-    "actual": 300.0,
-    "original_budget": 1000.0
-   },
-   {
-    "name": "TESTING SERVICES",
-    "revised_budget": 500.0,
-    "actual": 0,
-    "original_budget": 500.0
-   },
-   {
-    "name": "R&M GAS PUMPS",
-    "revised_budget": 300.0,
-    "actual": 0,
-    "original_budget": 300.0
    }
   ],
   "SEWER||GOVERNMENTAL": [
@@ -9026,106 +8841,6 @@
     "revised_budget": 0,
     "actual": 862.02,
     "original_budget": 0
-   }
-  ],
-  "SEWER||SUPPLIES AND MATL": [
-   {
-    "name": "GASOLINE UNLEADED",
-    "revised_budget": 23000.0,
-    "actual": 12427.14,
-    "original_budget": 23000.0
-   },
-   {
-    "name": "STATION EQUIP & SUPPLIES",
-    "revised_budget": 21000.0,
-    "actual": 15681.19,
-    "original_budget": 21000.0
-   },
-   {
-    "name": "MISC OTHER SUPPLIES",
-    "revised_budget": 20000.0,
-    "actual": 14014.08,
-    "original_budget": 20000.0
-   },
-   {
-    "name": "MISC BLDG R&M SUPPLIES",
-    "revised_budget": 17000.0,
-    "actual": 10379.06,
-    "original_budget": 17000.0
-   },
-   {
-    "name": "PRINTING/FORMS",
-    "revised_budget": 16000.0,
-    "actual": 12296.78,
-    "original_budget": 16000.0
-   },
-   {
-    "name": "DIESEL FUEL",
-    "revised_budget": 10000.0,
-    "actual": 7053.15,
-    "original_budget": 10000.0
-   },
-   {
-    "name": "MISC OFFICE SUPPLIES",
-    "revised_budget": 5400.0,
-    "actual": 1419.44,
-    "original_budget": 5400.0
-   },
-   {
-    "name": "UNIFORMS/PROTECTIVE CLOTHING",
-    "revised_budget": 5000.0,
-    "actual": 2135.08,
-    "original_budget": 5000.0
-   },
-   {
-    "name": "SAFETY SUPPLIES/EQUIPMENT",
-    "revised_budget": 5000.0,
-    "actual": 4411.43,
-    "original_budget": 5000.0
-   },
-   {
-    "name": "SMALL TOOLS",
-    "revised_budget": 3000.0,
-    "actual": 1736.0,
-    "original_budget": 3000.0
-   },
-   {
-    "name": "MAPS",
-    "revised_budget": 3000.0,
-    "actual": 6967.86,
-    "original_budget": 3000.0
-   },
-   {
-    "name": "SMALL OFFICE EQUIPMENT",
-    "revised_budget": 2600.0,
-    "actual": 957.55,
-    "original_budget": 2600.0
-   },
-   {
-    "name": "FIRE PREVENTION SUPPLIES",
-    "revised_budget": 1400.0,
-    "actual": 0,
-    "original_budget": 1400.0
-   },
-   {
-    "name": "CHEMICALS",
-    "revised_budget": 1000.0,
-    "actual": 0,
-    "original_budget": 1000.0
-   }
-  ],
-  "SEWER||OFU": [
-   {
-    "name": "TRANSFER TO GENERAL FUND",
-    "revised_budget": 119818.0,
-    "actual": 119818.0,
-    "original_budget": 119818.0
-   },
-   {
-    "name": "TRANSFER TO OPEB TRUST FUND",
-    "revised_budget": 5925.0,
-    "actual": 5925.0,
-    "original_budget": 5925.0
    }
   ],
   "BROWN SCHOOL||PROFESSIONAL SALARY": [
@@ -9260,7 +8975,7 @@
    {
     "name": "OFFICE SUPPLIES",
     "revised_budget": 1918.28,
-    "actual": 753.22,
+    "actual": 1680.62,
     "original_budget": 2346.0
    }
   ],
@@ -9548,7 +9263,7 @@
    {
     "name": "OUT-OF-STATE TRAVEL",
     "revised_budget": 500.0,
-    "actual": 718.05,
+    "actual": 2222.8,
     "original_budget": 500.0
    },
    {
@@ -9560,7 +9275,7 @@
    {
     "name": "IN-STATE TRAVEL",
     "revised_budget": 300.0,
-    "actual": 113.1,
+    "actual": 464.95,
     "original_budget": 300.0
    },
    {
@@ -9712,7 +9427,7 @@
    {
     "name": "POSTAGE",
     "revised_budget": 500.0,
-    "actual": 0,
+    "actual": 64.18,
     "original_budget": 500.0
    },
    {
@@ -9724,7 +9439,7 @@
    {
     "name": "OTHER PURCHASED SERVICES",
     "revised_budget": 72.0,
-    "actual": 4050.44,
+    "actual": 4122.44,
     "original_budget": 0
    }
   ],
@@ -9794,7 +9509,7 @@
    {
     "name": "CLEANING SUPPLIES",
     "revised_budget": 3766.28,
-    "actual": 3510.95,
+    "actual": 3576.95,
     "original_budget": 3120.0
    },
    {
@@ -9824,7 +9539,7 @@
    {
     "name": "PRINTING/FORMS",
     "revised_budget": 1475.18,
-    "actual": 1535.18,
+    "actual": 1573.18,
     "original_budget": 520.0
    },
    {
@@ -9848,7 +9563,7 @@
    {
     "name": "FOOD & FOOD SVC SUPPLIES",
     "revised_budget": 329.51,
-    "actual": 247.4,
+    "actual": 329.51,
     "original_budget": 312.0
    },
    {
@@ -10188,7 +9903,7 @@
    {
     "name": "LICENSE/PERMITS EXPENSE",
     "revised_budget": 7824.0,
-    "actual": 6675.98,
+    "actual": 7343.8,
     "original_budget": 8200.0
    },
    {
@@ -10238,13 +9953,13 @@
    {
     "name": "R&M OTHER EQUIPMENT",
     "revised_budget": 36400.0,
-    "actual": 12510.91,
+    "actual": 12300.5,
     "original_budget": 51000.0
    },
    {
     "name": "ELECTRICITY",
     "revised_budget": 18033.0,
-    "actual": 16834.31,
+    "actual": 16954.35,
     "original_budget": 30000.0
    },
    {
@@ -10416,7 +10131,7 @@
    {
     "name": "MISC CUSTODIAL SUPPLIES",
     "revised_budget": 3850.0,
-    "actual": 3114.38,
+    "actual": 3326.87,
     "original_budget": 3850.0
    },
    {
@@ -10616,7 +10331,7 @@
    {
     "name": "R&M OTHER EQUIPMENT",
     "revised_budget": 20000.0,
-    "actual": 9152.5,
+    "actual": 9217.83,
     "original_budget": 20000.0
    },
    {
@@ -10658,7 +10373,7 @@
    {
     "name": "R&M MOTOR VEHICLES",
     "revised_budget": 2000.0,
-    "actual": 1124.63,
+    "actual": 1323.63,
     "original_budget": 2000.0
    },
    {
@@ -10676,7 +10391,7 @@
    {
     "name": "OTHER PURCHASED SERVICES",
     "revised_budget": 1500.0,
-    "actual": 0,
+    "actual": 873.0,
     "original_budget": 1500.0
    },
    {
@@ -10688,7 +10403,7 @@
    {
     "name": "POSTAGE",
     "revised_budget": 500.0,
-    "actual": 10.48,
+    "actual": 31.44,
     "original_budget": 500.0
    },
    {
@@ -10752,7 +10467,7 @@
    {
     "name": "MISC OFFICE SUPPLIES",
     "revised_budget": 3041.48,
-    "actual": 4176.31,
+    "actual": 5045.61,
     "original_budget": 2000.0
    },
    {
@@ -10770,7 +10485,7 @@
    {
     "name": "MISC CUSTODIAL SUPPLIES",
     "revised_budget": 1527.4,
-    "actual": 1527.4,
+    "actual": 1577.36,
     "original_budget": 1500.0
    },
    {
@@ -10914,19 +10629,19 @@
    {
     "name": "IN-STATE TRAVEL",
     "revised_budget": 16000.0,
-    "actual": 5709.67,
+    "actual": 7513.96,
     "original_budget": 16000.0
    },
    {
     "name": "OTHER MISC EXPENSE",
     "revised_budget": 5000.0,
-    "actual": 7612.0,
+    "actual": 8554.64,
     "original_budget": 5000.0
    },
    {
     "name": "DUES",
     "revised_budget": 1500.0,
-    "actual": 1702.0,
+    "actual": 2377.0,
     "original_budget": 1500.0
    }
   ],
@@ -10934,7 +10649,7 @@
    {
     "name": "INFORMATION TECHNOLOGY",
     "revised_budget": 455271.0,
-    "actual": 424111.22,
+    "actual": 437335.42,
     "original_budget": 400271.0
    },
    {
@@ -11058,7 +10773,7 @@
    {
     "name": "MISC OFFICE SUPPLIES",
     "revised_budget": 5500.0,
-    "actual": 6036.82,
+    "actual": 6057.8,
     "original_budget": 5500.0
    },
    {
@@ -11256,6 +10971,12 @@
     "revised_budget": 0,
     "actual": 0,
     "original_budget": 825.0
+   },
+   {
+    "name": "LIBRARY PCARD",
+    "revised_budget": 0,
+    "actual": -40.0,
+    "original_budget": 0
    }
   ],
   "ABBOT LIBRARY||CONTRACTED SERVICES": [
@@ -11898,6 +11619,12 @@
     "original_budget": 150.0
    },
    {
+    "name": "SUBSCRIPTIONS",
+    "revised_budget": 0,
+    "actual": 106.25,
+    "original_budget": 0
+   },
+   {
     "name": "DUES",
     "revised_budget": 0,
     "actual": 0,
@@ -11932,19 +11659,19 @@
    {
     "name": "R&M BUILDING AND GROUNDS",
     "revised_budget": 21693.42,
-    "actual": 11686.96,
+    "actual": 12915.85,
     "original_budget": 22331.0
    },
    {
     "name": "R&M MOTOR VEHICLES",
     "revised_budget": 9047.57,
-    "actual": 7931.39,
+    "actual": 8192.63,
     "original_budget": 10000.0
    },
    {
     "name": "R&M OTHER EQUIPMENT",
     "revised_budget": 9030.0,
-    "actual": 6657.01,
+    "actual": 7036.99,
     "original_budget": 10000.0
    },
    {
@@ -12032,7 +11759,7 @@
    {
     "name": "LANDSCAPING SUPPLIES",
     "revised_budget": 43480.62,
-    "actual": 41622.09,
+    "actual": 42012.08,
     "original_budget": 45000.0
    },
    {
@@ -12140,7 +11867,7 @@
    {
     "name": "REPAIRS & MAINTENANCE",
     "revised_budget": 445517.76,
-    "actual": 148499.13,
+    "actual": 151267.6,
     "original_budget": 445517.76
    },
    {
@@ -12152,7 +11879,7 @@
    {
     "name": "R&M BUILDING AND GROUNDS",
     "revised_budget": 60527.98,
-    "actual": 45627.1,
+    "actual": 47902.01,
     "original_budget": 31276.0
    },
    {
@@ -12164,7 +11891,7 @@
    {
     "name": "R&M OTHER EQUIPMENT",
     "revised_budget": 13747.67,
-    "actual": 11488.67,
+    "actual": 11811.37,
     "original_budget": 12000.0
    },
    {
@@ -12216,13 +11943,13 @@
    {
     "name": "MISC CUSTODIAL SUPPLIES",
     "revised_budget": 7775.0,
-    "actual": 4686.45,
+    "actual": 4910.45,
     "original_budget": 7775.0
    },
    {
     "name": "MISC BLDG R&M SUPPLIES",
     "revised_budget": 5000.0,
-    "actual": 1358.44,
+    "actual": 1551.47,
     "original_budget": 5000.0
    },
    {
@@ -12364,8 +12091,14 @@
    {
     "name": "OTHER MISC EXPENSE",
     "revised_budget": 875.0,
-    "actual": 500.0,
+    "actual": 2246.0,
     "original_budget": 3000.0
+   },
+   {
+    "name": "SELECT BRD PCARD",
+    "revised_budget": 0,
+    "actual": 299.2,
+    "original_budget": 0
    }
   ],
   "SELECT BOARD||CONTRACTED SERVICES": [
@@ -12408,7 +12141,7 @@
    {
     "name": "POSTAGE",
     "revised_budget": 2000.0,
-    "actual": 75.84,
+    "actual": 216.72,
     "original_budget": 2000.0
    },
    {
@@ -12440,7 +12173,7 @@
    {
     "name": "MISC OFFICE SUPPLIES",
     "revised_budget": 2391.14,
-    "actual": 1736.48,
+    "actual": 1748.47,
     "original_budget": 1600.0
    },
    {
@@ -12528,7 +12261,7 @@
    {
     "name": "DUES",
     "revised_budget": 440.0,
-    "actual": 0,
+    "actual": 319.0,
     "original_budget": 440.0
    },
    {
@@ -12572,7 +12305,7 @@
    {
     "name": "R&M COMPUTER EQUIPMENT",
     "revised_budget": 2816.01,
-    "actual": 2816.01,
+    "actual": 2924.26,
     "original_budget": 2988.0
    },
    {
@@ -12608,7 +12341,7 @@
    {
     "name": "R&M VEHICLES NON-HIGHWAY",
     "revised_budget": 135.53,
-    "actual": 135.53,
+    "actual": 264.33,
     "original_budget": 650.0
    },
    {
@@ -12626,7 +12359,7 @@
    {
     "name": "R&M OTHER EQUIPMENT",
     "revised_budget": 68.13,
-    "actual": 749.96,
+    "actual": 880.8,
     "original_budget": 1100.0
    },
    {
@@ -12638,7 +12371,7 @@
    {
     "name": "POSTAGE",
     "revised_budget": -158.75,
-    "actual": -158.75,
+    "actual": 0,
     "original_budget": 312.0
    }
   ],
@@ -12932,7 +12665,7 @@
    {
     "name": "R&M OTHER EQUIPMENT",
     "revised_budget": 3000.0,
-    "actual": 35452.89,
+    "actual": 36056.3,
     "original_budget": 3000.0
    },
    {
@@ -13112,7 +12845,7 @@
    {
     "name": "INFORMATION TECHNOLOGY",
     "revised_budget": 4206.0,
-    "actual": 2170.0,
+    "actual": 2290.0,
     "original_budget": 7206.0
    },
    {
@@ -13248,7 +12981,7 @@
    {
     "name": "OTHER MISC EXPENSE",
     "revised_budget": 10000.0,
-    "actual": 10277.05,
+    "actual": 10546.26,
     "original_budget": 10000.0
    }
   ],
@@ -13256,13 +12989,13 @@
    {
     "name": "R&M BUILDING AND GROUNDS",
     "revised_budget": 4787.61,
-    "actual": 4468.28,
+    "actual": 4503.28,
     "original_budget": 6059.0
    },
    {
     "name": "R&M OTHER EQUIPMENT",
     "revised_budget": 3000.0,
-    "actual": 1870.0,
+    "actual": 1870.95,
     "original_budget": 3000.0
    },
    {
@@ -13280,7 +13013,7 @@
    {
     "name": "R&M OFFICE EQUIPMENT",
     "revised_budget": 449.02,
-    "actual": 449.02,
+    "actual": 484.02,
     "original_budget": 0
    },
    {
@@ -13306,7 +13039,7 @@
    {
     "name": "MISC OFFICE SUPPLIES",
     "revised_budget": 5500.0,
-    "actual": 3614.82,
+    "actual": 5522.27,
     "original_budget": 5500.0
    }
   ],
@@ -13480,7 +13213,7 @@
    {
     "name": "DUES",
     "revised_budget": 800.0,
-    "actual": 150.0,
+    "actual": 445.0,
     "original_budget": 800.0
    },
    {
@@ -13536,7 +13269,7 @@
    {
     "name": "POSTAGE",
     "revised_budget": 1224.92,
-    "actual": 1235.4,
+    "actual": 1408.59,
     "original_budget": 1000.0
    },
    {
@@ -13566,7 +13299,7 @@
    {
     "name": "R&M MOTOR VEHICLES",
     "revised_budget": 35.0,
-    "actual": 35.0,
+    "actual": 70.0,
     "original_budget": 0
    },
    {
@@ -13666,7 +13399,7 @@
    {
     "name": "OTHER PROF & TECHNICAL",
     "revised_budget": 46000.0,
-    "actual": 4275.0,
+    "actual": 37714.73,
     "original_budget": 11000.0
    }
   ],
@@ -13812,13 +13545,13 @@
    {
     "name": "IN-STATE LOCAL TRAVEL",
     "revised_budget": 1500.0,
-    "actual": 0,
+    "actual": 1516.83,
     "original_budget": 1500.0
    },
    {
     "name": "IN-STATE TRAVEL",
     "revised_budget": 500.0,
-    "actual": 425.42,
+    "actual": 585.7,
     "original_budget": 500.0
    },
    {
@@ -13836,7 +13569,7 @@
    {
     "name": "OTHER MISC EXPENSE",
     "revised_budget": 0,
-    "actual": 1064.15,
+    "actual": 1334.98,
     "original_budget": 0
    }
   ],
@@ -13850,7 +13583,7 @@
    {
     "name": "POSTAGE",
     "revised_budget": 350.0,
-    "actual": 104.36,
+    "actual": 440.03,
     "original_budget": 350.0
    }
   ],
@@ -13864,7 +13597,7 @@
    {
     "name": "MISC OFFICE SUPPLIES",
     "revised_budget": 200.0,
-    "actual": 237.28,
+    "actual": 433.7,
     "original_budget": 200.0
    }
   ],
@@ -14058,7 +13791,7 @@
    {
     "name": "OTHER MISC EXPENSE",
     "revised_budget": 500.0,
-    "actual": 0,
+    "actual": 36.97,
     "original_budget": 500.0
    }
   ],
@@ -14792,7 +14525,7 @@
    {
     "name": "OTHER MISC EXPENSE",
     "revised_budget": 106134.36,
-    "actual": 106649.33,
+    "actual": 109914.98,
     "original_budget": 26152.0
    },
    {
@@ -14816,13 +14549,13 @@
    {
     "name": "IN-STATE TRAVEL",
     "revised_budget": 42546.23,
-    "actual": 21898.83,
+    "actual": 24215.25,
     "original_budget": 41484.0
    },
    {
     "name": "DUES",
     "revised_budget": 36901.27,
-    "actual": 27892.27,
+    "actual": 29181.27,
     "original_budget": 31842.0
    },
    {
@@ -14834,13 +14567,13 @@
    {
     "name": "SUBSCRIPTIONS",
     "revised_budget": 18453.04,
-    "actual": 18403.04,
+    "actual": 18509.29,
     "original_budget": 36081.0
    },
    {
     "name": "LICENSE/PERMITS EXPENSE",
     "revised_budget": 12451.5,
-    "actual": 8221.32,
+    "actual": 9503.48,
     "original_budget": 11795.0
    },
    {
@@ -14894,13 +14627,13 @@
    {
     "name": "IN-STATE LOCAL TRAVEL",
     "revised_budget": 1600.0,
-    "actual": 0,
+    "actual": 1516.83,
     "original_budget": 1600.0
    },
    {
     "name": "OUT-OF-STATE TRAVEL",
     "revised_budget": 500.0,
-    "actual": 718.05,
+    "actual": 2222.8,
     "original_budget": 500.0
    },
    {
@@ -14920,6 +14653,18 @@
     "revised_budget": 0,
     "actual": 0,
     "original_budget": 825.0
+   },
+   {
+    "name": "SELECT BRD PCARD",
+    "revised_budget": 0,
+    "actual": 299.2,
+    "original_budget": 0
+   },
+   {
+    "name": "LIBRARY PCARD",
+    "revised_budget": 0,
+    "actual": -40.0,
+    "original_budget": 0
    },
    {
     "name": "BOND ISSUANCE COSTS",
@@ -14944,19 +14689,19 @@
    {
     "name": "OTHER PROF & TECHNICAL",
     "revised_budget": 557131.39,
-    "actual": 491346.28,
+    "actual": 524786.01,
     "original_budget": 380106.0
    },
    {
     "name": "INFORMATION TECHNOLOGY",
     "revised_budget": 502417.14,
-    "actual": 455992.25,
+    "actual": 469336.45,
     "original_budget": 457705.0
    },
    {
     "name": "R&M MOTOR VEHICLES",
     "revised_budget": 227775.97,
-    "actual": 194973.62,
+    "actual": 195496.85,
     "original_budget": 152225.0
    },
    {
@@ -14980,7 +14725,7 @@
    {
     "name": "ELECTRICITY",
     "revised_budget": 195286.53,
-    "actual": 192825.75,
+    "actual": 192945.79,
     "original_budget": 206243.0
    },
    {
@@ -14992,7 +14737,7 @@
    {
     "name": "R&M BUILDING AND GROUNDS",
     "revised_budget": 176929.3,
-    "actual": 147358.6,
+    "actual": 151766.29,
     "original_budget": 106916.0
    },
    {
@@ -15004,7 +14749,7 @@
    {
     "name": "R&M OTHER EQUIPMENT",
     "revised_budget": 103877.34,
-    "actual": 96513.48,
+    "actual": 97806.28,
     "original_budget": 110773.0
    },
    {
@@ -15016,7 +14761,7 @@
    {
     "name": "POSTAGE",
     "revised_budget": 64125.6,
-    "actual": 64955.37,
+    "actual": 65849.0,
     "original_budget": 66033.0
    },
    {
@@ -15058,13 +14803,13 @@
    {
     "name": "R&M VEHICLES NON-HIGHWAY",
     "revised_budget": 46360.14,
-    "actual": 13616.56,
+    "actual": 13745.36,
     "original_budget": 10650.0
    },
    {
     "name": "R&M COMPUTER EQUIPMENT",
     "revised_budget": 39299.98,
-    "actual": 39299.98,
+    "actual": 39408.23,
     "original_budget": 32741.0
    },
    {
@@ -15088,7 +14833,7 @@
    {
     "name": "R&M OFFICE EQUIPMENT",
     "revised_budget": 19776.59,
-    "actual": 7507.83,
+    "actual": 7542.83,
     "original_budget": 12600.0
    },
    {
@@ -15214,7 +14959,7 @@
    {
     "name": "OTHER PURCHASED SERVICES",
     "revised_budget": 1572.0,
-    "actual": 4050.44,
+    "actual": 4995.44,
     "original_budget": 1500.0
    },
    {
@@ -15370,19 +15115,19 @@
    {
     "name": "LANDSCAPING SUPPLIES",
     "revised_budget": 51468.93,
-    "actual": 47211.33,
+    "actual": 47601.32,
     "original_budget": 47976.0
    },
    {
     "name": "PRINTING/FORMS",
     "revised_budget": 50402.89,
-    "actual": 46407.74,
+    "actual": 46445.74,
     "original_budget": 30538.0
    },
    {
     "name": "MISC OFFICE SUPPLIES",
     "revised_budget": 48962.07,
-    "actual": 32759.07,
+    "actual": 35929.13,
     "original_budget": 44800.0
    },
    {
@@ -15406,7 +15151,7 @@
    {
     "name": "MISC BLDG R&M SUPPLIES",
     "revised_budget": 22868.87,
-    "actual": 18801.64,
+    "actual": 18994.67,
     "original_budget": 15415.0
    },
    {
@@ -15424,7 +15169,7 @@
    {
     "name": "MISC MEDICAL & SURGICAL",
     "revised_budget": 18141.21,
-    "actual": 18556.85,
+    "actual": 18958.85,
     "original_budget": 23865.0
    },
    {
@@ -15442,7 +15187,7 @@
    {
     "name": "MISC CUSTODIAL SUPPLIES",
     "revised_budget": 13452.4,
-    "actual": 9523.92,
+    "actual": 10010.37,
     "original_budget": 13425.0
    },
    {
@@ -15454,7 +15199,7 @@
    {
     "name": "CLEANING SUPPLIES",
     "revised_budget": 11709.99,
-    "actual": 11408.14,
+    "actual": 11474.14,
     "original_budget": 11945.0
    },
    {
@@ -15646,7 +15391,7 @@
    {
     "name": "FOOD & FOOD SVC SUPPLIES",
     "revised_budget": 329.51,
-    "actual": 247.4,
+    "actual": 329.51,
     "original_budget": 312.0
    },
    {
@@ -15744,7 +15489,7 @@
    {
     "name": "EDUCATIONAL SOFTWARE",
     "revised_budget": 306778.75,
-    "actual": 316092.03,
+    "actual": 317490.07,
     "original_budget": 347656.0
    },
    {
@@ -15774,37 +15519,37 @@
    {
     "name": "IN-STATE TRAVEL",
     "revised_budget": 28283.0,
-    "actual": 13535.69,
+    "actual": 15874.4,
     "original_budget": 41083.0
    },
    {
     "name": "OTHER MISC EXPENSE",
     "revised_budget": 26000.0,
-    "actual": 4353.29,
+    "actual": 5152.15,
     "original_budget": 62641.0
    },
    {
     "name": "IN-STATE CONFERENCE",
     "revised_budget": 15690.0,
-    "actual": 8552.97,
+    "actual": 9111.84,
     "original_budget": 2040.0
    },
    {
     "name": "DUES",
     "revised_budget": 9404.0,
-    "actual": 8473.0,
+    "actual": 8548.0,
     "original_budget": 9404.0
    },
    {
     "name": "DUES AND MEMBERSHIPS",
     "revised_budget": 8836.0,
-    "actual": 4578.32,
+    "actual": 5227.25,
     "original_budget": 1020.0
    },
    {
     "name": "IN-STATE TRAVEL PRINCIPAL",
     "revised_budget": 7061.72,
-    "actual": 3991.72,
+    "actual": 4170.72,
     "original_budget": 4794.0
    },
    {
@@ -15848,13 +15593,13 @@
    {
     "name": "R&M BUILDING AND GROUNDS",
     "revised_budget": 557089.0,
-    "actual": 781448.9,
+    "actual": 781690.9,
     "original_budget": 557089.0
    },
    {
     "name": "GAS USED FOR HEAT",
     "revised_budget": 489840.0,
-    "actual": 523075.32,
+    "actual": 523375.32,
     "original_budget": 489840.0
    },
    {
@@ -15872,7 +15617,7 @@
    {
     "name": "OTHER PROF & TECHNICAL",
     "revised_budget": 167838.0,
-    "actual": 395600.94,
+    "actual": 397435.21,
     "original_budget": 18000.0
    },
    {
@@ -15890,7 +15635,7 @@
    {
     "name": "R&M MOTOR VEHICLES",
     "revised_budget": 73905.0,
-    "actual": 75556.11,
+    "actual": 77726.54,
     "original_budget": 58905.0
    },
    {
@@ -15902,13 +15647,13 @@
    {
     "name": "PROFESSIONAL & TECHNICAL",
     "revised_budget": 50521.0,
-    "actual": 49277.3,
+    "actual": 49647.66,
     "original_budget": 67340.0
    },
    {
     "name": "OTHER PURCHASED SERVICES",
     "revised_budget": 41379.0,
-    "actual": 37961.51,
+    "actual": 38947.51,
     "original_budget": 46989.0
    },
    {
@@ -15920,7 +15665,7 @@
    {
     "name": "PROFESSIONAL DEVELOPMENT",
     "revised_budget": 11866.0,
-    "actual": 7558.19,
+    "actual": 7790.58,
     "original_budget": 2500.0
    },
    {
@@ -15938,13 +15683,13 @@
    {
     "name": "PRINTING SERVICES",
     "revised_budget": 4590.0,
-    "actual": 2050.64,
+    "actual": 2745.64,
     "original_budget": 157428.0
    },
    {
     "name": "REPAIRS & MAINTENANCE",
     "revised_budget": 3040.0,
-    "actual": 700.0,
+    "actual": 1973.96,
     "original_budget": 3040.0
    },
    {
@@ -16068,13 +15813,13 @@
    {
     "name": "COMPUTER EQUIPMENT",
     "revised_budget": 80000.0,
-    "actual": 223995.62,
+    "actual": 225046.6,
     "original_budget": 80000.0
    },
    {
     "name": "EQUIPMENT (REPLACEMENT)",
     "revised_budget": 21078.0,
-    "actual": 3897.92,
+    "actual": 3963.92,
     "original_budget": 9894.0
    },
    {
@@ -16088,19 +15833,19 @@
    {
     "name": "EDUCATIONAL SUPPLIES",
     "revised_budget": 684445.36,
-    "actual": 618597.84,
+    "actual": 621049.28,
     "original_budget": 400234.0
    },
    {
     "name": "BLDG & EQUIP R&M SUPPLIES",
     "revised_budget": 165262.0,
-    "actual": 117733.36,
+    "actual": 118156.21,
     "original_budget": 180262.0
    },
    {
     "name": "CUSTODIAL SUPPLIES",
     "revised_budget": 142256.0,
-    "actual": 154177.68,
+    "actual": 154649.9,
     "original_budget": 142256.0
    },
    {
@@ -16112,13 +15857,13 @@
    {
     "name": "TECHNOLOGY EQUIPMENT",
     "revised_budget": 38140.0,
-    "actual": 33226.1,
+    "actual": 34231.42,
     "original_budget": 38140.0
    },
    {
     "name": "OFFICE SUPPLIES",
     "revised_budget": 35897.22,
-    "actual": 31346.03,
+    "actual": 33743.03,
     "original_budget": 22250.0
    },
    {
@@ -16130,7 +15875,7 @@
    {
     "name": "GASOLINE UNLEADED",
     "revised_budget": 15300.0,
-    "actual": 17537.78,
+    "actual": 19919.5,
     "original_budget": 15300.0
    },
    {
@@ -16172,7 +15917,7 @@
    {
     "name": "VEHICULAR SUPPLIES",
     "revised_budget": 510.0,
-    "actual": 5959.38,
+    "actual": 8213.88,
     "original_budget": 510.0
    },
    {
@@ -16338,7 +16083,7 @@
    {
     "name": "IN-SERVICE TRAINING",
     "revised_budget": 9125.0,
-    "actual": 0,
+    "actual": 775.0,
     "original_budget": 9125.0
    },
    {
@@ -16436,7 +16181,7 @@
    {
     "name": "LICENSE/PERMITS EXPENSE",
     "revised_budget": 14000.0,
-    "actual": 8836.47,
+    "actual": 8931.47,
     "original_budget": 14000.0
    },
    {
@@ -16454,7 +16199,7 @@
    {
     "name": "DUES",
     "revised_budget": 2000.0,
-    "actual": 672.0,
+    "actual": 777.0,
     "original_budget": 2000.0
    },
    {
@@ -16492,7 +16237,7 @@
    {
     "name": "R&M MOTOR VEHICLES",
     "revised_budget": 29000.0,
-    "actual": 9964.48,
+    "actual": 9985.96,
     "original_budget": 29000.0
    },
    {
@@ -16540,13 +16285,13 @@
    {
     "name": "POSTAGE",
     "revised_budget": 10500.0,
-    "actual": 11918.61,
+    "actual": 12368.61,
     "original_budget": 10500.0
    },
    {
     "name": "R&M BUILDING AND GROUNDS",
     "revised_budget": 5000.0,
-    "actual": 2510.97,
+    "actual": 2512.97,
     "original_budget": 5000.0
    },
    {
@@ -16632,6 +16377,12 @@
     "revised_budget": 300.0,
     "actual": 0,
     "original_budget": 300.0
+   },
+   {
+    "name": "EMPLOYEE TRAINING/SEMINARS",
+    "revised_budget": 0,
+    "actual": 1580.0,
+    "original_budget": 0
    }
   ],
   "WATER ENTERPRISE OPERATING||GOVERNMENTAL": [
@@ -16684,7 +16435,7 @@
    {
     "name": "MISC OTHER SUPPLIES",
     "revised_budget": 68000.0,
-    "actual": 57645.49,
+    "actual": 57737.39,
     "original_budget": 68000.0
    },
    {
@@ -16720,7 +16471,7 @@
    {
     "name": "MISC OFFICE SUPPLIES",
     "revised_budget": 3240.0,
-    "actual": 1812.94,
+    "actual": 1922.89,
     "original_budget": 3240.0
    },
    {
@@ -16874,7 +16625,7 @@
    {
     "name": "IN-SERVICE TRAINING",
     "revised_budget": 16125.0,
-    "actual": 169.01,
+    "actual": 583.01,
     "original_budget": 16125.0
    },
    {
@@ -17020,7 +16771,7 @@
    {
     "name": "DUES",
     "revised_budget": 250.0,
-    "actual": 0,
+    "actual": 90.0,
     "original_budget": 250.0
    },
    {
@@ -17032,7 +16783,7 @@
    {
     "name": "IN SERVICE TRAINING",
     "revised_budget": 0,
-    "actual": 330.75,
+    "actual": 691.55,
     "original_budget": 0
    }
   ],
@@ -17058,7 +16809,7 @@
    {
     "name": "R&M MOTOR VEHICLES",
     "revised_budget": 23325.0,
-    "actual": 7230.69,
+    "actual": 7533.19,
     "original_budget": 23325.0
    },
    {
@@ -17088,7 +16839,7 @@
    {
     "name": "POSTAGE",
     "revised_budget": 10705.0,
-    "actual": 11397.13,
+    "actual": 11897.13,
     "original_budget": 10705.0
    },
    {
@@ -17332,7 +17083,7 @@
    {
     "name": "REPAIRS & MAINTENANCE",
     "revised_budget": 445517.76,
-    "actual": 148499.13,
+    "actual": 151267.6,
     "original_budget": 445517.76
    },
    {
