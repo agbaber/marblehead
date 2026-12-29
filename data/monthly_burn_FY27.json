@@ -1,7 +1,7 @@
 {
-  "as_of": "2026-12-24",
+  "as_of": "2026-12-29",
   "latest_fiscal_month": "2026-12-01",
-  "generated_at": "2026-12-24T17:27:43+00:00",
+  "generated_at": "2026-12-29T18:18:36+00:00",
   "fiscal_year": "FY27",
   "fy_months": [
     "2026-07",
@@ -20,7 +20,7 @@
   "funds": [
     {
       "fund": "GENERAL FUND - TOWN",
-      "total_through_as_of": 37772456.74,
+      "total_through_as_of": 38166574.93,
       "series": [
         {
           "month": "2026-07",
@@ -49,44 +49,44 @@
         },
         {
           "month": "2026-12",
-          "cumulative": 37772456.74,
-          "monthly": 4435150.89
+          "cumulative": 38166574.93,
+          "monthly": 4829269.08
         },
         {
           "month": "2027-01",
-          "cumulative": 37772456.74,
+          "cumulative": 38166574.93,
           "monthly": 0.0
         },
         {
           "month": "2027-02",
-          "cumulative": 37772456.74,
+          "cumulative": 38166574.93,
           "monthly": 0.0
         },
         {
           "month": "2027-03",
-          "cumulative": 37772456.74,
+          "cumulative": 38166574.93,
           "monthly": 0.0
         },
         {
           "month": "2027-04",
-          "cumulative": 37772456.74,
+          "cumulative": 38166574.93,
           "monthly": 0.0
         },
         {
           "month": "2027-05",
-          "cumulative": 37772456.74,
+          "cumulative": 38166574.93,
           "monthly": 0.0
         },
         {
           "month": "2027-06",
-          "cumulative": 37772456.74,
+          "cumulative": 38166574.93,
           "monthly": 0.0
         }
       ]
     },
     {
       "fund": "GENERAL FUND - SCHOOL",
-      "total_through_as_of": 16518567.54,
+      "total_through_as_of": 18024403.14,
       "series": [
         {
           "month": "2026-07",
@@ -115,44 +115,44 @@
         },
         {
           "month": "2026-12",
-          "cumulative": 16518567.54,
-          "monthly": 3823697.04
+          "cumulative": 18024403.14,
+          "monthly": 5329532.64
         },
         {
           "month": "2027-01",
-          "cumulative": 16518567.54,
+          "cumulative": 18024403.14,
           "monthly": 0.0
         },
         {
           "month": "2027-02",
-          "cumulative": 16518567.54,
+          "cumulative": 18024403.14,
           "monthly": 0.0
         },
         {
           "month": "2027-03",
-          "cumulative": 16518567.54,
+          "cumulative": 18024403.14,
           "monthly": 0.0
         },
         {
           "month": "2027-04",
-          "cumulative": 16518567.54,
+          "cumulative": 18024403.14,
           "monthly": 0.0
         },
         {
           "month": "2027-05",
-          "cumulative": 16518567.54,
+          "cumulative": 18024403.14,
           "monthly": 0.0
         },
         {
           "month": "2027-06",
-          "cumulative": 16518567.54,
+          "cumulative": 18024403.14,
           "monthly": 0.0
         }
       ]
     },
     {
       "fund": "ELECTRIC ENTERPRISE",
-      "total_through_as_of": 7551897.83,
+      "total_through_as_of": 7601151.3,
       "series": [
         {
           "month": "2026-07",
@@ -181,44 +181,44 @@
         },
         {
           "month": "2026-12",
-          "cumulative": 7551897.83,
-          "monthly": 434991.67
+          "cumulative": 7601151.3,
+          "monthly": 484245.14
         },
         {
           "month": "2027-01",
-          "cumulative": 7551897.83,
+          "cumulative": 7601151.3,
           "monthly": 0.0
         },
         {
           "month": "2027-02",
-          "cumulative": 7551897.83,
+          "cumulative": 7601151.3,
           "monthly": 0.0
         },
         {
           "month": "2027-03",
-          "cumulative": 7551897.83,
+          "cumulative": 7601151.3,
           "monthly": 0.0
         },
         {
           "month": "2027-04",
-          "cumulative": 7551897.83,
+          "cumulative": 7601151.3,
           "monthly": 0.0
         },
         {
           "month": "2027-05",
-          "cumulative": 7551897.83,
+          "cumulative": 7601151.3,
           "monthly": 0.0
         },
         {
           "month": "2027-06",
-          "cumulative": 7551897.83,
+          "cumulative": 7601151.3,
           "monthly": 0.0
         }
       ]
     },
     {
       "fund": "WATER ENTERPRISE OPERATING",
-      "total_through_as_of": 5162277.17,
+      "total_through_as_of": 5182164.7,
       "series": [
         {
           "month": "2026-07",
@@ -247,37 +247,37 @@
         },
         {
           "month": "2026-12",
-          "cumulative": 5162277.17,
-          "monthly": 170702.15
+          "cumulative": 5182164.7,
+          "monthly": 190589.68
         },
         {
           "month": "2027-01",
-          "cumulative": 5162277.17,
+          "cumulative": 5182164.7,
           "monthly": 0.0
         },
         {
           "month": "2027-02",
-          "cumulative": 5162277.17,
+          "cumulative": 5182164.7,
           "monthly": 0.0
         },
         {
           "month": "2027-03",
-          "cumulative": 5162277.17,
+          "cumulative": 5182164.7,
           "monthly": 0.0
         },
         {
           "month": "2027-04",
-          "cumulative": 5162277.17,
+          "cumulative": 5182164.7,
           "monthly": 0.0
         },
         {
           "month": "2027-05",
-          "cumulative": 5162277.17,
+          "cumulative": 5182164.7,
           "monthly": 0.0
         },
         {
           "month": "2027-06",
-          "cumulative": 5162277.17,
+          "cumulative": 5182164.7,
           "monthly": 0.0
         }
       ]
@@ -350,7 +350,7 @@
     },
     {
       "fund": "SEWER ENTERPRISE OPERATING",
-      "total_through_as_of": 2628321.85,
+      "total_through_as_of": 2649577.7,
       "series": [
         {
           "month": "2026-07",
@@ -379,37 +379,37 @@
         },
         {
           "month": "2026-12",
-          "cumulative": 2628321.85,
-          "monthly": 686073.84
+          "cumulative": 2649577.7,
+          "monthly": 707329.69
         },
         {
           "month": "2027-01",
-          "cumulative": 2628321.85,
+          "cumulative": 2649577.7,
           "monthly": 0.0
         },
         {
           "month": "2027-02",
-          "cumulative": 2628321.85,
+          "cumulative": 2649577.7,
           "monthly": 0.0
         },
         {
           "month": "2027-03",
-          "cumulative": 2628321.85,
+          "cumulative": 2649577.7,
           "monthly": 0.0
         },
         {
           "month": "2027-04",
-          "cumulative": 2628321.85,
+          "cumulative": 2649577.7,
           "monthly": 0.0
         },
         {
           "month": "2027-05",
-          "cumulative": 2628321.85,
+          "cumulative": 2649577.7,
           "monthly": 0.0
         },
         {
           "month": "2027-06",
-          "cumulative": 2628321.85,
+          "cumulative": 2649577.7,
           "monthly": 0.0
         }
       ]
