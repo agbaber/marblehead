@@ -9,16 +9,16 @@
       {
         "name": "LIGHT",
         "revised": 0,
-        "actual": 7551897.83,
-        "delta": 7551897.83,
+        "actual": 7601151.3,
+        "delta": 7601151.3,
         "pct": null
       },
       {
         "name": "WATER",
         "revised": 4465301.0,
-        "actual": 5162277.17,
-        "delta": 696976.17,
-        "pct": 115.61
+        "actual": 5182164.7,
+        "delta": 716863.7,
+        "pct": 116.05
       },
       {
         "name": "DRAINS",
@@ -93,9 +93,9 @@
       {
         "name": "SEWER",
         "revised": 2699291.0,
-        "actual": 2628321.85,
-        "delta": -70969.15,
-        "pct": 97.37
+        "actual": 2649577.7,
+        "delta": -49713.3,
+        "pct": 98.16
       },
       {
         "name": "ELECTION & REGISTRATION",
@@ -107,23 +107,23 @@
       {
         "name": "VETERANS SERVICES",
         "revised": 154872.0,
-        "actual": 55822.39,
-        "delta": -99049.61,
-        "pct": 36.04
+        "actual": 57371.83,
+        "delta": -97500.17,
+        "pct": 37.04
       },
       {
         "name": "TOWN CLERK",
         "revised": 268002.0,
-        "actual": 115944.37,
-        "delta": -152057.63,
-        "pct": 43.26
+        "actual": 119085.35,
+        "delta": -148916.65,
+        "pct": 44.43
       },
       {
         "name": "HUMAN RESOURCES",
         "revised": 314480.0,
-        "actual": 142776.38,
-        "delta": -171703.62,
-        "pct": 45.4
+        "actual": 148534.04,
+        "delta": -165945.96,
+        "pct": 47.23
       },
       {
         "name": "EDUCATION",
@@ -135,9 +135,9 @@
       {
         "name": "ASSESSORS",
         "revised": 388003.0,
-        "actual": 201056.73,
-        "delta": -186946.27,
-        "pct": 51.82
+        "actual": 206148.7,
+        "delta": -181854.3,
+        "pct": 53.13
       },
       {
         "name": "TOWN COUNSEL",
@@ -149,30 +149,30 @@
       {
         "name": "CEMETERY",
         "revised": 468931.0,
-        "actual": 259072.03,
-        "delta": -209858.97,
-        "pct": 55.25
+        "actual": 267847.21,
+        "delta": -201083.79,
+        "pct": 57.12
       },
       {
         "name": "HEALTH",
         "revised": 399320.0,
-        "actual": 144992.07,
-        "delta": -254327.93,
-        "pct": 36.31
+        "actual": 149923.49,
+        "delta": -249396.51,
+        "pct": 37.54
       },
       {
         "name": "COUNCIL ON AGING",
         "revised": 523548.0,
-        "actual": 226382.76,
-        "delta": -297165.24,
-        "pct": 43.24
+        "actual": 234456.05,
+        "delta": -289091.95,
+        "pct": 44.78
       },
       {
         "name": "BUILDING INSPECTION",
         "revised": 676519.0,
-        "actual": 323411.81,
-        "delta": -353107.19,
-        "pct": 47.81
+        "actual": 334467.57,
+        "delta": -342051.43,
+        "pct": 49.44
       },
       {
         "name": "RESERVE FUND",
@@ -184,23 +184,23 @@
       {
         "name": "COMMUNITY DEVELOP AND PLANNING",
         "revised": 581657.0,
-        "actual": 154766.12,
-        "delta": -426890.88,
-        "pct": 26.61
+        "actual": 159714.76,
+        "delta": -421942.24,
+        "pct": 27.46
       },
       {
         "name": "PUBLIC BUILDINGS",
         "revised": 701225.0,
-        "actual": 263271.65,
-        "delta": -437953.35,
-        "pct": 37.54
+        "actual": 265628.43,
+        "delta": -435596.57,
+        "pct": 37.88
       },
       {
         "name": "SELECT BOARD",
         "revised": 790176.0,
-        "actual": 324605.48,
-        "delta": -465570.52,
-        "pct": 41.08
+        "actual": 333557.78,
+        "delta": -456618.22,
+        "pct": 42.21
       },
       {
         "name": "CAPITAL ADMINISTRATION",
@@ -212,37 +212,37 @@
       {
         "name": "PARKS & RECREATION",
         "revised": 1109588.0,
-        "actual": 440956.41,
-        "delta": -668631.59,
-        "pct": 39.74
+        "actual": 452126.55,
+        "delta": -657461.45,
+        "pct": 40.75
       },
       {
         "name": "ABBOT LIBRARY",
         "revised": 1595790.0,
-        "actual": 707406.34,
-        "delta": -888383.66,
-        "pct": 44.33
+        "actual": 729319.61,
+        "delta": -866470.39,
+        "pct": 45.7
       },
       {
         "name": "WASTE COLLECTION",
         "revised": 1846337.0,
-        "actual": 750080.46,
-        "delta": -1096256.54,
-        "pct": 40.63
+        "actual": 760806.08,
+        "delta": -1085530.92,
+        "pct": 41.21
       },
       {
         "name": "FINANCE",
         "revised": 2125453.0,
-        "actual": 1021624.31,
-        "delta": -1103828.69,
-        "pct": 48.07
+        "actual": 1036294.32,
+        "delta": -1089158.68,
+        "pct": 48.76
       },
       {
         "name": "HARBOR",
         "revised": 1669500.0,
-        "actual": 541285.29,
-        "delta": -1128214.71,
-        "pct": 32.42
+        "actual": 548374.58,
+        "delta": -1121125.42,
+        "pct": 32.85
       },
       {
         "name": "CURBSIDE COLLECTION",
@@ -254,9 +254,9 @@
       {
         "name": "PUBLIC WORKS",
         "revised": 3193686.0,
-        "actual": 1094297.99,
-        "delta": -2099388.01,
-        "pct": 34.26
+        "actual": 1126880.76,
+        "delta": -2066805.24,
+        "pct": 35.28
       },
       {
         "name": "STATE ASSESSMENTS",
@@ -266,6 +266,13 @@
         "pct": 16.67
       },
       {
+        "name": "GLOVER SCHOOL",
+        "revised": 4350141.96,
+        "actual": 1661601.36,
+        "delta": -2688540.6,
+        "pct": 38.2
+      },
+      {
         "name": "DEBT SERVICE",
         "revised": 10971016.0,
         "actual": 8254475.24,
@@ -273,90 +280,83 @@
         "pct": 75.24
       },
       {
-        "name": "GLOVER SCHOOL",
-        "revised": 4350141.96,
-        "actual": 1494362.32,
-        "delta": -2855779.64,
-        "pct": 34.35
-      },
-      {
         "name": "POLICE",
         "revised": 5460658.0,
-        "actual": 2551054.37,
-        "delta": -2909603.63,
-        "pct": 46.72
+        "actual": 2670058.41,
+        "delta": -2790599.59,
+        "pct": 48.9
       },
       {
         "name": "FIRE",
         "revised": 6471909.0,
-        "actual": 3080552.81,
-        "delta": -3391356.19,
-        "pct": 47.6
+        "actual": 3192513.69,
+        "delta": -3279395.31,
+        "pct": 49.33
       },
       {
         "name": "BROWN SCHOOL",
         "revised": 5437773.06,
-        "actual": 1829432.69,
-        "delta": -3608340.37,
-        "pct": 33.64
+        "actual": 2045441.04,
+        "delta": -3392332.02,
+        "pct": 37.62
       },
       {
         "name": "MIDDLE SCHOOL",
         "revised": 5764127.68,
-        "actual": 1900808.99,
-        "delta": -3863318.69,
-        "pct": 32.98
+        "actual": 2122733.24,
+        "delta": -3641394.44,
+        "pct": 36.83
       },
       {
         "name": "VILLAGE SCHOOL",
         "revised": 7613162.37,
-        "actual": 2500256.1,
-        "delta": -5112906.27,
-        "pct": 32.84
+        "actual": 2788403.0,
+        "delta": -4824759.37,
+        "pct": 36.63
       },
       {
         "name": "HIGH SCHOOL",
         "revised": 11559661.33,
-        "actual": 3813508.67,
-        "delta": -7746152.66,
-        "pct": 32.99
+        "actual": 4243191.9,
+        "delta": -7316469.43,
+        "pct": 36.71
       },
       {
         "name": "DISTRICTWIDE",
         "revised": 12884420.6,
-        "actual": 4978603.77,
-        "delta": -7905816.83,
-        "pct": 38.64
+        "actual": 5161437.6,
+        "delta": -7722983.0,
+        "pct": 40.06
       },
       {
         "name": "OTHER GOVERNMENTAL",
         "revised": 24072393.0,
-        "actual": 15444374.07,
-        "delta": -8628018.93,
-        "pct": 64.16
+        "actual": 15451832.11,
+        "delta": -8620560.89,
+        "pct": 64.19
       }
     ],
     "all_departments": [
       {
         "name": "OTHER GOVERNMENTAL",
         "revised": 24072393.0,
-        "actual": 15444374.07,
-        "delta": -8628018.93,
-        "pct": 64.16
+        "actual": 15451832.11,
+        "delta": -8620560.89,
+        "pct": 64.19
       },
       {
         "name": "DISTRICTWIDE",
         "revised": 12884420.6,
-        "actual": 4978603.77,
-        "delta": -7905816.83,
-        "pct": 38.64
+        "actual": 5161437.6,
+        "delta": -7722983.0,
+        "pct": 40.06
       },
       {
         "name": "HIGH SCHOOL",
         "revised": 11559661.33,
-        "actual": 3813508.67,
-        "delta": -7746152.66,
-        "pct": 32.99
+        "actual": 4243191.9,
+        "delta": -7316469.43,
+        "pct": 36.71
       },
       {
         "name": "DEBT SERVICE",
@@ -368,58 +368,58 @@
       {
         "name": "VILLAGE SCHOOL",
         "revised": 7613162.37,
-        "actual": 2500256.1,
-        "delta": -5112906.27,
-        "pct": 32.84
+        "actual": 2788403.0,
+        "delta": -4824759.37,
+        "pct": 36.63
       },
       {
         "name": "FIRE",
         "revised": 6471909.0,
-        "actual": 3080552.81,
-        "delta": -3391356.19,
-        "pct": 47.6
+        "actual": 3192513.69,
+        "delta": -3279395.31,
+        "pct": 49.33
       },
       {
         "name": "MIDDLE SCHOOL",
         "revised": 5764127.68,
-        "actual": 1900808.99,
-        "delta": -3863318.69,
-        "pct": 32.98
+        "actual": 2122733.24,
+        "delta": -3641394.44,
+        "pct": 36.83
       },
       {
         "name": "POLICE",
         "revised": 5460658.0,
-        "actual": 2551054.37,
-        "delta": -2909603.63,
-        "pct": 46.72
+        "actual": 2670058.41,
+        "delta": -2790599.59,
+        "pct": 48.9
       },
       {
         "name": "BROWN SCHOOL",
         "revised": 5437773.06,
-        "actual": 1829432.69,
-        "delta": -3608340.37,
-        "pct": 33.64
+        "actual": 2045441.04,
+        "delta": -3392332.02,
+        "pct": 37.62
       },
       {
         "name": "WATER",
         "revised": 4465301.0,
-        "actual": 5162277.17,
-        "delta": 696976.17,
-        "pct": 115.61
+        "actual": 5182164.7,
+        "delta": 716863.7,
+        "pct": 116.05
       },
       {
         "name": "GLOVER SCHOOL",
         "revised": 4350141.96,
-        "actual": 1494362.32,
-        "delta": -2855779.64,
-        "pct": 34.35
+        "actual": 1661601.36,
+        "delta": -2688540.6,
+        "pct": 38.2
       },
       {
         "name": "PUBLIC WORKS",
         "revised": 3193686.0,
-        "actual": 1094297.99,
-        "delta": -2099388.01,
-        "pct": 34.26
+        "actual": 1126880.76,
+        "delta": -2066805.24,
+        "pct": 35.28
       },
       {
         "name": "STATE ASSESSMENTS",
@@ -431,9 +431,9 @@
       {
         "name": "SEWER",
         "revised": 2699291.0,
-        "actual": 2628321.85,
-        "delta": -70969.15,
-        "pct": 97.37
+        "actual": 2649577.7,
+        "delta": -49713.3,
+        "pct": 98.16
       },
       {
         "name": "CURBSIDE COLLECTION",
@@ -445,37 +445,37 @@
       {
         "name": "FINANCE",
         "revised": 2125453.0,
-        "actual": 1021624.31,
-        "delta": -1103828.69,
-        "pct": 48.07
+        "actual": 1036294.32,
+        "delta": -1089158.68,
+        "pct": 48.76
       },
       {
         "name": "WASTE COLLECTION",
         "revised": 1846337.0,
-        "actual": 750080.46,
-        "delta": -1096256.54,
-        "pct": 40.63
+        "actual": 760806.08,
+        "delta": -1085530.92,
+        "pct": 41.21
       },
       {
         "name": "HARBOR",
         "revised": 1669500.0,
-        "actual": 541285.29,
-        "delta": -1128214.71,
-        "pct": 32.42
+        "actual": 548374.58,
+        "delta": -1121125.42,
+        "pct": 32.85
       },
       {
         "name": "ABBOT LIBRARY",
         "revised": 1595790.0,
-        "actual": 707406.34,
-        "delta": -888383.66,
-        "pct": 44.33
+        "actual": 729319.61,
+        "delta": -866470.39,
+        "pct": 45.7
       },
       {
         "name": "PARKS & RECREATION",
         "revised": 1109588.0,
-        "actual": 440956.41,
-        "delta": -668631.59,
-        "pct": 39.74
+        "actual": 452126.55,
+        "delta": -657461.45,
+        "pct": 40.75
       },
       {
         "name": "CAPITAL ADMINISTRATION",
@@ -494,9 +494,9 @@
       {
         "name": "SELECT BOARD",
         "revised": 790176.0,
-        "actual": 324605.48,
-        "delta": -465570.52,
-        "pct": 41.08
+        "actual": 333557.78,
+        "delta": -456618.22,
+        "pct": 42.21
       },
       {
         "name": "INTERFUND TRANSFERS",
@@ -508,51 +508,51 @@
       {
         "name": "PUBLIC BUILDINGS",
         "revised": 701225.0,
-        "actual": 263271.65,
-        "delta": -437953.35,
-        "pct": 37.54
+        "actual": 265628.43,
+        "delta": -435596.57,
+        "pct": 37.88
       },
       {
         "name": "BUILDING INSPECTION",
         "revised": 676519.0,
-        "actual": 323411.81,
-        "delta": -353107.19,
-        "pct": 47.81
+        "actual": 334467.57,
+        "delta": -342051.43,
+        "pct": 49.44
       },
       {
         "name": "COMMUNITY DEVELOP AND PLANNING",
         "revised": 581657.0,
-        "actual": 154766.12,
-        "delta": -426890.88,
-        "pct": 26.61
+        "actual": 159714.76,
+        "delta": -421942.24,
+        "pct": 27.46
       },
       {
         "name": "COUNCIL ON AGING",
         "revised": 523548.0,
-        "actual": 226382.76,
-        "delta": -297165.24,
-        "pct": 43.24
+        "actual": 234456.05,
+        "delta": -289091.95,
+        "pct": 44.78
       },
       {
         "name": "CEMETERY",
         "revised": 468931.0,
-        "actual": 259072.03,
-        "delta": -209858.97,
-        "pct": 55.25
+        "actual": 267847.21,
+        "delta": -201083.79,
+        "pct": 57.12
       },
       {
         "name": "HEALTH",
         "revised": 399320.0,
-        "actual": 144992.07,
-        "delta": -254327.93,
-        "pct": 36.31
+        "actual": 149923.49,
+        "delta": -249396.51,
+        "pct": 37.54
       },
       {
         "name": "ASSESSORS",
         "revised": 388003.0,
-        "actual": 201056.73,
-        "delta": -186946.27,
-        "pct": 51.82
+        "actual": 206148.7,
+        "delta": -181854.3,
+        "pct": 53.13
       },
       {
         "name": "RESERVE FUND",
@@ -564,9 +564,9 @@
       {
         "name": "HUMAN RESOURCES",
         "revised": 314480.0,
-        "actual": 142776.38,
-        "delta": -171703.62,
-        "pct": 45.4
+        "actual": 148534.04,
+        "delta": -165945.96,
+        "pct": 47.23
       },
       {
         "name": "TOWN COUNSEL",
@@ -578,16 +578,16 @@
       {
         "name": "TOWN CLERK",
         "revised": 268002.0,
-        "actual": 115944.37,
-        "delta": -152057.63,
-        "pct": 43.26
+        "actual": 119085.35,
+        "delta": -148916.65,
+        "pct": 44.43
       },
       {
         "name": "VETERANS SERVICES",
         "revised": 154872.0,
-        "actual": 55822.39,
-        "delta": -99049.61,
-        "pct": 36.04
+        "actual": 57371.83,
+        "delta": -97500.17,
+        "pct": 37.04
       },
       {
         "name": "ELECTION & REGISTRATION",
@@ -662,8 +662,8 @@
       {
         "name": "LIGHT",
         "revised": 0,
-        "actual": 7551897.83,
-        "delta": 7551897.83,
+        "actual": 7601151.3,
+        "delta": 7601151.3,
         "pct": null
       }
     ]
