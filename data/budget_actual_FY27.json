@@ -1,11 +1,11 @@
 {
-  "as_of": "2026-12-29",
+  "as_of": "2026-12-30",
   "fiscal_year": "FY27",
   "checkbook_period_end": "2026-12-01",
   "source": "data/operating_budget_FY27.csv (Town of Marblehead Open Budget portal, /api/operating_budget.csv)",
   "generated_by": "scripts/build_budget_actual.py",
   "totals": {
-    "all_funds_revised_budget": 139133753.89,
+    "all_funds_revised_budget": 139133773.89,
     "all_funds_actual": 90356236.3,
     "budgeted_annual": {
       "revised_budget": 127204296.0,
@@ -13,7 +13,7 @@
       "original_budget": 130510456.0
     },
     "other_funds": {
-      "revised_budget": 11929457.89,
+      "revised_budget": 11929477.89,
       "actual": 17063676.49,
       "original_budget": 2400000.0
     }
@@ -24,14 +24,14 @@
       "revised_budget": 69474315.0,
       "actual": 38166574.93,
       "original_budget": 69331077.0,
-      "encumbrance": 12530171.07
+      "encumbrance": 12547579.15
     },
     {
       "name": "GENERAL FUND - SCHOOL",
       "revised_budget": 47620287.0,
       "actual": 18024403.14,
       "original_budget": 47620287.0,
-      "encumbrance": 27056858.97
+      "encumbrance": 27067016.56
     },
     {
       "name": "WATER ENTERPRISE OPERATING",
@@ -82,7 +82,7 @@
       "revised_budget": 12884420.6,
       "actual": 5161437.6,
       "original_budget": 13090519.6,
-      "encumbrance": 5842933.14
+      "encumbrance": 5852910.91
     },
     {
       "name": "HIGH SCHOOL",
@@ -110,14 +110,14 @@
       "revised_budget": 6471909.0,
       "actual": 3192513.69,
       "original_budget": 6312967.0,
-      "encumbrance": 2465504.89
+      "encumbrance": 2468922.47
     },
     {
       "name": "MIDDLE SCHOOL",
       "revised_budget": 5764127.68,
       "actual": 2122733.24,
       "original_budget": 5712762.68,
-      "encumbrance": 3481551.38
+      "encumbrance": 3481731.2
     },
     {
       "name": "POLICE",
@@ -180,7 +180,7 @@
       "revised_budget": 2125453.0,
       "actual": 1036294.32,
       "original_budget": 2125453.0,
-      "encumbrance": 493280.81
+      "encumbrance": 498500.81
     },
     {
       "name": "WASTE COLLECTION",
@@ -243,7 +243,7 @@
       "revised_budget": 701225.0,
       "actual": 265628.43,
       "original_budget": 701225.0,
-      "encumbrance": 277457.67
+      "encumbrance": 286228.17
     },
     {
       "name": "BUILDING INSPECTION",
@@ -420,7 +420,7 @@
       "revised_budget": 15114162.0,
       "actual": 10275489.81,
       "original_budget": 14336656.0,
-      "encumbrance": 6652529.66
+      "encumbrance": 6678156.3
     },
     {
       "name": "GOVERNMENTAL",
@@ -441,7 +441,7 @@
       "revised_budget": 2461324.0,
       "actual": 1092017.31,
       "original_budget": 2458724.0,
-      "encumbrance": 423205.66
+      "encumbrance": 425144.69
     },
     {
       "name": "CAPITAL",
@@ -478,7 +478,7 @@
       "revised_budget": 47615287.0,
       "actual": 18024403.14,
       "original_budget": 47615287.0,
-      "encumbrance": 27055037.47
+      "encumbrance": 27065195.06
     },
     {
       "name": "SALARIES",
@@ -492,7 +492,7 @@
       "revised_budget": 20325919.0,
       "actual": 21275911.51,
       "original_budget": 24880169.0,
-      "encumbrance": 3232430.27
+      "encumbrance": 3249838.35
     },
     {
       "name": "GROUP INSURANCE",
@@ -1124,7 +1124,7 @@
       "revised_budget": 1365188.0,
       "actual": 4257778.85,
       "original_budget": 1362938.0,
-      "encumbrance": 657549.47
+      "encumbrance": 658232.95
     },
     {
       "name": "OTHER SALARIES",
@@ -1152,7 +1152,7 @@
       "revised_budget": 1241284.0,
       "actual": 500298.83,
       "original_budget": 1236179.0,
-      "encumbrance": 181311.1
+      "encumbrance": 189241.05
     },
     {
       "name": "INSURANCE PREMIUMS",
@@ -1243,7 +1243,7 @@
       "revised_budget": 673410.0,
       "actual": 334463.43,
       "original_budget": 663285.0,
-      "encumbrance": 118324.1
+      "encumbrance": 123544.1
     },
     {
       "name": "GAS USED FOR HEAT",
@@ -1271,7 +1271,7 @@
       "revised_budget": 619218.0,
       "actual": 339735.41,
       "original_budget": 616618.0,
-      "encumbrance": 41342.5
+      "encumbrance": 41522.32
     },
     {
       "name": "OTHER PROF & TECHNICAL",
@@ -1327,7 +1327,7 @@
       "revised_budget": 452300.0,
       "actual": 198236.66,
       "original_budget": 452300.0,
-      "encumbrance": 109639.87
+      "encumbrance": 110799.87
     },
     {
       "name": "INCENTIVE",
@@ -1439,7 +1439,7 @@
       "revised_budget": 276000.0,
       "actual": 65871.2,
       "original_budget": 276000.0,
-      "encumbrance": 159101.09
+      "encumbrance": 167871.59
     },
     {
       "name": "OTHER DISPOSAL",
@@ -1460,7 +1460,7 @@
       "revised_budget": 271180.0,
       "actual": 198769.04,
       "original_budget": 271180.0,
-      "encumbrance": 71043.75
+      "encumbrance": 71106.46
     },
     {
       "name": "MECHANIC PIPEFITTER",
@@ -1593,7 +1593,7 @@
       "revised_budget": 180262.0,
       "actual": 51542.7,
       "original_budget": 180262.0,
-      "encumbrance": 46883.59
+      "encumbrance": 46948.59
     },
     {
       "name": "OTHER SALARIES - STIPENDS",
@@ -1677,7 +1677,7 @@
       "revised_budget": 142256.0,
       "actual": 63515.0,
       "original_budget": 142256.0,
-      "encumbrance": 8368.5
+      "encumbrance": 9252.88
     },
     {
       "name": "SCHEDULED OT",
@@ -2069,7 +2069,7 @@
       "revised_budget": 67545.0,
       "actual": 39511.8,
       "original_budget": 67545.0,
-      "encumbrance": 3512.02
+      "encumbrance": 4199.27
     },
     {
       "name": "LIBRARY PARAPROFESSIONAL",
@@ -2328,7 +2328,7 @@
       "revised_budget": 41290.0,
       "actual": 7021.04,
       "original_budget": 41290.0,
-      "encumbrance": 2567.42
+      "encumbrance": 2596.19
     },
     {
       "name": "TEMPORY LIBRARY ASSISTANT",
@@ -2496,7 +2496,7 @@
       "revised_budget": 23065.0,
       "actual": 6981.62,
       "original_budget": 23065.0,
-      "encumbrance": 356.3
+      "encumbrance": 450.11
     },
     {
       "name": "DUES AND MEMBERSHIPS",
@@ -2559,7 +2559,7 @@
       "revised_budget": 19548.0,
       "actual": 46440.0,
       "original_budget": 19548.0,
-      "encumbrance": 2688.0
+      "encumbrance": 4488.0
     },
     {
       "name": "PER DIEM CLEANER",
