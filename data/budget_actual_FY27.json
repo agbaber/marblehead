@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-30",
+  "as_of": "2026-12-31",
   "fiscal_year": "FY27",
   "checkbook_period_end": "2026-12-01",
   "source": "data/operating_budget_FY27.csv (Town of Marblehead Open Budget portal, /api/operating_budget.csv)",
@@ -31,7 +31,7 @@
       "revised_budget": 47620287.0,
       "actual": 18024403.14,
       "original_budget": 47620287.0,
-      "encumbrance": 27067016.56
+      "encumbrance": 27067236.56
     },
     {
       "name": "WATER ENTERPRISE OPERATING",
@@ -82,7 +82,7 @@
       "revised_budget": 12884420.6,
       "actual": 5161437.6,
       "original_budget": 13090519.6,
-      "encumbrance": 5852910.91
+      "encumbrance": 5853130.91
     },
     {
       "name": "HIGH SCHOOL",
@@ -441,7 +441,7 @@
       "revised_budget": 2461324.0,
       "actual": 1092017.31,
       "original_budget": 2458724.0,
-      "encumbrance": 425144.69
+      "encumbrance": 425364.69
     },
     {
       "name": "CAPITAL",
@@ -478,7 +478,7 @@
       "revised_budget": 47615287.0,
       "actual": 18024403.14,
       "original_budget": 47615287.0,
-      "encumbrance": 27065195.06
+      "encumbrance": 27065415.06
     },
     {
       "name": "SALARIES",
@@ -1593,7 +1593,7 @@
       "revised_budget": 180262.0,
       "actual": 51542.7,
       "original_budget": 180262.0,
-      "encumbrance": 46948.59
+      "encumbrance": 47168.59
     },
     {
       "name": "OTHER SALARIES - STIPENDS",
